@@ -9,10 +9,13 @@ import zxingcpp
 
 root = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
-parser.add_argument('--vote', action='store_true')
-vote = parser.parse_args().vote
-clip = root / ('film/Vote.mp4' if vote else 'film/Maskless.mp4')
-source = root / ('vote.py' if vote else 'motion.py')
+mode = parser.add_mutually_exclusive_group()
+mode.add_argument('--transfer', action='store_true')
+mode.add_argument('--kernel', action='store_true')
+mode.add_argument('--vote', action='store_true')
+args = parser.parse_args()
+clip = root / ('film/Transfer.mp4' if args.transfer else 'film/Kernel.mp4' if args.kernel else 'film/Vote.mp4' if args.vote else 'film/Maskless.mp4')
+source = root / ('kernel.py' if args.kernel or args.transfer else 'vote.py' if args.vote else 'motion.py')
 frame = subprocess.check_output([
     'ffmpeg', '-nostdin', '-loglevel', 'error', '-ss', '17', '-i', str(clip),
     '-frames:v', '1', '-c:v', 'png', '-f', 'image2pipe', '-'])

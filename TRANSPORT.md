@@ -1,6 +1,8 @@
-# Predict masks without computing optical flow
+# Archived Vote experiment
 
-[Default tracker](vote.py) · [Source QR](film/vote.png) · [Scores by video](Transport.html) · [Run records](results/transport/)
+For the historical CLI, install opencv-python-headless==5.1.0.95 separately and select --tracker vote. The current default uses [Kernel](kernel.py).
+
+[Earlier tracker](vote.py) · [Source QR](film/vote.png) · [Scores by video](Transport.html) · [Run records](results/transport/)
 
 The decoder supplies a stream of BGR frames and one indexed mask. For each later frame the tracker returns an indexed prediction. It never sees a future mask. It uses NumPy and five OpenCV primitives for resizing, converting to gray, blurring, absolute difference and border replication. No learned weights, flow estimator, affine motion fit, coordinate remap or tracking library is required.
 
@@ -40,7 +42,7 @@ Follow the setup and data download instructions in [README.md](README.md). The o
 
 ```sh
 shasum -a 256 -c transport.sha256
-python predict.py input.mp4 first-mask.png new-output
+python predict.py input.mp4 first-mask.png new-output --tracker vote
 python predict.py input.mp4 first-mask.png old-output --tracker dis
 python bench.py vote.py results/transport/vote.json --split validation --save vote
 python bench.py vote.py results/transport/rep_vote.json --split replication

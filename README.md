@@ -1,58 +1,10 @@
 # Maskless
 
-**Current default** · [Direct patch voting](TRANSPORT.md) replaces optical flow in the prediction CLI. [Vote source](vote.py) · [QR](film/vote.png) · [Comparison](Transport.html). Use `--tracker dis` to reproduce the original program below.
+**One labeled frame, 1,492 bytes of Python.** Kernel propagates the masks of multiple objects through a video. It needs NumPy, Pillow and SciPy. It uses no OpenCV, optical flow, pretrained network, training step or external service. The only supervision is a mask on the first frame. Appearance histograms adapt within each video.
 
-## Original DIS experiment
+[Tracker](kernel.py) · [Readable implementation](kernel_readable.py) · [Source QR](film/kernel.png) · [Interactive results](Generalization.html) · [Frozen protocol](KERNEL_PROTOCOL.md) · [Measurements](results/kernel/summary.json)
 
-**Five fish, one annotated frame and 990 bytes of Python.** The tracker follows labeled objects through a video using motion, color and texture. It reads the first frame's mask and then only the video. No training, pretrained weights, network requests or later masks. It updates appearance statistics as it goes.
-
-[990-byte program](motion.py) · [Annotated version](readable.py) · [Source QR](film/motion.png) · [Interactive results](Compare.html) · [Per-object data](results/) · [Demo instructions](film/README.md)
-
-The byte count covers the complete tracking function and imports, including resizing and label selection. Python, NumPy, OpenCV's non-neural [DIS optical flow](https://arxiv.org/abs/1603.03590), video decoding, the initial mask, evaluation and the demo are outside that count. The source is 641 bytes under raw DEFLATE. A QR reader returns plain Python text. Each QR contains one program.
-
-## What changed
-
-The same motion field does two jobs. First it moves each probability map into the new frame. Then every pixel votes for a displacement bin, weighted by its probability of belonging to each object. This second use asks which pixels move together. It can resolve ambiguous colors even after a plausible warp.
-
-For each pixel and label the update combines a local spatial prior, a color likelihood and the geometric mean of texture and motion likelihoods. A decaying maximum of past mask probabilities supplies a second spatial prior. The rule uses 4,096 bins per cue. The first color and texture histograms stay fixed, and moving copies absorb 20% of the newest observation. A clipped area ratio counters collapse, then local averaging favors contiguous regions. The method cannot reliably recover an object after long occlusions. Two initial labels in lab-coat occupy just 18 and 14 pixels and score essentially zero. In dogs-jump the blue mask spreads along the horizon.
-
-This is a compact implementation of classical ideas. [Bilateral Space Video Segmentation](https://fperazzi.github.io/projects/bvs/) and [Tracking as Repeated Figure/Ground Segmentation](https://home.ttic.edu/~xren/research/cvpr2007_tracking/) are related work. These measurements establish neither priority nor state of the art.
-
-## Evaluation
-
-[DAVIS 2017](https://davischallenge.org/davis2017/code.html), semi-supervised multi-object segmentation. Every algorithm gets a first-frame mask. Internal resolution is 480 × 270 for the two OpenCV programs. Predictions are resized to the original 480p release and assigned exclusive labels. J is intersection over union. F measures contour agreement. Average frames 1 through N−2 per object and weight objects equally. J&F is the mean of J and F, on a 100-point scale. The full validation set comprises 1,939 scored frames and 3,862 object-frame pairs.
-
-| Method | Full validation J | F | J&F | J&F excluding 3 pilot videos |
-| --- | ---: | ---: | ---: | ---: |
-| NumPy only, 1,691 B | 46.34 | 49.83 | 48.09 | 47.59 |
-| Original, 1,000 B | 49.53 | 52.45 | 50.99 | 50.85 |
-| Motion, 990 B | **56.38** | **57.24** | **56.81** | **57.10** |
-| OSMN | 52.54 | 57.06 | 54.80 | 54.18 |
-| OSVOS | 56.65 | 63.90 | 60.27 | 59.50 |
-| OnAVOS | 61.64 | 69.13 | 65.38 | 64.41 |
-| RGMP | 64.80 | 68.64 | 66.72 | 66.35 |
-| STM | 79.17 | 84.25 | 81.71 | 81.50 |
-
-The [published CNN values](cnn/README.md) come from [official object-level scores](https://davischallenge.org/davis2017/soa_compare.html). They were not rerun locally. There is no matched compute or speed comparison. We excluded box-only methods. The 990-byte program scores 2.01 points above OSMN on the full set, with 13 of 30 sequence wins and a paired 95% video bootstrap interval from −3.81 to +7.30. This leaves substantial uncertainty about the ranking.
-
-1. The [original protocol](PROTOCOL.md) froze track.py and the NumPy reference before the 27-video, 57-object evaluation. The original finished 3.34 points behind OSMN. Three older pilot videos had been used during development.
-2. The [follow-up](FOLLOWUP.md) was designed after seeing the original validation results. The CNN comparisons for motion.py are exploratory on both columns. The original and new programs are preserved in separate commits and hash manifests.
-3. For an independent replication, we held back the other 45 DAVIS training videos with 113 objects. The new program scored **56.39 vs 53.17** for the original, improving 34 of 45 videos and 83 of 113 objects. The gain was **+3.22 points** with a paired 95% video bootstrap interval of **+0.93 to +5.55**. These videos have no matched CNN references here.
-
-[Results and intervals](results/summary.json) use 20,000 paired resamples of whole videos. Intervals do not account for rule selection. The rule search uses the 18 development videos, with 35 objects scored every fourth interior frame. All intervening frames still pass through the tracker.
-
-### Separating motion from resolution
-
-| Development J&F | Default DIS scale | Finest DIS scale |
-| --- | ---: | ---: |
-| Warp only as the motion cue, keeping the other cues | 58.26 | 58.80 |
-| Also use the displacement histogram | 60.26 | 62.61 |
-
-At fixed fine resolution, using motion twice added 3.81 points. At fixed motion evidence, enabling the finest scale added 2.35 points. Those effects interact and should not be summed. [Controlled runs](results/motion_ablation.json) and [original ablations](results/ablations.json) use only development videos. The original flow-only reference without appearance cues scored 37.74.
-
-## Run your own video
-
-Use Python 3.12. These pinned versions record the local environment.
+## Try your own footage
 
 ```sh
 python3.12 -m venv .venv
@@ -61,31 +13,56 @@ python -m pip install -r requirements.txt
 python predict.py input.mp4 first-mask.png new-output
 ```
 
-The PNG must match the decoded frame size. Use 0 for background and consecutive labels 1 through N. A binary 0/255 image also works. Supply `--void255` for DAVIS indexed masks. A directory of sorted JPEG frames can replace the video. The output starts with 00001.png, the first prediction after the annotated frame.
+A folder of JPEGs also works. FFmpeg is needed for video files and film exports. Use a grayscale or indexed PNG the same size as the first decoded frame, with background 0 and object IDs 1 through N. Binary 0/255 works too. Use `--void255` to ignore 255 for a DAVIS mask. The first output, 00001.png, is the prediction for the second frame.
 
-## Reproduce
+A QR reader returns the entire program, including imports and internal resizing. The byte count excludes the interpreter, installed libraries, I/O, first-frame annotation, evaluation and rendering. The standalone source compresses to [891 bytes](film/kernel.deflate) using raw DEFLATE. The QR holds uncompressed text. Memory for intermediate arrays is substantially larger than the program. For example, a 121 × 90 × 160 × 7 float32 vote tensor takes about 47 MiB by itself.
+
+## What changed
+
+The rule compares a 5 × 5 grayscale patch to 121 candidates in the previous frame on a 160 × 90 grid. It samples each axis at −8, −4, −3, −2, −1, 0, 1, 2, 3, 4 and 8. A softmax converts a brightness cost and a distance penalty into weights. A local 7 × 7 average then boosts each candidate when nearby patches agree. Labels are marginalized over all candidates. No per-pixel displacement vector is chosen.
+
+The same votes estimate which candidate offsets are typical of each object. This consistency signal, two color and texture histograms, a short-lived spatial trace and a clipped area correction refine the probabilities at 480 × 270. Predictions return to the source dimensions. Strong assumptions remain. Similar objects can swap IDs, motion beyond the search range can break correspondence, and very small labels can disappear when resized.
+
+## Results
+
+All scores use per-object mean region overlap J and boundary F over the interior frames, then weight objects equally and report (J+F)/2 on a 100-point scale. Confidence intervals use 20,000 paired resamples of whole videos. Methods compared on a given row use the same objects. The scores of different collections are not interchangeable.
+
+| Evaluation | Kernel J | Kernel F | Kernel J&F | Matched comparisons, J&F |
+| --- | ---: | ---: | ---: | --- |
+| DAVIS 2017 validation, 30 videos / 61 objects | 55.54 | 57.23 | **56.39** | Earlier votes 54.33 · DIS 56.81 · OSMN 54.80 · OSVOS 60.27 |
+| Other DAVIS videos, 45 / 113 | 52.89 | 56.70 | **54.79** | Earlier votes 54.18 · DIS 56.39 |
+| SegTrack v2 transfer, 14 / 24 | 62.89 | 64.67 | **63.78** | Earlier NumPy tracker 52.18 |
+
+**CNN comparison.** We used [published DAVIS object scores](cnn/README.md) for historical trained models. The observed lead over OSMN was 1.59 points, with a 95% interval from −4.06 to +6.83 and wins on 12 of 30 videos. The gap to OSVOS was −3.89 points. These numbers support a point-score comparison only. The CNNs were not rerun. Both DAVIS pools were already familiar from earlier work. The 18-video development set, scored every fourth interior frame, yielded 61.33 for the final program. Three of those videos are in validation. Removing them gives 56.13 for Kernel and 54.18 for OSMN.
+
+**Transfer.** Commit c52e8ae locked the code and scoring plan before any SegTrack prediction. All 976 images from the [authors' lists](https://web.engr.oregonstate.edu/~lif/SegTrack2/dataset.html) were processed. The adapter uses threshold 128 on the original masks. Overlaps go to the strongest intensity, with the lowest ID breaking ties. We retained empty masks. This is a project evaluation with exclusive labels and the DAVIS-style metric. We have no equivalent CNN reference on this split. The gain over [the earlier NumPy implementation](numpy_only/fused.py) was 11.60 points, with a paired interval of +6.02 to +18.92. Kernel improved on 21 of 24 objects. The appearance-change group scored 74.00, the occlusion group 53.88 and interacting objects 53.43. Groups overlap and samples are small.
+
+**Temporal stress.** On exactly the same 470 even-numbered interior frames, full-rate input scored 63.08 and alternate-frame input scored 63.84. The paired interval for the difference was −4.72 to +4.93. This test alone does not establish invariance to frame rate or real-world camera shifts.
+
+## Reproduce without OpenCV
 
 ```sh
-shasum -a 256 -c freeze.sha256
-shasum -a 256 -c followup.sha256
+shasum -a 256 -c kernel.sha256
+python -m unittest discover -s tests -v
 python prepare.py rules
 python prepare.py validation
 python prepare.py replication
-python bench.py track.py results/development.json --split rules --every 4
-python bench.py track.py results/main.json --split validation --save final
-python bench.py numpy_only/fused.py results/numpy.json --split validation
-python bench.py motion.py results/motion.json --split validation --save motion
-python bench.py track.py results/rep_main.json --split replication
-python bench.py motion.py results/rep_motion.json --split replication
-python ablate.py
-python motion_ablation.py
-python cnn/reference.py
-python report.py
-python chart.py
+python bench.py kernel.py results/kernel/development.json --split rules --every 4
+python bench.py kernel.py results/kernel.json --split validation --save kernel
+python bench.py kernel.py results/kernel/replication.json --split replication
+python external_data.py
+python transfer.py kernel.py results/kernel/transfer.json --save kernel-transfer
+python transfer.py kernel.py results/kernel/skip.json --stride 2
+python transfer.py numpy_only/fused.py results/kernel/numpy.json
+python kernel_report.py
+python kernel_chart.py
 python pack.py
-python -m unittest discover -s tests -v
+python -m pip install -r film/requirements.txt
+python film/qr.py
+python film/transfer_demo.py
+python film/verify.py --transfer
 ```
 
-The downloader uses range requests and caches the official archive slices and extracted data under .work. The three final development candidates are [recorded here](results/candidates.json). Rerun each listed source with `python bench.py SOURCE OUTPUT --split rules --every 4` to check selection. Numerical differences in optical flow implementations may change trajectories.
+Pillow decodes images and the NumPy evaluator uses bit-packed contours. The local tests matched 672 J/F pairs from the [upstream metrics](https://github.com/davisvideochallenge/davis2017-evaluation/blob/master/davis2017/metrics.py). Replaying the archived Vote predictions with the new scorer reproduced all 61 J and F object means. The optional upstream reference test and two historical OpenCV tests skip when their dependencies are missing.
 
-Set DAVIS_METRICS to a local copy of the [official metrics file](https://github.com/davisvideochallenge/davis2017-evaluation/blob/master/davis2017/metrics.py) to enable reference checks, with its scientific Python dependencies installed. The local run matched all 672 reference pairs. The readable DIS tracker, compact DIS program and command-line runner with `--tracker dis` also agreed on all 77 predicted gold-fish masks. Earlier low-resolution pilot work is in [PILOT.md](PILOT.md).
+The [film notes](film/README.md) describe how to regenerate local renders. They show selected examples, including failures. Footage stays out of Git. Previous [DIS](DIS.md) and [49-offset Vote](TRANSPORT.md) experiments are preserved for comparison. Only those optional legacy implementations require OpenCV.

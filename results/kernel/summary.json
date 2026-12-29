@@ -1,0 +1,1071 @@
+{
+  "validation": {
+    "videos": 30,
+    "objects": 61,
+    "metrics": {
+      "Kernel": {
+        "J": 55.5429,
+        "F": 57.2291,
+        "JF": 56.386
+      },
+      "Vote": {
+        "J": 53.493,
+        "F": 55.1734,
+        "JF": 54.3332
+      },
+      "DIS": {
+        "J": 56.3804,
+        "F": 57.244,
+        "JF": 56.8122
+      },
+      "OSMN": {
+        "J": 52.538,
+        "F": 57.0631,
+        "JF": 54.8006
+      },
+      "OSVOS": {
+        "J": 56.6533,
+        "F": 63.8954,
+        "JF": 60.2743
+      },
+      "OnAVOS": {
+        "J": 61.6398,
+        "F": 69.1267,
+        "JF": 65.3833
+      },
+      "RGMP": {
+        "J": 64.799,
+        "F": 68.6361,
+        "JF": 66.7175
+      },
+      "STM": {
+        "J": 79.1669,
+        "F": 84.2549,
+        "JF": 81.7109
+      }
+    },
+    "entry": "Kernel",
+    "differences": {
+      "Vote": {
+        "delta": 2.0528,
+        "video_wins": 24,
+        "object_wins": 44,
+        "cluster_bootstrap_95": [
+          0.9651,
+          3.4004
+        ]
+      },
+      "DIS": {
+        "delta": -0.4262,
+        "video_wins": 14,
+        "object_wins": 23,
+        "cluster_bootstrap_95": [
+          -3.5341,
+          2.8294
+        ]
+      },
+      "OSMN": {
+        "delta": 1.5854,
+        "video_wins": 12,
+        "object_wins": 28,
+        "cluster_bootstrap_95": [
+          -4.0591,
+          6.8277
+        ]
+      },
+      "OSVOS": {
+        "delta": -3.8883,
+        "video_wins": 10,
+        "object_wins": 20,
+        "cluster_bootstrap_95": [
+          -10.304,
+          1.7974
+        ]
+      },
+      "OnAVOS": {
+        "delta": -8.9973,
+        "video_wins": 7,
+        "object_wins": 17,
+        "cluster_bootstrap_95": [
+          -15.4497,
+          -3.7832
+        ]
+      },
+      "RGMP": {
+        "delta": -10.3315,
+        "video_wins": 4,
+        "object_wins": 13,
+        "cluster_bootstrap_95": [
+          -15.7279,
+          -4.2801
+        ]
+      },
+      "STM": {
+        "delta": -25.3249,
+        "video_wins": 0,
+        "object_wins": 1,
+        "cluster_bootstrap_95": [
+          -29.8176,
+          -21.6379
+        ]
+      }
+    },
+    "per_video": {
+      "Kernel": {
+        "bike-packing": 41.6813,
+        "blackswan": 75.0044,
+        "bmx-trees": 45.4041,
+        "breakdance": 62.969,
+        "camel": 67.9894,
+        "car-roundabout": 72.7346,
+        "car-shadow": 50.4503,
+        "cows": 81.2913,
+        "dance-twirl": 69.7365,
+        "dog": 67.6542,
+        "dogs-jump": 70.5646,
+        "drift-chicane": 36.7494,
+        "drift-straight": 56.7837,
+        "goat": 57.3761,
+        "gold-fish": 70.7129,
+        "horsejump-high": 71.027,
+        "india": 41.7131,
+        "judo": 61.6711,
+        "kite-surf": 44.3943,
+        "lab-coat": 41.6507,
+        "libby": 74.4219,
+        "loading": 55.4893,
+        "mbike-trick": 59.5732,
+        "motocross-jump": 33.1309,
+        "paragliding-launch": 44.2357,
+        "parkour": 81.8279,
+        "pigs": 57.4611,
+        "scooter-black": 62.5844,
+        "shooting": 53.4975,
+        "soapbox": 56.8425
+      },
+      "Vote": {
+        "bike-packing": 43.0175,
+        "blackswan": 78.0379,
+        "bmx-trees": 46.5435,
+        "breakdance": 61.8772,
+        "camel": 65.9803,
+        "car-roundabout": 69.3844,
+        "car-shadow": 49.1455,
+        "cows": 81.6121,
+        "dance-twirl": 62.4096,
+        "dog": 65.2773,
+        "dogs-jump": 69.3503,
+        "drift-chicane": 24.362,
+        "drift-straight": 53.883,
+        "goat": 52.373,
+        "gold-fish": 69.7517,
+        "horsejump-high": 70.4301,
+        "india": 39.2943,
+        "judo": 55.7016,
+        "kite-surf": 43.1881,
+        "lab-coat": 40.6682,
+        "libby": 68.5816,
+        "loading": 55.4696,
+        "mbike-trick": 58.4923,
+        "motocross-jump": 31.6676,
+        "paragliding-launch": 44.6733,
+        "parkour": 79.6804,
+        "pigs": 59.4141,
+        "scooter-black": 50.8247,
+        "shooting": 52.3619,
+        "soapbox": 48.3372
+      },
+      "DIS": {
+        "bike-packing": 52.7947,
+        "blackswan": 68.3903,
+        "bmx-trees": 32.2967,
+        "breakdance": 60.2544,
+        "camel": 74.973,
+        "car-roundabout": 69.6076,
+        "car-shadow": 46.771,
+        "cows": 84.0361,
+        "dance-twirl": 70.2775,
+        "dog": 65.2612,
+        "dogs-jump": 51.8592,
+        "drift-chicane": 43.8466,
+        "drift-straight": 59.5898,
+        "goat": 66.0856,
+        "gold-fish": 72.8039,
+        "horsejump-high": 66.4211,
+        "india": 41.0777,
+        "judo": 64.9088,
+        "kite-surf": 43.9826,
+        "lab-coat": 43.4787,
+        "libby": 78.1193,
+        "loading": 58.251,
+        "mbike-trick": 61.0799,
+        "motocross-jump": 49.5908,
+        "paragliding-launch": 43.5274,
+        "parkour": 73.3542,
+        "pigs": 63.4436,
+        "scooter-black": 49.4449,
+        "shooting": 49.016,
+        "soapbox": 72.3397
+      },
+      "OSMN": {
+        "bike-packing": 50.235,
+        "blackswan": 91.31,
+        "bmx-trees": 54.4775,
+        "breakdance": 69.655,
+        "camel": 90.3,
+        "car-roundabout": 92.7,
+        "car-shadow": 91.365,
+        "cows": 86.86,
+        "dance-twirl": 74.365,
+        "dog": 86.14,
+        "dogs-jump": 42.0067,
+        "drift-chicane": 6.65,
+        "drift-straight": 62.08,
+        "goat": 77.54,
+        "gold-fish": 49.904,
+        "horsejump-high": 44.4125,
+        "india": 40.4117,
+        "judo": 51.215,
+        "kite-surf": 34.9567,
+        "lab-coat": 40.042,
+        "libby": 54.135,
+        "loading": 63.3033,
+        "mbike-trick": 74.615,
+        "motocross-jump": 39.1725,
+        "paragliding-launch": 48.0717,
+        "parkour": 89.71,
+        "pigs": 64.0817,
+        "scooter-black": 62.485,
+        "shooting": 48.085,
+        "soapbox": 48.1067
+      },
+      "OSVOS": {
+        "bike-packing": 65.965,
+        "blackswan": 95.855,
+        "bmx-trees": 60.21,
+        "breakdance": 74.16,
+        "camel": 87.5,
+        "car-roundabout": 85.82,
+        "car-shadow": 92.29,
+        "cows": 95.445,
+        "dance-twirl": 67.865,
+        "dog": 70.095,
+        "dogs-jump": 63.6483,
+        "drift-chicane": 80.155,
+        "drift-straight": 68.615,
+        "goat": 87.265,
+        "gold-fish": 55.178,
+        "horsejump-high": 75.6725,
+        "india": 57.215,
+        "judo": 50.5175,
+        "kite-surf": 52.0833,
+        "lab-coat": 25.073,
+        "libby": 68.71,
+        "loading": 58.6117,
+        "mbike-trick": 68.4,
+        "motocross-jump": 57.3225,
+        "paragliding-launch": 57.9317,
+        "parkour": 75.7,
+        "pigs": 55.6167,
+        "scooter-black": 44.49,
+        "shooting": 63.5467,
+        "soapbox": 51.63
+      },
+      "OnAVOS": {
+        "bike-packing": 76.535,
+        "blackswan": 97.665,
+        "bmx-trees": 64.02,
+        "breakdance": 78.225,
+        "camel": 86.635,
+        "car-roundabout": 96.125,
+        "car-shadow": 98.41,
+        "cows": 96.66,
+        "dance-twirl": 87.8,
+        "dog": 96.155,
+        "dogs-jump": 59.8783,
+        "drift-chicane": 94.095,
+        "drift-straight": 93.78,
+        "goat": 93.28,
+        "gold-fish": 68.209,
+        "horsejump-high": 87.55,
+        "india": 64.7917,
+        "judo": 56.245,
+        "kite-surf": 59.2667,
+        "lab-coat": 34.624,
+        "libby": 91.465,
+        "loading": 61.9283,
+        "mbike-trick": 68.025,
+        "motocross-jump": 33.66,
+        "paragliding-launch": 57.05,
+        "parkour": 94.38,
+        "pigs": 57.0217,
+        "scooter-black": 46.0425,
+        "shooting": 60.0417,
+        "soapbox": 48.4833
+      },
+      "RGMP": {
+        "bike-packing": 52.6175,
+        "blackswan": 97.32,
+        "bmx-trees": 55.055,
+        "breakdance": 61.135,
+        "camel": 80.05,
+        "car-roundabout": 92.71,
+        "car-shadow": 98.005,
+        "cows": 93.385,
+        "dance-twirl": 83.08,
+        "dog": 95.885,
+        "dogs-jump": 36.2633,
+        "drift-chicane": 70.165,
+        "drift-straight": 89.04,
+        "goat": 85.74,
+        "gold-fish": 80.911,
+        "horsejump-high": 84.495,
+        "india": 53.4667,
+        "judo": 81.0375,
+        "kite-surf": 32.775,
+        "lab-coat": 54.774,
+        "libby": 80.335,
+        "loading": 74.7417,
+        "mbike-trick": 77.32,
+        "motocross-jump": 50.5825,
+        "paragliding-launch": 45.685,
+        "parkour": 93.58,
+        "pigs": 78.3483,
+        "scooter-black": 48.23,
+        "shooting": 63.595,
+        "soapbox": 72.5383
+      },
+      "STM": {
+        "bike-packing": 82.4925,
+        "blackswan": 97.96,
+        "bmx-trees": 73.35,
+        "breakdance": 90.6,
+        "camel": 97.45,
+        "car-roundabout": 97.625,
+        "car-shadow": 98.26,
+        "cows": 96.765,
+        "dance-twirl": 86.615,
+        "dog": 96.705,
+        "dogs-jump": 94.2933,
+        "drift-chicane": 94.42,
+        "drift-straight": 94.77,
+        "goat": 92.46,
+        "gold-fish": 87.857,
+        "horsejump-high": 90.4875,
+        "india": 80.2133,
+        "judo": 88.3025,
+        "kite-surf": 58.2117,
+        "lab-coat": 56.45,
+        "libby": 93.945,
+        "loading": 90.4317,
+        "mbike-trick": 83.0975,
+        "motocross-jump": 85.6975,
+        "paragliding-launch": 61.4333,
+        "parkour": 96.195,
+        "pigs": 85.58,
+        "scooter-black": 86.9575,
+        "shooting": 69.6867,
+        "soapbox": 76.2467
+      }
+    }
+  },
+  "excluding_pilot": {
+    "videos": 27,
+    "objects": 57,
+    "metrics": {
+      "Kernel": {
+        "J": 55.6431,
+        "F": 56.6134,
+        "JF": 56.1283
+      },
+      "Vote": {
+        "J": 53.5014,
+        "F": 54.38,
+        "JF": 53.9407
+      },
+      "DIS": {
+        "J": 56.9831,
+        "F": 57.2079,
+        "JF": 57.0955
+      },
+      "OSMN": {
+        "J": 52.3577,
+        "F": 56.0084,
+        "JF": 54.1831
+      },
+      "OSVOS": {
+        "J": 56.2133,
+        "F": 62.7954,
+        "JF": 59.5044
+      },
+      "OnAVOS": {
+        "J": 60.9205,
+        "F": 67.8939,
+        "JF": 64.4072
+      },
+      "RGMP": {
+        "J": 64.833,
+        "F": 67.8689,
+        "JF": 66.351
+      },
+      "STM": {
+        "J": 79.4198,
+        "F": 83.5893,
+        "JF": 81.5046
+      }
+    },
+    "entry": "Kernel",
+    "differences": {
+      "Vote": {
+        "delta": 2.1876,
+        "video_wins": 23,
+        "object_wins": 42,
+        "cluster_bootstrap_95": [
+          1.0558,
+          3.6375
+        ]
+      },
+      "DIS": {
+        "delta": -0.9672,
+        "video_wins": 12,
+        "object_wins": 20,
+        "cluster_bootstrap_95": [
+          -4.0854,
+          2.336
+        ]
+      },
+      "OSMN": {
+        "delta": 1.9452,
+        "video_wins": 11,
+        "object_wins": 26,
+        "cluster_bootstrap_95": [
+          -3.8751,
+          7.5193
+        ]
+      },
+      "OSVOS": {
+        "delta": -3.3761,
+        "video_wins": 9,
+        "object_wins": 19,
+        "cluster_bootstrap_95": [
+          -10.0411,
+          2.596
+        ]
+      },
+      "OnAVOS": {
+        "delta": -8.2789,
+        "video_wins": 7,
+        "object_wins": 17,
+        "cluster_bootstrap_95": [
+          -14.9979,
+          -2.8164
+        ]
+      },
+      "RGMP": {
+        "delta": -10.2227,
+        "video_wins": 4,
+        "object_wins": 13,
+        "cluster_bootstrap_95": [
+          -16.0204,
+          -3.7092
+        ]
+      },
+      "STM": {
+        "delta": -25.3763,
+        "video_wins": 0,
+        "object_wins": 1,
+        "cluster_bootstrap_95": [
+          -30.1348,
+          -21.4952
+        ]
+      }
+    },
+    "per_video": {
+      "Kernel": {
+        "bike-packing": 41.6813,
+        "breakdance": 62.969,
+        "camel": 67.9894,
+        "car-roundabout": 72.7346,
+        "car-shadow": 50.4503,
+        "cows": 81.2913,
+        "dance-twirl": 69.7365,
+        "dog": 67.6542,
+        "dogs-jump": 70.5646,
+        "drift-chicane": 36.7494,
+        "drift-straight": 56.7837,
+        "goat": 57.3761,
+        "gold-fish": 70.7129,
+        "horsejump-high": 71.027,
+        "india": 41.7131,
+        "judo": 61.6711,
+        "kite-surf": 44.3943,
+        "lab-coat": 41.6507,
+        "loading": 55.4893,
+        "mbike-trick": 59.5732,
+        "motocross-jump": 33.1309,
+        "paragliding-launch": 44.2357,
+        "parkour": 81.8279,
+        "pigs": 57.4611,
+        "scooter-black": 62.5844,
+        "shooting": 53.4975,
+        "soapbox": 56.8425
+      },
+      "Vote": {
+        "bike-packing": 43.0175,
+        "breakdance": 61.8772,
+        "camel": 65.9803,
+        "car-roundabout": 69.3844,
+        "car-shadow": 49.1455,
+        "cows": 81.6121,
+        "dance-twirl": 62.4096,
+        "dog": 65.2773,
+        "dogs-jump": 69.3503,
+        "drift-chicane": 24.362,
+        "drift-straight": 53.883,
+        "goat": 52.373,
+        "gold-fish": 69.7517,
+        "horsejump-high": 70.4301,
+        "india": 39.2943,
+        "judo": 55.7016,
+        "kite-surf": 43.1881,
+        "lab-coat": 40.6682,
+        "loading": 55.4696,
+        "mbike-trick": 58.4923,
+        "motocross-jump": 31.6676,
+        "paragliding-launch": 44.6733,
+        "parkour": 79.6804,
+        "pigs": 59.4141,
+        "scooter-black": 50.8247,
+        "shooting": 52.3619,
+        "soapbox": 48.3372
+      },
+      "DIS": {
+        "bike-packing": 52.7947,
+        "breakdance": 60.2544,
+        "camel": 74.973,
+        "car-roundabout": 69.6076,
+        "car-shadow": 46.771,
+        "cows": 84.0361,
+        "dance-twirl": 70.2775,
+        "dog": 65.2612,
+        "dogs-jump": 51.8592,
+        "drift-chicane": 43.8466,
+        "drift-straight": 59.5898,
+        "goat": 66.0856,
+        "gold-fish": 72.8039,
+        "horsejump-high": 66.4211,
+        "india": 41.0777,
+        "judo": 64.9088,
+        "kite-surf": 43.9826,
+        "lab-coat": 43.4787,
+        "loading": 58.251,
+        "mbike-trick": 61.0799,
+        "motocross-jump": 49.5908,
+        "paragliding-launch": 43.5274,
+        "parkour": 73.3542,
+        "pigs": 63.4436,
+        "scooter-black": 49.4449,
+        "shooting": 49.016,
+        "soapbox": 72.3397
+      },
+      "OSMN": {
+        "bike-packing": 50.235,
+        "breakdance": 69.655,
+        "camel": 90.3,
+        "car-roundabout": 92.7,
+        "car-shadow": 91.365,
+        "cows": 86.86,
+        "dance-twirl": 74.365,
+        "dog": 86.14,
+        "dogs-jump": 42.0067,
+        "drift-chicane": 6.65,
+        "drift-straight": 62.08,
+        "goat": 77.54,
+        "gold-fish": 49.904,
+        "horsejump-high": 44.4125,
+        "india": 40.4117,
+        "judo": 51.215,
+        "kite-surf": 34.9567,
+        "lab-coat": 40.042,
+        "loading": 63.3033,
+        "mbike-trick": 74.615,
+        "motocross-jump": 39.1725,
+        "paragliding-launch": 48.0717,
+        "parkour": 89.71,
+        "pigs": 64.0817,
+        "scooter-black": 62.485,
+        "shooting": 48.085,
+        "soapbox": 48.1067
+      },
+      "OSVOS": {
+        "bike-packing": 65.965,
+        "breakdance": 74.16,
+        "camel": 87.5,
+        "car-roundabout": 85.82,
+        "car-shadow": 92.29,
+        "cows": 95.445,
+        "dance-twirl": 67.865,
+        "dog": 70.095,
+        "dogs-jump": 63.6483,
+        "drift-chicane": 80.155,
+        "drift-straight": 68.615,
+        "goat": 87.265,
+        "gold-fish": 55.178,
+        "horsejump-high": 75.6725,
+        "india": 57.215,
+        "judo": 50.5175,
+        "kite-surf": 52.0833,
+        "lab-coat": 25.073,
+        "loading": 58.6117,
+        "mbike-trick": 68.4,
+        "motocross-jump": 57.3225,
+        "paragliding-launch": 57.9317,
+        "parkour": 75.7,
+        "pigs": 55.6167,
+        "scooter-black": 44.49,
+        "shooting": 63.5467,
+        "soapbox": 51.63
+      },
+      "OnAVOS": {
+        "bike-packing": 76.535,
+        "breakdance": 78.225,
+        "camel": 86.635,
+        "car-roundabout": 96.125,
+        "car-shadow": 98.41,
+        "cows": 96.66,
+        "dance-twirl": 87.8,
+        "dog": 96.155,
+        "dogs-jump": 59.8783,
+        "drift-chicane": 94.095,
+        "drift-straight": 93.78,
+        "goat": 93.28,
+        "gold-fish": 68.209,
+        "horsejump-high": 87.55,
+        "india": 64.7917,
+        "judo": 56.245,
+        "kite-surf": 59.2667,
+        "lab-coat": 34.624,
+        "loading": 61.9283,
+        "mbike-trick": 68.025,
+        "motocross-jump": 33.66,
+        "paragliding-launch": 57.05,
+        "parkour": 94.38,
+        "pigs": 57.0217,
+        "scooter-black": 46.0425,
+        "shooting": 60.0417,
+        "soapbox": 48.4833
+      },
+      "RGMP": {
+        "bike-packing": 52.6175,
+        "breakdance": 61.135,
+        "camel": 80.05,
+        "car-roundabout": 92.71,
+        "car-shadow": 98.005,
+        "cows": 93.385,
+        "dance-twirl": 83.08,
+        "dog": 95.885,
+        "dogs-jump": 36.2633,
+        "drift-chicane": 70.165,
+        "drift-straight": 89.04,
+        "goat": 85.74,
+        "gold-fish": 80.911,
+        "horsejump-high": 84.495,
+        "india": 53.4667,
+        "judo": 81.0375,
+        "kite-surf": 32.775,
+        "lab-coat": 54.774,
+        "loading": 74.7417,
+        "mbike-trick": 77.32,
+        "motocross-jump": 50.5825,
+        "paragliding-launch": 45.685,
+        "parkour": 93.58,
+        "pigs": 78.3483,
+        "scooter-black": 48.23,
+        "shooting": 63.595,
+        "soapbox": 72.5383
+      },
+      "STM": {
+        "bike-packing": 82.4925,
+        "breakdance": 90.6,
+        "camel": 97.45,
+        "car-roundabout": 97.625,
+        "car-shadow": 98.26,
+        "cows": 96.765,
+        "dance-twirl": 86.615,
+        "dog": 96.705,
+        "dogs-jump": 94.2933,
+        "drift-chicane": 94.42,
+        "drift-straight": 94.77,
+        "goat": 92.46,
+        "gold-fish": 87.857,
+        "horsejump-high": 90.4875,
+        "india": 80.2133,
+        "judo": 88.3025,
+        "kite-surf": 58.2117,
+        "lab-coat": 56.45,
+        "loading": 90.4317,
+        "mbike-trick": 83.0975,
+        "motocross-jump": 85.6975,
+        "paragliding-launch": 61.4333,
+        "parkour": 96.195,
+        "pigs": 85.58,
+        "scooter-black": 86.9575,
+        "shooting": 69.6867,
+        "soapbox": 76.2467
+      }
+    }
+  },
+  "replication": {
+    "videos": 45,
+    "objects": 113,
+    "metrics": {
+      "Kernel": {
+        "J": 52.8878,
+        "F": 56.6986,
+        "JF": 54.7932
+      },
+      "Vote": {
+        "J": 52.4076,
+        "F": 55.9508,
+        "JF": 54.1792
+      },
+      "DIS": {
+        "J": 54.1645,
+        "F": 58.6093,
+        "JF": 56.3869
+      }
+    },
+    "entry": "Kernel",
+    "differences": {
+      "Vote": {
+        "delta": 0.614,
+        "video_wins": 27,
+        "object_wins": 73,
+        "cluster_bootstrap_95": [
+          -0.0884,
+          1.3972
+        ]
+      },
+      "DIS": {
+        "delta": -1.5937,
+        "video_wins": 12,
+        "object_wins": 39,
+        "cluster_bootstrap_95": [
+          -3.5401,
+          0.1567
+        ]
+      }
+    },
+    "per_video": {
+      "Kernel": {
+        "boat": 42.3942,
+        "boxing-fisheye": 49.7654,
+        "bus": 78.9445,
+        "cat-girl": 66.9223,
+        "classic-car": 51.2014,
+        "color-run": 59.8402,
+        "crossing": 63.9085,
+        "dancing": 45.0157,
+        "disc-jockey": 48.7084,
+        "dogs-scale": 39.5497,
+        "drone": 50.0957,
+        "elephant": 58.1529,
+        "flamingo": 68.9467,
+        "hike": 92.2002,
+        "hockey": 45.1366,
+        "kid-football": 62.2888,
+        "kite-walk": 65.5997,
+        "lady-running": 59.2387,
+        "lindy-hop": 42.1743,
+        "lucia": 90.4715,
+        "mallard-fly": 61.7141,
+        "mallard-water": 75.2875,
+        "miami-surf": 61.3076,
+        "motorbike": 35.912,
+        "night-race": 53.1325,
+        "paragliding": 87.1241,
+        "planes-water": 46.9956,
+        "rallye": 47.9881,
+        "rhino": 70.3288,
+        "rollerblade": 85.0683,
+        "schoolgirls": 44.6071,
+        "scooter-board": 31.042,
+        "scooter-gray": 39.687,
+        "sheep": 59.7987,
+        "skate-park": 50.123,
+        "snowboard": 75.1743,
+        "soccerball": 7.7622,
+        "stroller": 75.069,
+        "stunt": 47.3159,
+        "tractor-sand": 46.2545,
+        "train": 76.9847,
+        "tuk-tuk": 56.0118,
+        "upside-down": 66.1938,
+        "varanus-cage": 30.7681,
+        "walking": 62.9146
+      },
+      "Vote": {
+        "boat": 40.575,
+        "boxing-fisheye": 49.1115,
+        "bus": 79.2768,
+        "cat-girl": 66.8994,
+        "classic-car": 50.5886,
+        "color-run": 59.6431,
+        "crossing": 56.6757,
+        "dancing": 42.3017,
+        "disc-jockey": 48.1179,
+        "dogs-scale": 39.6805,
+        "drone": 48.9757,
+        "elephant": 56.8635,
+        "flamingo": 67.52,
+        "hike": 91.2885,
+        "hockey": 44.1164,
+        "kid-football": 62.7789,
+        "kite-walk": 65.9168,
+        "lady-running": 57.5743,
+        "lindy-hop": 43.5415,
+        "lucia": 90.529,
+        "mallard-fly": 61.7393,
+        "mallard-water": 80.56,
+        "miami-surf": 61.8757,
+        "motorbike": 32.6211,
+        "night-race": 50.1141,
+        "paragliding": 88.0865,
+        "planes-water": 46.745,
+        "rallye": 42.6015,
+        "rhino": 68.5987,
+        "rollerblade": 81.854,
+        "schoolgirls": 46.1327,
+        "scooter-board": 26.494,
+        "scooter-gray": 41.6894,
+        "sheep": 59.9826,
+        "skate-park": 49.9659,
+        "snowboard": 80.0031,
+        "soccerball": 7.9251,
+        "stroller": 74.2924,
+        "stunt": 44.4547,
+        "tractor-sand": 42.4865,
+        "train": 72.1604,
+        "tuk-tuk": 56.0911,
+        "upside-down": 65.4772,
+        "varanus-cage": 37.9773,
+        "walking": 64.0542
+      },
+      "DIS": {
+        "boat": 44.6008,
+        "boxing-fisheye": 49.9191,
+        "bus": 80.7879,
+        "cat-girl": 61.1033,
+        "classic-car": 54.5386,
+        "color-run": 61.3769,
+        "crossing": 66.6774,
+        "dancing": 45.2758,
+        "disc-jockey": 51.2333,
+        "dogs-scale": 33.956,
+        "drone": 50.9519,
+        "elephant": 69.2208,
+        "flamingo": 76.4064,
+        "hike": 93.5687,
+        "hockey": 69.8647,
+        "kid-football": 54.0353,
+        "kite-walk": 66.1116,
+        "lady-running": 51.54,
+        "lindy-hop": 46.3544,
+        "lucia": 90.9495,
+        "mallard-fly": 67.2365,
+        "mallard-water": 75.7662,
+        "miami-surf": 55.5706,
+        "motorbike": 42.463,
+        "night-race": 54.9978,
+        "paragliding": 85.824,
+        "planes-water": 53.7835,
+        "rallye": 55.7917,
+        "rhino": 71.2963,
+        "rollerblade": 76.6572,
+        "schoolgirls": 48.6573,
+        "scooter-board": 26.5424,
+        "scooter-gray": 45.7551,
+        "sheep": 64.3822,
+        "skate-park": 57.0164,
+        "snowboard": 70.4436,
+        "soccerball": 8.2379,
+        "stroller": 76.6023,
+        "stunt": 44.1362,
+        "tractor-sand": 48.1487,
+        "train": 75.5681,
+        "tuk-tuk": 60.3456,
+        "upside-down": 67.0043,
+        "varanus-cage": 34.2053,
+        "walking": 60.9673
+      }
+    }
+  },
+  "transfer": {
+    "videos": 14,
+    "objects": 24,
+    "metrics": {
+      "Kernel": {
+        "J": 62.8924,
+        "F": 64.6745,
+        "JF": 63.7834
+      },
+      "NumPy": {
+        "J": 52.3459,
+        "F": 52.0137,
+        "JF": 52.1798
+      }
+    },
+    "entry": "Kernel",
+    "differences": {
+      "NumPy": {
+        "delta": 11.6037,
+        "video_wins": 11,
+        "object_wins": 21,
+        "cluster_bootstrap_95": [
+          6.0167,
+          18.9223
+        ]
+      }
+    },
+    "per_video": {
+      "Kernel": {
+        "bird_of_paradise": 86.3784,
+        "birdfall": 73.5478,
+        "bmx": 40.8771,
+        "cheetah": 38.8635,
+        "drift": 80.558,
+        "frog": 81.1128,
+        "girl": 83.3737,
+        "hummingbird": 57.701,
+        "monkey": 64.0259,
+        "monkeydog": 70.801,
+        "parachute": 96.3015,
+        "penguin": 53.0535,
+        "soldier": 68.3035,
+        "worm": 81.8371
+      },
+      "NumPy": {
+        "bird_of_paradise": 85.5646,
+        "birdfall": 4.907,
+        "bmx": 33.0888,
+        "cheetah": 18.9821,
+        "drift": 62.1601,
+        "frog": 82.6648,
+        "girl": 76.8765,
+        "hummingbird": 53.8358,
+        "monkey": 64.061,
+        "monkeydog": 49.2883,
+        "parachute": 93.4986,
+        "penguin": 43.6102,
+        "soldier": 64.1448,
+        "worm": 84.2263
+      }
+    }
+  },
+  "matched": {
+    "videos": 14,
+    "objects": 24,
+    "metrics": {
+      "Stride2": {
+        "J": 64.0501,
+        "F": 63.6301,
+        "JF": 63.8401
+      },
+      "Stride1": {
+        "J": 62.3516,
+        "F": 63.8169,
+        "JF": 63.0842
+      }
+    },
+    "entry": "Stride2",
+    "differences": {
+      "Stride1": {
+        "delta": 0.7559,
+        "video_wins": 10,
+        "object_wins": 15,
+        "cluster_bootstrap_95": [
+          -4.7224,
+          4.928
+        ]
+      }
+    },
+    "per_video": {
+      "Stride2": {
+        "bird_of_paradise": 86.4166,
+        "birdfall": 74.8485,
+        "bmx": 43.1085,
+        "cheetah": 32.4218,
+        "drift": 80.8735,
+        "frog": 83.7547,
+        "girl": 73.9317,
+        "hummingbird": 52.5838,
+        "monkey": 64.1535,
+        "monkeydog": 54.2834,
+        "parachute": 96.5276,
+        "penguin": 61.0663,
+        "soldier": 74.2593,
+        "worm": 85.3306
+      },
+      "Stride1": {
+        "bird_of_paradise": 86.2924,
+        "birdfall": 72.9347,
+        "bmx": 39.7431,
+        "cheetah": 36.7089,
+        "drift": 80.51,
+        "frog": 81.1418,
+        "girl": 81.702,
+        "hummingbird": 57.4869,
+        "monkey": 63.9257,
+        "monkeydog": 70.2778,
+        "parachute": 96.2715,
+        "penguin": 52.2128,
+        "soldier": 67.2528,
+        "worm": 81.77
+      }
+    }
+  },
+  "attributes": {
+    "motion_blur": {
+      "objects": 9,
+      "videos": 5,
+      "J": 51.4311,
+      "F": 59.3071,
+      "JF": 55.3691
+    },
+    "appearance_change": {
+      "objects": 6,
+      "videos": 4,
+      "J": 73.2741,
+      "F": 74.729,
+      "JF": 74.0015
+    },
+    "deformation": {
+      "objects": 13,
+      "videos": 9,
+      "J": 57.9504,
+      "F": 64.3785,
+      "JF": 61.1645
+    },
+    "occlusion": {
+      "objects": 14,
+      "videos": 5,
+      "J": 54.5917,
+      "F": 53.1684,
+      "JF": 53.88
+    },
+    "slow_motion": {
+      "objects": 2,
+      "videos": 2,
+      "J": 78.8876,
+      "F": 84.0623,
+      "JF": 81.475
+    },
+    "interaction": {
+      "objects": 6,
+      "videos": 3,
+      "J": 50.9652,
+      "F": 55.9004,
+      "JF": 53.4328
+    }
+  }
+}

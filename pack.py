@@ -2,7 +2,7 @@
 from pathlib import Path
 import zlib
 
-for name in ['motion','vote']:
+for name in ['motion','vote','kernel']:
     source = Path(name+'.py').read_bytes()
     payload = zlib.compress(source, level=9, wbits=-15)
     assert zlib.decompress(payload, wbits=-15) == source

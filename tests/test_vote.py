@@ -1,15 +1,14 @@
-"""The default estimator uses no optical flow, coordinate remap, or tracking API."""
+"""The archived voting estimator uses no optical flow, coordinate remap, or tracking API."""
 import ast
 import hashlib
 from pathlib import Path
 import unittest
 import zlib
 
-import cv2
+from importlib.util import find_spec
 import numpy as np
 
 import predict
-import vote
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -21,13 +20,16 @@ class VoteTests(unittest.TestCase):
             self.assertEqual(sha, hashlib.sha256((ROOT/file).read_bytes()).hexdigest())
         source = (ROOT/'vote.py').read_bytes()
         self.assertEqual(zlib.decompress((ROOT/'film/vote.deflate').read_bytes(), -15), source)
-        self.assertIs(predict.vote_track, vote.track)
         tree = ast.parse(source)
         ops = {node.attr for node in ast.walk(tree) if isinstance(node, ast.Attribute)
                and isinstance(node.value, ast.Name) and node.value.id == 'c'}
         self.assertEqual(ops, {'absdiff', 'blur', 'copyMakeBorder', 'cvtColor', 'resize'})
 
+    @unittest.skipUnless(find_spec("cv2"), "optional legacy vote test")
     def test_stream_and_labels(self):
+        import cv2
+        import vote
+        self.assertIs(predict.vote_track, vote.track)
         cv2.setNumThreads(1)
         for count in (1, 3, 6):
             labels = np.zeros((99, 173), np.uint8)

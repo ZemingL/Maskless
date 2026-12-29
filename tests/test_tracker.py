@@ -2,10 +2,8 @@
 from pathlib import Path
 import hashlib
 import unittest
-import cv2
+from importlib.util import find_spec
 import numpy as np
-import motion
-import readable
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -17,7 +15,11 @@ class Tracker(unittest.TestCase):
                 digest, filename = line.split()
                 self.assertEqual(hashlib.sha256((ROOT/filename).read_bytes()).hexdigest(), digest)
 
+    @unittest.skipUnless(find_spec("cv2"), "optional legacy DIS test")
     def test_equivalence(self):
+        import cv2
+        import motion
+        import readable
         cv2.setNumThreads(1)
         rng = np.random.default_rng(801)
         frame = rng.integers(0, 256, (97, 171, 3), dtype='B')

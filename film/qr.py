@@ -6,7 +6,7 @@ import qrcode
 import zxingcpp
 
 root = Path(__file__).resolve().parents[1]
-for name in ['track.py','motion.py','numpy_only/fused.py','vote.py']:
+for name in ['track.py','motion.py','numpy_only/fused.py','vote.py','kernel.py']:
     src = root / name
     if not src.exists():
         continue
