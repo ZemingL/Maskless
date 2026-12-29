@@ -8,7 +8,7 @@ url='https://data.vision.ee.ethz.ch/csergi/share/davis/DAVIS-2017-trainval-480p.
 clips=('bmx-trees','blackswan','libby')
 def part(span,dst):
  if not dst.exists():
-  subprocess.run(['curl','-fsSL','--retry','2','--max-time','45','--max-filesize','16000000','-r',span,url,'-o',str(dst)+'.tmp'],check=True)
+  subprocess.run(['curl','-fsSL','--retry','2','--max-time','45','--max-filesize','48000000','-r',span,url,'-o',str(dst)+'.tmp'],check=True)
   Path(str(dst)+'.tmp').replace(dst)
 def extract(pair):
  q,kind=pair

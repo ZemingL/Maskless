@@ -1,0 +1,8 @@
+bear
+car-turn
+dog-gooses
+koala
+dance-jump
+longboard
+surf
+motocross-bumps
