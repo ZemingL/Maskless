@@ -2,3 +2,6 @@
 __pycache__/
 
 .venv/
+
+# Local render contains footage from the DAVIS dataset.
+film/*.mp4
