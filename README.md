@@ -1,6 +1,8 @@
 # Maskless
 
-**A video segmenter that fits in one QR code.** Label the objects in the first frame and Maskless follows them through the rest of the video. The tracking algorithm fits in **1,492 bytes of Python**. It uses no trained weights, optical flow or OpenCV.
+**[Read the preprint (PDF)](paper/Maskless.pdf)** · [16 published baselines](paper/panel/README.md) · [Reproduce the paper](paper/README.md) · [Refined source QR](paper/figures/refine.png)
+
+**A video segmenter that fits in one QR code.** Label the objects in the first frame and Maskless follows them through the rest of the video. The original tracker in the demo fits in **1,492 bytes of Python**. It uses no trained weights, optical flow or OpenCV.
 
 [![Original footage on the left and Maskless predictions on the right. Click to open the full video.](demo/preview.webp)](demo/Maskless.mp4)
 
@@ -8,9 +10,20 @@
 
 The left panel shows the input. On the right, only the first frame is labeled by a human. Each color follows one object. The full video includes a failure where the tracker mistakes grass for part of a dog.
 
+## Preprint results
+
+The [1,829-byte refined tracker](refine.py) uses object-level motion proposals and local intensity to align boundaries. It scores **57.54 J&F** on DAVIS 2017 validation. That is above the published OSMN (54.80) and MuG-W (56.02) scores and below FAVOS (58.20). The [paper](paper/Maskless.pdf) includes paired intervals, 16 historical methods, six ablation runs and the 14-clip VOT transfer test. The [versioned preprint](https://github.com/ZemingL/Maskless/tree/preprint-v1) includes the full source and measurements.
+
+| Version | DAVIS 2017 val | SegTrack v2 | VOT-ST2021 subset |
+| --- | ---: | ---: | ---: |
+| [Core](kernel.py) · 1,492 bytes | 56.39 | 63.78 | 15.90 |
+| [Refined](refine_readable.py) · 1,829 bytes | **57.54** | **65.39** | **19.61** |
+
+The VOT subset was new to both trackers. We use first-frame-only, no-reset J&F on 14 clips, a project evaluation separate from the official VOT protocol. Small targets remain difficult. See [all results and caveats](paper/README.md#reading-the-comparisons).
+
 ## Maskless vs. OSMN
 
-On **DAVIS 2017 validation**, Maskless scored **56.39 J&F**, 1.59 points above the published score for [OSMN (Yang et al., CVPR 2018)](https://openaccess.thecvf.com/content_cvpr_2018/papers/Yang_Efficient_Video_Object_CVPR_2018_paper.pdf). Both scores cover the same 61 objects in 30 videos.
+On **DAVIS 2017 validation**, the original Maskless core scored **56.39 J&F**, 1.59 points above the published score for [OSMN (Yang et al., CVPR 2018)](https://openaccess.thecvf.com/content_cvpr_2018/papers/Yang_Efficient_Video_Object_CVPR_2018_paper.pdf). Both scores cover the same 61 objects in 30 videos.
 
 | Method | What was measured | Region J ↑ | Boundary F ↑ | Mean J&F ↑ |
 | :--- | :--- | ---: | ---: | ---: |
@@ -41,6 +54,7 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python predict.py input.mp4 first-mask.png new-output
+python predict.py input.mp4 first-mask.png refined-output --tracker refine
 ```
 
 A folder of JPEGs also works. FFmpeg is needed for video files and film exports. Use a grayscale or indexed PNG the same size as the first decoded frame, with background 0 and object IDs 1 through N. Binary 0/255 works too. Use `--void255` to ignore 255 for a DAVIS mask. The first output, 00001.png, is the prediction for the second frame.

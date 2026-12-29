@@ -1,0 +1,250 @@
+{
+  "by_object_count": {
+    "1": {
+      "videos": 13,
+      "objects": 13,
+      "Maskless": 65.7684,
+      "OSMN": 74.8315,
+      "delta": -9.0632
+    },
+    "2": {
+      "videos": 7,
+      "objects": 14,
+      "Maskless": 53.5817,
+      "OSMN": 53.8018,
+      "delta": -0.2201
+    },
+    "3": {
+      "videos": 8,
+      "objects": 24,
+      "Maskless": 53.0248,
+      "OSMN": 48.6279,
+      "delta": 4.3969
+    },
+    "5": {
+      "videos": 2,
+      "objects": 10,
+      "Maskless": 56.1818,
+      "OSMN": 44.973,
+      "delta": 11.2088
+    },
+    "multiple": {
+      "videos": 17,
+      "objects": 48,
+      "Maskless": 53.8449,
+      "OSMN": 49.3755,
+      "delta": 4.4694
+    },
+    "objects": {
+      "videos": 30,
+      "objects": 61,
+      "Maskless": 56.386,
+      "OSMN": 54.8006,
+      "delta": 1.5854
+    },
+    "videos": {
+      "videos": 30,
+      "objects": 61,
+      "Maskless": 58.8874,
+      "OSMN": 60.9464,
+      "delta": -2.059
+    },
+    "gold-fish": {
+      "videos": 1,
+      "objects": 5,
+      "Maskless": 70.7129,
+      "OSMN": 49.904,
+      "delta": 20.8089
+    },
+    "without_goldfish": {
+      "videos": 29,
+      "objects": 56,
+      "Maskless": 55.1068,
+      "OSMN": 55.2378,
+      "delta": -0.131
+    }
+  },
+  "refined_by_object_count": {
+    "1": {
+      "videos": 13,
+      "objects": 13,
+      "Maskless": 67.3777,
+      "OSMN": 74.8315,
+      "delta": -7.4539
+    },
+    "2": {
+      "videos": 7,
+      "objects": 14,
+      "Maskless": 55.9425,
+      "OSMN": 53.8018,
+      "delta": 2.1407
+    },
+    "3": {
+      "videos": 8,
+      "objects": 24,
+      "Maskless": 53.01,
+      "OSMN": 48.6279,
+      "delta": 4.3821
+    },
+    "5": {
+      "videos": 2,
+      "objects": 10,
+      "Maskless": 57.8479,
+      "OSMN": 44.973,
+      "delta": 12.8749
+    },
+    "multiple": {
+      "videos": 17,
+      "objects": 48,
+      "Maskless": 54.8732,
+      "OSMN": 49.3755,
+      "delta": 5.4977
+    },
+    "objects": {
+      "videos": 30,
+      "objects": 61,
+      "Maskless": 57.5381,
+      "OSMN": 54.8006,
+      "delta": 2.7375
+    },
+    "videos": {
+      "videos": 30,
+      "objects": 61,
+      "Maskless": 60.2428,
+      "OSMN": 60.9464,
+      "delta": -0.7036
+    },
+    "gold-fish": {
+      "videos": 1,
+      "objects": 5,
+      "Maskless": 72.701,
+      "OSMN": 49.904,
+      "delta": 22.797
+    },
+    "without_goldfish": {
+      "videos": 29,
+      "objects": 56,
+      "Maskless": 56.1842,
+      "OSMN": 55.2378,
+      "delta": 0.9465
+    }
+  },
+  "DAVIS": {
+    "videos": 30,
+    "objects": 61,
+    "metrics": {
+      "Maskless": {
+        "J": 55.5429,
+        "F": 57.2291,
+        "JF": 56.386
+      },
+      "hard": {
+        "J": 55.2055,
+        "F": 56.6793,
+        "JF": 55.9424
+      },
+      "local": {
+        "J": 49.7185,
+        "F": 53.1874,
+        "JF": 51.4529
+      },
+      "fixed": {
+        "J": 53.5326,
+        "F": 55.9312,
+        "JF": 54.7319
+      }
+    },
+    "entry": "Maskless",
+    "differences": {
+      "hard": {
+        "delta": 0.4436,
+        "video_wins": 13,
+        "object_wins": 31,
+        "cluster_bootstrap_95": [
+          -1.1276,
+          2.5252
+        ]
+      },
+      "local": {
+        "delta": 4.9331,
+        "video_wins": 25,
+        "object_wins": 43,
+        "cluster_bootstrap_95": [
+          2.6305,
+          7.6431
+        ]
+      },
+      "fixed": {
+        "delta": 1.6541,
+        "video_wins": 17,
+        "object_wins": 38,
+        "cluster_bootstrap_95": [
+          -0.1227,
+          3.6006
+        ]
+      }
+    }
+  },
+  "dogs-jump": {
+    "Maskless": 70.5646,
+    "hard": 67.8874,
+    "local": 47.7048,
+    "fixed": 76.1193
+  },
+  "SegTrack": {
+    "videos": 14,
+    "objects": 24,
+    "metrics": {
+      "Maskless": {
+        "J": 62.8924,
+        "F": 64.6745,
+        "JF": 63.7834
+      },
+      "hard": {
+        "J": 64.0056,
+        "F": 65.4448,
+        "JF": 64.7252
+      },
+      "local": {
+        "J": 56.3571,
+        "F": 57.9878,
+        "JF": 57.1725
+      },
+      "fixed": {
+        "J": 59.886,
+        "F": 61.1397,
+        "JF": 60.5128
+      }
+    },
+    "entry": "Maskless",
+    "differences": {
+      "hard": {
+        "delta": -0.9418,
+        "video_wins": 6,
+        "object_wins": 10,
+        "cluster_bootstrap_95": [
+          -2.8166,
+          0.5961
+        ]
+      },
+      "local": {
+        "delta": 6.611,
+        "video_wins": 13,
+        "object_wins": 19,
+        "cluster_bootstrap_95": [
+          2.064,
+          13.6739
+        ]
+      },
+      "fixed": {
+        "delta": 3.2706,
+        "video_wins": 7,
+        "object_wins": 13,
+        "cluster_bootstrap_95": [
+          -0.5407,
+          9.2683
+        ]
+      }
+    }
+  }
+}

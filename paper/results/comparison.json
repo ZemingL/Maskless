@@ -1,0 +1,606 @@
+{
+  "validation": {
+    "videos": 30,
+    "objects": 61,
+    "metrics": {
+      "Core": {
+        "J": 55.5429,
+        "F": 57.2291,
+        "JF": 56.386
+      },
+      "Refined": {
+        "J": 55.4861,
+        "F": 59.5901,
+        "JF": 57.5381
+      },
+      "OSVOS": {
+        "J": 56.6533,
+        "F": 63.8954,
+        "JF": 60.2743
+      },
+      "OnAVOS": {
+        "J": 61.6398,
+        "F": 69.1267,
+        "JF": 65.3833
+      },
+      "CINM": {
+        "J": 67.1974,
+        "F": 73.9764,
+        "JF": 70.5869
+      },
+      "FAVOS": {
+        "J": 54.5626,
+        "F": 61.8392,
+        "JF": 58.2009
+      },
+      "OSMN": {
+        "J": 52.538,
+        "F": 57.0631,
+        "JF": 54.8006
+      },
+      "OSVOS-S": {
+        "J": 64.687,
+        "F": 71.332,
+        "JF": 68.0095
+      },
+      "PReMVOS": {
+        "J": 73.917,
+        "F": 81.7484,
+        "JF": 77.8327
+      },
+      "RGMP": {
+        "J": 64.799,
+        "F": 68.6361,
+        "JF": 66.7175
+      },
+      "VOSwL": {
+        "J": 57.988,
+        "F": 63.4585,
+        "JF": 60.7233
+      },
+      "AGAME": {
+        "J": 68.4946,
+        "F": 73.6079,
+        "JF": 71.0512
+      },
+      "FEELVOS": {
+        "J": 69.0559,
+        "F": 74.0023,
+        "JF": 71.5291
+      },
+      "MHP-VOS": {
+        "J": 73.4016,
+        "F": 78.9011,
+        "JF": 76.1514
+      },
+      "RANet": {
+        "J": 63.2492,
+        "F": 68.1926,
+        "JF": 65.7209
+      },
+      "RVOS": {
+        "J": 57.5426,
+        "F": 63.5567,
+        "JF": 60.5497
+      },
+      "STM": {
+        "J": 79.1669,
+        "F": 84.2549,
+        "JF": 81.7109
+      },
+      "MuG-W": {
+        "J": 54.0803,
+        "F": 57.9582,
+        "JF": 56.0193
+      }
+    },
+    "entry": "Refined",
+    "differences": {
+      "Core": {
+        "delta": 1.1521,
+        "video_wins": 20,
+        "object_wins": 39,
+        "cluster_bootstrap_95": [
+          0.3337,
+          1.9986
+        ]
+      },
+      "OSVOS": {
+        "delta": -2.7363,
+        "video_wins": 9,
+        "object_wins": 20,
+        "cluster_bootstrap_95": [
+          -9.1043,
+          2.9698
+        ]
+      },
+      "OnAVOS": {
+        "delta": -7.8452,
+        "video_wins": 6,
+        "object_wins": 17,
+        "cluster_bootstrap_95": [
+          -14.1001,
+          -2.6796
+        ]
+      },
+      "CINM": {
+        "delta": -13.0488,
+        "video_wins": 2,
+        "object_wins": 9,
+        "cluster_bootstrap_95": [
+          -16.5656,
+          -9.4987
+        ]
+      },
+      "FAVOS": {
+        "delta": -0.6628,
+        "video_wins": 12,
+        "object_wins": 32,
+        "cluster_bootstrap_95": [
+          -6.69,
+          4.2483
+        ]
+      },
+      "OSMN": {
+        "delta": 2.7375,
+        "video_wins": 12,
+        "object_wins": 28,
+        "cluster_bootstrap_95": [
+          -2.9694,
+          8.0701
+        ]
+      },
+      "OSVOS-S": {
+        "delta": -10.4714,
+        "video_wins": 5,
+        "object_wins": 12,
+        "cluster_bootstrap_95": [
+          -16.1857,
+          -5.6271
+        ]
+      },
+      "PReMVOS": {
+        "delta": -20.2946,
+        "video_wins": 1,
+        "object_wins": 2,
+        "cluster_bootstrap_95": [
+          -23.679,
+          -16.8656
+        ]
+      },
+      "RGMP": {
+        "delta": -9.1795,
+        "video_wins": 5,
+        "object_wins": 16,
+        "cluster_bootstrap_95": [
+          -14.8932,
+          -2.9388
+        ]
+      },
+      "VOSwL": {
+        "delta": -3.1852,
+        "video_wins": 9,
+        "object_wins": 20,
+        "cluster_bootstrap_95": [
+          -9.9927,
+          3.6369
+        ]
+      },
+      "AGAME": {
+        "delta": -13.5131,
+        "video_wins": 4,
+        "object_wins": 10,
+        "cluster_bootstrap_95": [
+          -19.7122,
+          -7.3626
+        ]
+      },
+      "FEELVOS": {
+        "delta": -13.991,
+        "video_wins": 4,
+        "object_wins": 9,
+        "cluster_bootstrap_95": [
+          -19.0166,
+          -9.1122
+        ]
+      },
+      "MHP-VOS": {
+        "delta": -18.6133,
+        "video_wins": 0,
+        "object_wins": 3,
+        "cluster_bootstrap_95": [
+          -22.3315,
+          -15.7237
+        ]
+      },
+      "RANet": {
+        "delta": -8.1828,
+        "video_wins": 4,
+        "object_wins": 12,
+        "cluster_bootstrap_95": [
+          -13.7307,
+          -2.9563
+        ]
+      },
+      "RVOS": {
+        "delta": -3.0116,
+        "video_wins": 13,
+        "object_wins": 27,
+        "cluster_bootstrap_95": [
+          -9.1286,
+          2.5139
+        ]
+      },
+      "STM": {
+        "delta": -24.1728,
+        "video_wins": 0,
+        "object_wins": 1,
+        "cluster_bootstrap_95": [
+          -28.7984,
+          -20.3423
+        ]
+      },
+      "MuG-W": {
+        "delta": 1.5188,
+        "video_wins": 14,
+        "object_wins": 30,
+        "cluster_bootstrap_95": [
+          -2.975,
+          5.75
+        ]
+      }
+    },
+    "video_mean": {
+      "Core": 58.8874,
+      "Refined": 60.2428,
+      "OSVOS": 67.0862,
+      "OnAVOS": 73.6016,
+      "CINM": 74.8578,
+      "FAVOS": 66.9018,
+      "OSMN": 60.9464,
+      "OSVOS-S": 75.5868,
+      "PReMVOS": 82.3295,
+      "RGMP": 72.0955,
+      "VOSwL": 68.2968,
+      "AGAME": 77.149,
+      "FEELVOS": 76.2075,
+      "MHP-VOS": 81.3138,
+      "RANet": 72.1166,
+      "RVOS": 65.6743,
+      "STM": 86.152,
+      "MuG-W": 60.0285
+    }
+  },
+  "excluding_pilot": {
+    "videos": 27,
+    "objects": 57,
+    "metrics": {
+      "Core": {
+        "J": 55.6431,
+        "F": 56.6134,
+        "JF": 56.1283
+      },
+      "Refined": {
+        "J": 55.413,
+        "F": 58.7188,
+        "JF": 57.0659
+      },
+      "OSVOS": {
+        "J": 56.2133,
+        "F": 62.7954,
+        "JF": 59.5044
+      },
+      "OnAVOS": {
+        "J": 60.9205,
+        "F": 67.8939,
+        "JF": 64.4072
+      },
+      "CINM": {
+        "J": 67.0982,
+        "F": 73.4321,
+        "JF": 70.2652
+      },
+      "FAVOS": {
+        "J": 54.153,
+        "F": 60.8582,
+        "JF": 57.5056
+      },
+      "OSMN": {
+        "J": 52.3577,
+        "F": 56.0084,
+        "JF": 54.1831
+      },
+      "OSVOS-S": {
+        "J": 64.2296,
+        "F": 70.2261,
+        "JF": 67.2279
+      },
+      "PReMVOS": {
+        "J": 73.7618,
+        "F": 80.9153,
+        "JF": 77.3385
+      },
+      "RGMP": {
+        "J": 64.833,
+        "F": 67.8689,
+        "JF": 66.351
+      },
+      "VOSwL": {
+        "J": 57.9819,
+        "F": 62.9114,
+        "JF": 60.4467
+      },
+      "AGAME": {
+        "J": 68.6223,
+        "F": 73.0546,
+        "JF": 70.8384
+      },
+      "FEELVOS": {
+        "J": 69.3104,
+        "F": 73.4351,
+        "JF": 71.3727
+      },
+      "MHP-VOS": {
+        "J": 73.4402,
+        "F": 78.3107,
+        "JF": 75.8754
+      },
+      "RANet": {
+        "J": 62.7509,
+        "F": 66.9442,
+        "JF": 64.8475
+      },
+      "RVOS": {
+        "J": 57.8619,
+        "F": 63.0089,
+        "JF": 60.4354
+      },
+      "STM": {
+        "J": 79.4198,
+        "F": 83.5893,
+        "JF": 81.5046
+      },
+      "MuG-W": {
+        "J": 54.0975,
+        "F": 57.3432,
+        "JF": 55.7204
+      }
+    },
+    "entry": "Refined",
+    "differences": {
+      "Core": {
+        "delta": 0.9376,
+        "video_wins": 17,
+        "object_wins": 35,
+        "cluster_bootstrap_95": [
+          0.0864,
+          1.7748
+        ]
+      },
+      "OSVOS": {
+        "delta": -2.4385,
+        "video_wins": 8,
+        "object_wins": 19,
+        "cluster_bootstrap_95": [
+          -9.0952,
+          3.6138
+        ]
+      },
+      "OnAVOS": {
+        "delta": -7.3413,
+        "video_wins": 6,
+        "object_wins": 17,
+        "cluster_bootstrap_95": [
+          -13.9533,
+          -1.9228
+        ]
+      },
+      "CINM": {
+        "delta": -13.1993,
+        "video_wins": 2,
+        "object_wins": 9,
+        "cluster_bootstrap_95": [
+          -16.9847,
+          -9.3387
+        ]
+      },
+      "FAVOS": {
+        "delta": -0.4397,
+        "video_wins": 11,
+        "object_wins": 31,
+        "cluster_bootstrap_95": [
+          -6.6514,
+          4.712
+        ]
+      },
+      "OSMN": {
+        "delta": 2.8828,
+        "video_wins": 11,
+        "object_wins": 26,
+        "cluster_bootstrap_95": [
+          -3.1137,
+          8.6726
+        ]
+      },
+      "OSVOS-S": {
+        "delta": -10.162,
+        "video_wins": 5,
+        "object_wins": 12,
+        "cluster_bootstrap_95": [
+          -16.1822,
+          -5.0955
+        ]
+      },
+      "PReMVOS": {
+        "delta": -20.2726,
+        "video_wins": 1,
+        "object_wins": 2,
+        "cluster_bootstrap_95": [
+          -23.8609,
+          -16.6686
+        ]
+      },
+      "RGMP": {
+        "delta": -9.2851,
+        "video_wins": 5,
+        "object_wins": 16,
+        "cluster_bootstrap_95": [
+          -15.4038,
+          -2.501
+        ]
+      },
+      "VOSwL": {
+        "delta": -3.3808,
+        "video_wins": 8,
+        "object_wins": 18,
+        "cluster_bootstrap_95": [
+          -10.682,
+          4.0387
+        ]
+      },
+      "AGAME": {
+        "delta": -13.7725,
+        "video_wins": 4,
+        "object_wins": 9,
+        "cluster_bootstrap_95": [
+          -20.3782,
+          -7.2324
+        ]
+      },
+      "FEELVOS": {
+        "delta": -14.3068,
+        "video_wins": 4,
+        "object_wins": 8,
+        "cluster_bootstrap_95": [
+          -19.6176,
+          -9.1586
+        ]
+      },
+      "MHP-VOS": {
+        "delta": -18.8095,
+        "video_wins": 0,
+        "object_wins": 3,
+        "cluster_bootstrap_95": [
+          -22.7144,
+          -15.781
+        ]
+      },
+      "RANet": {
+        "delta": -7.7816,
+        "video_wins": 4,
+        "object_wins": 12,
+        "cluster_bootstrap_95": [
+          -13.7259,
+          -2.1921
+        ]
+      },
+      "RVOS": {
+        "delta": -3.3695,
+        "video_wins": 11,
+        "object_wins": 25,
+        "cluster_bootstrap_95": [
+          -9.7009,
+          2.5078
+        ]
+      },
+      "STM": {
+        "delta": -24.4386,
+        "video_wins": 0,
+        "object_wins": 1,
+        "cluster_bootstrap_95": [
+          -29.3787,
+          -20.3181
+        ]
+      },
+      "MuG-W": {
+        "delta": 1.3456,
+        "video_wins": 12,
+        "object_wins": 27,
+        "cluster_bootstrap_95": [
+          -3.371,
+          5.7536
+        ]
+      }
+    },
+    "video_mean": {
+      "Core": 58.2145,
+      "Refined": 59.2696,
+      "OSVOS": 66.2153,
+      "OnAVOS": 72.4036,
+      "CINM": 74.1465,
+      "FAVOS": 65.9316,
+      "OSMN": 60.3137,
+      "OSVOS-S": 74.7472,
+      "PReMVOS": 81.6792,
+      "RGMP": 71.4873,
+      "VOSwL": 67.8749,
+      "AGAME": 76.7737,
+      "FEELVOS": 75.8216,
+      "MHP-VOS": 80.9,
+      "RANet": 70.8773,
+      "RVOS": 65.3822,
+      "STM": 85.9001,
+      "MuG-W": 59.5795
+    }
+  },
+  "segtrack": {
+    "videos": 14,
+    "objects": 24,
+    "metrics": {
+      "Core": {
+        "J": 62.8924,
+        "F": 64.6745,
+        "JF": 63.7834
+      },
+      "Refined": {
+        "J": 63.7187,
+        "F": 67.0535,
+        "JF": 65.3861
+      }
+    },
+    "entry": "Refined",
+    "differences": {
+      "Core": {
+        "delta": 1.6027,
+        "video_wins": 9,
+        "object_wins": 17,
+        "cluster_bootstrap_95": [
+          -0.1704,
+          3.1387
+        ]
+      }
+    },
+    "video_mean": {
+      "Core": 69.7668,
+      "Refined": 70.6437
+    }
+  },
+  "vot": {
+    "videos": 14,
+    "objects": 14,
+    "metrics": {
+      "kernel.py": {
+        "J": 11.945,
+        "F": 19.8511,
+        "JF": 15.8981
+      },
+      "refine.py": {
+        "J": 14.1658,
+        "F": 25.0461,
+        "JF": 19.606
+      }
+    },
+    "entry": "refine.py",
+    "differences": {
+      "kernel.py": {
+        "delta": 3.7079,
+        "video_wins": 12,
+        "object_wins": 12,
+        "cluster_bootstrap_95": [
+          0.3301,
+          9.8408
+        ]
+      }
+    }
+  }
+}

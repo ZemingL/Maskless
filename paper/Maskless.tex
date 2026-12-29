@@ -1,0 +1,178 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=0.96in,right=0.96in,top=0.91in,bottom=0.83in,headheight=22pt,headsep=18pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{152333}
+\definecolor{accent}{HTML}{174E9F}
+\definecolor{quiet}{HTML}{455D73}
+\definecolor{line}{HTML}{B7C6D5}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,citecolor=accent,
+ pdftitle={Maskless: Video Object Segmentation in One QR Code},
+ pdfauthor={Zeming Liu},pdfsubject={Training-free video object segmentation through object-level motion voting},
+ pdfkeywords={video object segmentation, patch voting, label propagation, DAVIS, SegTrack v2}}
+\newcommand{\repo}{https://github.com/ZemingL/Maskless}
+\newcommand{\src}[2]{\href{https://github.com/ZemingL/Maskless/blob/preprint-v1/#1}{#2}}
+\newcommand{\bmark}[1]{\textcolor{accent}{\textbf{#1}}}
+\newcommand{\captext}[2]{\par\vspace{1pt}{\fontsize{9}{11.4}\selectfont\color{quiet}\textbf{\color{ink}#1}\enspace #2\par}}
+\newcommand{\sectionline}[2]{\par\addvspace{6.5pt}\pdfbookmark[1]{#2}{part#1}{\fontsize{16}{19}\selectfont\bfseries\textcolor{accent}{#1}\hspace{.59em}#2\par}\nobreak\vspace{.4pt}}
+\newcommand{\lead}[1]{\textbf{#1}\enspace}
+\newcommand{\jf}{\ensuremath{\mathcal{J}\&\mathcal{F}}}
+\newcommand{\mt}{\mathcal{M}}
+\newcommand{\av}{\mathcal{B}}
+\newcommand{\bibitemline}[3]{\noindent\hangindent=2.1em\hangafter=1\makebox[2.1em][l]{[#1]}#2 #3\par}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{line}\leaders\hrule height .42pt\hfill}}
+\fancyhead[L]{\footnotesize\sffamily\bfseries\color{accent}MASKLESS}
+\fancyhead[R]{\footnotesize\sffamily\color{quiet}VIDEO OBJECT SEGMENTATION\hspace{1.3em}/\hspace{1.3em}PREPRINT\enspace v1}
+\fancyfoot[L]{\footnotesize\sffamily\color{quiet}Zeming Liu\quad\textcolor{line}{/}\quad\href{https://github.com/ZemingL/Maskless/tree/preprint-v1}{github.com/ZemingL/Maskless}}
+\fancyfoot[R]{\footnotesize\sffamily\color{quiet}December 28, 2026\quad\textcolor{line}{/}\quad\textbf{\thepage}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.2pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\setlength{\emergencystretch}{1.6em}
+\setlength{\tabcolsep}{6pt}
+\raggedbottom
+\begin{document}
+\color{ink}
+\pdfbookmark[0]{Maskless}{title}
+{\fontsize{28}{31}\selectfont\bfseries Maskless\par}
+\vspace{-3pt}
+{\fontsize{21.6}{24}\selectfont Video Object Segmentation in One QR Code\par}
+\vspace{2pt}
+{\large\bfseries Zeming Liu}\hfill{\small\sffamily\src{refine.py}{Tracker}\quad/\quad\src{demo/Maskless.mp4}{Video}\quad/\quad\src{paper/README.md}{Experiments}}\par
+\vspace{4pt}
+\includegraphics[width=\linewidth]{figures/gold-fish.pdf}
+\captext{Figure 1.}{Five fish, one annotated frame. The lower row shows the input mask at frame 0 and predictions from the 1,492-byte core at three later frames on \emph{gold-fish} from DAVIS [3]. Each color denotes a persistent identity. At frame 56, part of the background has acquired the blue label.}
+
+\sectionline{1}{A second use for patch matches}
+\lead{Abstract.}A video object segmenter can fit in a single QR code. Maskless follows multiple objects from one annotated frame with no trained weights. Each pixel compares its neighborhood with 121 patches in the previous frame. The same matches transfer labels and reveal which displacements are characteristic of each object. In the 1,492-byte core, pooling motion evidence by identity improves mean \jf{} by \bmark{4.93 points on DAVIS 2017} and \bmark{6.61 on SegTrack v2}. Retaining just one offset per pixel changes either score by less than a point. A 1,829-byte extension aligns predictions with image edges and lets each object propose its own motion. It scores \bmark{57.54} on DAVIS 2017 validation, ahead of the core (56.39), MuG-W (56.02) and OSMN (54.80) [4,8]. On 14 previously unevaluated VOT clips, the extension improves from 15.90 to 19.61, with small targets remaining difficult.
+
+\lead{Motivation.}In the aquarium above, several fish have similar orange coloring. More than one fish can explain an orange patch in the next frame. A useful clue comes from elsewhere in the image. If patches across one fish support the same displacement, even an ambiguous patch can use that agreement to choose between identities. A camera pan may match the whole aquarium, while a moving tail can identify a single fish.
+
+\lead{Context.}Earlier work transfers labels through patch correspondences between frames [1] and builds foreground masks by consensus among non-local regions [2]. Maskless keeps a running distribution over the background and every labeled instance. It processes each frame once, with a fixed search grid, two appearance histograms and no explicit optical-flow field. OSMN [4] uses a learned fully convolutional network and two modulators for the same first-frame task. Here the initial mask directly seeds the appearance and motion statistics.
+
+\lead{What fits in the code.}We count UTF-8 source bytes, including imports, internal resizing and label selection. The QR on page 2 carries the complete extended tracker as plain text. Python, NumPy, SciPy, Pillow, decoding and the initial mask are external. Temporary arrays can be much larger. For six labels, the vote tensor alone holds \(6\times121\times90\times160\) single-precision entries (39.9~MiB).
+\newpage
+\sectionline{2}{One vote tensor, two reductions}
+Let \(M_c(x)\) denote the previous probability of label \(c\) at location \(x\), including background. A one-hot encoding of the first mask initializes \(M\). We keep the label maps at \(480\times270\) and compute matches at \(160\times90\). The equations below use the smaller grid until refinement. Write \(\av_s\) for a centered \(s\times s\) box average and \(\mathcal N_i\) for normalization over index \(i\) with a small denominator offset.
+
+\lead{Local evidence.}On the coarse grid, each pixel queries 121 offsets \(\delta\in D^2\), where \(D=\{0,\pm1,\pm2,\pm3,\pm4,\pm8\}\). For grayscale frames \(I_t\) in 8-bit intensity units, define
+\begin{align}
+ C_\delta(x)&=0.8\,\av_5\!\left[\,|I_t(\cdot)-I_{t-1}(\cdot+\delta)|\,\right](x)
+                         +\|\delta\|_2^2/28, \tag{1}\\
+ A_\delta(x)&=\operatorname{softmax}_{\delta}(-C_\delta(x)),\qquad
+ W_\delta(x)=\mathcal N_\delta\!\left[A_\delta(x)(\av_7 A_\delta(x)+0.005)^{0.6}\right].\tag{2}
+\end{align}
+The distance penalty favors short matches. The second normalization rewards offsets that are also plausible at nearby pixels. At image edges, shifted samples repeat the border value.
+
+\lead{Two reductions.}Multiply each match weight by the label distribution at its source. A sum over offsets transports identity to a pixel. A sum over pixels collects evidence for each pairing of an identity and an offset.
+\begin{align}
+ Z_{c\delta}(x)&=W_\delta(x)M_c(x+\delta),\qquad
+ V_c(x)=\sum_\delta Z_{c\delta}(x), \tag{3}\\
+ G_{c\delta}&=\mathcal N_c\!\left[
+ \frac{\sum_x Z_{c\delta}(x)}{(5+\sum_x M_c(x))^{0.8}}\right],\qquad
+ L_c(x)=0.01+\sum_\delta W_\delta(x)G_{c\delta}.\tag{4}
+\end{align}
+The area correction in \(G\) reduces the advantage of large regions. Its normalization compares labels for a given displacement. A motion shared by the whole frame carries little information about which object a pixel belongs to. A displacement specific to one object gives that label a larger compatibility \(L_c\).
+
+\lead{Label update.}The core blends upsampled \(V\) with previous masks in an 85:15 ratio. It combines this prior and a decaying spatial history with color, texture and \(L_c^{0.75}\). Smoothing, sharpening and a clipped area correction yield the updated masks. Each of two 4,096-bin histograms per label pairs a fixed first-frame copy with a running estimate updated at rate 0.2. The \src{kernel_readable.py}{readable core} specifies the full update.
+
+\lead{Refined tracker.}Normalize \(K_{c\delta}=\sum_x Z_{c\delta}(x)\) over offsets within each label. Use that distribution to average shifted copies of the previous label map. This proposal, local transport and the old mask receive weights 0.2, 0.7 and 0.1. Squared label probabilities weight appearance updates, reducing contributions from ambiguous pixels.
+
+\begin{minipage}[c]{.665\linewidth}
+\lead{Edge correction.}Following the local linear model in guided filtering [6], for intensity \(I\) and label map \(Q\) compute
+\[
+ D_s(Q,I)=(I-\av_s I)
+ \frac{\av_s(IQ)-(\av_s I)(\av_s Q)}
+ {\av_s(I^2)-(\av_s I)^2+36}.
+\]
+Add \(D_{11}\) to the updated probabilities, clip to \([0,1]\) and renormalize. At source resolution, use the one-hot predicted mask for \(Q\) and output the largest \(Q+5D_s\), with \(s=2\lfloor H/64\rfloor+1\) for frame height \(H\). Only the first correction enters the next frame.
+\end{minipage}\hfill\begin{minipage}[c]{.311\linewidth}
+\href{https://github.com/ZemingL/Maskless/blob/preprint-v1/paper/figures/refine.png}{\includegraphics[width=\linewidth]{figures/refine.png}}
+\centerline{\small\sffamily\src{refine.py}{1,829 bytes of Python}}
+\end{minipage}
+
+\newpage
+\sectionline{3}{Which part of the tracker matters?}
+Each run changes one operation in the core. \emph{Single match} assigns all weight to the largest \(W_\delta\) before both reductions. \emph{Fixed appearance} keeps both histograms at their initial values. \emph{Local votes only} sets \(L_c^{0.75}=1\), retaining label transport, appearance and area control.
+
+\captext{Table 1.}{Paired ablations. Each difference is the core score minus the row score, in \jf{} points. Brackets show 95\% intervals from 20,000 paired resamples of whole videos.}
+\vspace{1pt}
+{\small\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{DAVIS 2017 validation}&\multicolumn{2}{c}{SegTrack v2}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Update & \jf{} & Difference [95\% CI] & \jf{} & Difference [95\% CI]\\
+\midrule
+Single match &55.94& \(+0.44\;[-1.13,2.53]\)&64.73&\(-0.94\;[-2.82,0.60]\)\\
+Fixed appearance &54.73& \(+1.65\;[-0.12,3.60]\)&60.51&\(+3.27\;[-0.54,9.27]\)\\
+Local votes only &51.45& \(\mathbf{+4.93}\;[2.63,7.64]\)&57.17&\(\mathbf{+6.61}\;[2.06,13.67]\)\\
+\bmark{Maskless core}&\bmark{56.39}&\multicolumn{1}{r}{---}&\bmark{63.78}&\multicolumn{1}{r}{---}\\
+\bottomrule
+\end{tabular*}\par}
+\vspace{3pt}
+\lead{Object-level evidence gives the largest gain.}Restoring motion compatibility improves 25 of 30 DAVIS videos and 13 of 14 SegTrack videos. The single-match variant trails by 0.44 on DAVIS and leads by 0.94 on SegTrack. Pooling matches across an object matters more here than keeping several matches per pixel.
+
+\vspace{3pt}
+\includegraphics[width=\linewidth]{figures/dogs-jump.pdf}
+\captext{Figure 2.}{In \emph{dogs-jump} [3], the orange label spreads along the grass with local votes alone (frame 33, top). Object-level evidence delays the drift. By frame 52 (bottom), both variants label some grass as a dog. Averaged over the sequence, the core scores 70.56 and the local variant scores 47.70.}
+
+\lead{Protocol.}DAVIS 2017 validation [3] covers 30 videos and 61 objects. Three of the 18 development clips also occur in validation. We froze the core before its first SegTrack v2 [5] run (976 frames, 14 videos, 24 objects). SegTrack masks use a threshold of 128. Overlaps go to the highest intensity, then the lowest ID. We keep empty masks.
+
+For each object we average region IoU \(\mathcal J\) and boundary F-measure \(\mathcal F\) over interior frames. We average those two values and give objects equal weight on a 100-point scale. Paired bootstrap draws keep all objects from a video together.
+
+\lead{Selection.}For the extension we compared 15 development variants, scoring every fourth interior frame. We removed one video at a time and selected the largest minimum gain over the core. The chosen rule improved 13 of 18 videos. Its mean rose from 61.33 to 64.38, with at least 2.74 points of gain under each omission. We \href{https://github.com/ZemingL/Maskless/commit/5f3a15ae063b9f0b776614ad31ddedaf27aa8115}{froze the code and protocol} before the full runs.
+\newpage
+\sectionline{4}{Comparison with 16 published methods}
+The refined tracker scores \bmark{57.54} on DAVIS 2017 validation. It outscores OSMN by 2.74 points and MuG-W [9] by 1.52. FAVOS [10] leads it by 0.66, OSVOS [11] by 2.74. Both positive margins over published methods have paired intervals spanning zero. The improvement over our core comes from the boundary metric (\(+2.36\) F, \(-0.06\) J).
+
+\captext{Table 2.}{The \href{https://davischallenge.org/davis2017/soa_compare.html}{DAVIS archive} has 18 semi-supervised entries. We exclude two box-only methods and match the remaining 16 on all 61 objects. Method names link to the archived scores [8]. The 27-clip column removes three development clips. The gap is the refined score minus each row on all 30 clips, with pointwise paired bootstrap intervals. We use the published scores. No network was rerun.}
+{\fontsize{9.5}{11.2}\selectfont\renewcommand{\arraystretch}{1.055}
+\input{panel.tex}\par}
+\lead{Object weighting matters.}On the 48 objects in multi-object videos, the refined tracker leads OSMN by 5.50 points. On the 13 single-object videos it trails by 7.45. With equal weight per video, the scores are 60.24 and 60.95, respectively. The standard object average puts more weight on scenes with several labeled instances. The refined tracker outscored OSMN on 12 of 30 videos, including both five-object clips.
+
+\includegraphics[width=\linewidth]{figures/count.pdf}
+\captext{Figure 3.}{Each dot is one video's mean difference. Blue bars mark group means. The two five-object clips are \emph{lab-coat} (\(+2.95\)) and \emph{gold-fish} (\(+22.80\)). Excluding \emph{gold-fish} leaves a 0.95-point advantage over OSMN. Object count and scene content vary together.}
+\newpage
+\sectionline{5}{Transfer to new videos}
+For the refined tracker, the DAVIS and SegTrack collections were familiar. We reserved a third collection for a single transfer test. From VOT-ST2021 [7], we took all clips of at most 120 frames and excluded \emph{agility}, \emph{monkey} and \emph{surfing} for possible overlap with prior data. The frozen list contains 14 single-target videos. Both trackers receive the first mask once and process all 1,304 frames without resets. We use the same \jf{} metric over 1,276 interior frames. These are project scores on a subset of VOT footage.
+
+\captext{Table 3.}{Core and refined trackers, with no changes between collections. Differences use full-precision scores. Wins count videos on which the refined tracker has higher mean \jf{}.}
+{\small\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Collection & Core & Refined & Gain & 95\% interval & Wins\\
+\midrule
+DAVIS 2017 val &56.39&57.54& \(+1.15\) & \([+0.33,+2.00]\)&20/30\\
+SegTrack v2 &63.78&65.39& \(+1.60\)& \([-0.17,+3.14]\)&9/14\\
+VOT-ST2021 subset &15.90&19.61& \(+3.71\)& \([+0.33,+9.84]\)&12/14\\
+\bottomrule
+\end{tabular*}\par}
+
+\lead{A stress test for small objects.}In 11 of the 14 VOT videos the annotated target initially covers less than 1\% of the image. The median is 0.21\%, equivalent to about 30 pixels on the matching grid. The largest gain occurs on \emph{wheel}, from 10.76 to 53.06. That clip contributes 3.02 of the 3.71 points gained. Removing it leaves an average gain of 0.74. Both trackers struggle on these small targets.
+
+\lead{What the size comparison measures.}OSMN uses a fully convolutional segmentation network, a VGG16 visual modulator and a spatial modulator [4]. The default \href{https://github.com/linjieyangsc/video_seg/blob/b956142691660f02bd72fad936879fc156ee5b47/model_func.py}{implementation} yields an estimated 164,922,113 trainable scalars, about 660 MB in FP32. This measures weight storage. The Maskless byte counts measure source code. Runtime memory and speed require separate measurements.
+
+\lead{Conclusion.}A first-frame annotation gives us a way to group motion evidence by identity. This produced the largest gain in the core ablations. The extension improved boundaries. The low VOT scores point to a possible limitation of the fixed grid. A useful next experiment would preserve the resolution of small targets as they move.
+
+{\fontsize{9.25}{11.2}\selectfont
+\textbf{Acknowledgments.} \href{https://x.com/Trinkle23897/status/2137579905693135005}{Jiayi Weng} and \href{https://x.com/MilesCranmer/status/2137236204248764563}{Miles Cranmer's 154-byte MNIST classifier} inspired the byte budget. OpenAI Codex assisted with implementation, experiments and writing. Figures 1 and 2 adapt \href{https://davischallenge.org/davis2017/code.html}{DAVIS} frames and masks under \href{https://creativecommons.org/licenses/by-nc/4.0/}{CC BY-NC 4.0}.\par}
+\pdfbookmark[1]{References}{refs}
+{\bfseries\large References\par}
+{\fontsize{9.05}{10.55}\selectfont\setlength{\parskip}{2.5pt}
+\bibitemline{1}{V. Badrinarayanan, I. Budvytis and R. Cipolla.}{\href{https://doi.org/10.1109/TPAMI.2013.54}{Semi-Supervised Video Segmentation Using Tree Structured Graphical Models.} \emph{IEEE TPAMI}, 2013.}
+\bibitemline{2}{A. Faktor and M. Irani.}{\href{https://doi.org/10.5244/C.28.21}{Video Segmentation by Non-Local Consensus Voting.} \emph{BMVC}, 2014.}
+\bibitemline{3}{J. Pont-Tuset, F. Perazzi, S. Caelles, P. Arbel\'aez, A. Sorkine-Hornung and L. Van Gool.}{\href{https://arxiv.org/abs/1704.00675}{The 2017 DAVIS Challenge on Video Object Segmentation.} arXiv:1704.00675, 2017.}
+\bibitemline{4}{L. Yang, Y. Wang, X. Xiong, J. Yang and A. K. Katsaggelos.}{\href{https://openaccess.thecvf.com/content_cvpr_2018/papers/Yang_Efficient_Video_Object_CVPR_2018_paper.pdf}{Efficient Video Object Segmentation via Network Modulation.} \emph{CVPR}, 2018.}
+\bibitemline{5}{F. Li, T. Kim, A. Humayun, D. Tsai and J. M. Rehg.}{\href{https://openaccess.thecvf.com/content_iccv_2013/papers/Li_Video_Segmentation_by_2013_ICCV_paper.pdf}{Video Segmentation by Tracking Many Figure-Ground Segments.} \emph{ICCV}, 2013.}
+\bibitemline{6}{K. He, J. Sun and X. Tang.}{\href{https://doi.org/10.1007/978-3-642-15549-9_1}{Guided Image Filtering.} \emph{ECCV}, 2010.}
+\bibitemline{7}{M. Kristan et al.}{\href{https://openaccess.thecvf.com/content/ICCV2021W/VOT/papers/Kristan_The_Ninth_Visual_Object_Tracking_VOT2021_Challenge_Results_ICCVW_2021_paper.pdf}{The Ninth Visual Object Tracking VOT2021 Challenge Results.} \emph{ICCV Workshops}, 2021.}
+\bibitemline{8}{Companion data.}{\src{paper/panel/README.md}{Method citations, original score files, prompt types and eligibility notes for Table 2.} The VOSwL prompt is inferred from the published score table.}
+\bibitemline{9}{X. Lu et al.}{\href{https://openaccess.thecvf.com/content_CVPR_2020/papers/Lu_Learning_Video_Object_Segmentation_From_Unlabeled_Videos_CVPR_2020_paper.pdf}{Learning Video Object Segmentation From Unlabeled Videos.} \emph{CVPR}, 2020.}
+\bibitemline{10}{J. Cheng et al.}{\href{https://openaccess.thecvf.com/content_cvpr_2018/papers/Cheng_Fast_and_Accurate_CVPR_2018_paper.pdf}{Fast and Accurate Online Video Object Segmentation via Tracking Parts.} \emph{CVPR}, 2018.}
+\bibitemline{11}{S. Caelles et al.}{\href{https://openaccess.thecvf.com/content_cvpr_2017/papers/Caelles_One-Shot_Video_Object_CVPR_2017_paper.pdf}{One-Shot Video Object Segmentation.} \emph{CVPR}, 2017.}
+}
+\end{document}
