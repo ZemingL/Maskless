@@ -6,7 +6,7 @@ import cv2
 import numpy as np
 from PIL import Image
 
-from motion import track
+from vote import track as vote_track
 
 
 def frames(path):
@@ -34,7 +34,12 @@ def main():
     parser.add_argument('initial_mask', type=Path)
     parser.add_argument('output', type=Path)
     parser.add_argument('--void255', action='store_true', help='ignore 255 as in DAVIS')
+    parser.add_argument('--tracker', choices=('vote', 'dis'), default='vote',
+                        help='direct patch voting (default) or the earlier DIS tracker')
     args = parser.parse_args()
+    track = vote_track
+    if args.tracker == 'dis':
+        from motion import track
     cv2.setNumThreads(1)
     with Image.open(args.initial_mask) as im:
         labels = np.array(im)

@@ -2,8 +2,9 @@
 from pathlib import Path
 import zlib
 
-source = Path('motion.py').read_bytes()
-payload = zlib.compress(source, level=9, wbits=-15)
-assert zlib.decompress(payload, wbits=-15) == source
-Path('film/motion.deflate').write_bytes(payload)
-print(len(source), 'source bytes,', len(payload), 'raw DEFLATE bytes')
+for name in ['motion','vote']:
+    source = Path(name+'.py').read_bytes()
+    payload = zlib.compress(source, level=9, wbits=-15)
+    assert zlib.decompress(payload, wbits=-15) == source
+    Path('film/'+name+'.deflate').write_bytes(payload)
+    print(name, len(source), 'source bytes,', len(payload), 'raw DEFLATE bytes')

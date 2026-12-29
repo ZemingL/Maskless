@@ -1,5 +1,9 @@
 # Maskless
 
+**Current default** · [Direct patch voting](TRANSPORT.md) replaces optical flow in the prediction CLI. [Vote source](vote.py) · [QR](film/vote.png) · [Comparison](Transport.html). Use `--tracker dis` to reproduce the original program below.
+
+## Original DIS experiment
+
 **Five fish, one annotated frame and 990 bytes of Python.** The tracker follows labeled objects through a video using motion, color and texture. It reads the first frame's mask and then only the video. No training, pretrained weights, network requests or later masks. It updates appearance statistics as it goes.
 
 [990-byte program](motion.py) · [Annotated version](readable.py) · [Source QR](film/motion.png) · [Interactive results](Compare.html) · [Per-object data](results/) · [Demo instructions](film/README.md)
@@ -84,4 +88,4 @@ python -m unittest discover -s tests -v
 
 The downloader uses range requests and caches the official archive slices and extracted data under .work. The three final development candidates are [recorded here](results/candidates.json). Rerun each listed source with `python bench.py SOURCE OUTPUT --split rules --every 4` to check selection. Numerical differences in optical flow implementations may change trajectories.
 
-Set DAVIS_METRICS to a local copy of the [official metrics file](https://github.com/davisvideochallenge/davis2017-evaluation/blob/master/davis2017/metrics.py) to enable reference checks, with its scientific Python dependencies installed. The local run matched all 672 reference pairs. The readable tracker, compact program and command-line runner also agreed on all 77 predicted gold-fish masks. Earlier low-resolution pilot work is in [PILOT.md](PILOT.md).
+Set DAVIS_METRICS to a local copy of the [official metrics file](https://github.com/davisvideochallenge/davis2017-evaluation/blob/master/davis2017/metrics.py) to enable reference checks, with its scientific Python dependencies installed. The local run matched all 672 reference pairs. The readable DIS tracker, compact DIS program and command-line runner with `--tracker dis` also agreed on all 77 predicted gold-fish masks. Earlier low-resolution pilot work is in [PILOT.md](PILOT.md).

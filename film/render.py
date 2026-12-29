@@ -60,6 +60,7 @@ def parse():
     p.add_argument("--subset", choices=("heldout27", "val30"), default="heldout27")
     p.add_argument("--compare", nargs="*", default=["OSMN", "OSVOS"])
     p.add_argument("--out", type=Path, default=Path(".work/film/preview.mp4"))
+    p.add_argument("--against", type=Path, help="show the matching earlier DIS output above the vote result")
     p.add_argument("--qr", type=Path, help="append a three-second full-source QR card")
     p.add_argument("--proof", action="store_true", help="only write a temporary contact sheet")
     p.add_argument("--duration", type=float, default=16, help="total duration in seconds")
@@ -228,6 +229,50 @@ class Clip:
         return out
 
 
+class Comparison(Clip):
+    """Synchronize two real prediction directories on the same decoded frames."""
+    def __init__(self, args, name, number):
+        import copy
+        super().__init__(args, name, number)
+        prior = copy.copy(args)
+        prior.pred = local(args.against)
+        self.other = Clip(prior, name, number)
+        self.ratings = json.loads((ROOT/"results/transport/summary.json").read_text())["validation"]
+        measured = self.ratings["metrics"]["Vote"]["JF"]
+        if args.subset != "val30" or args.score != measured:
+            raise ValueError("Use the measured Vote score with the full validation set.")
+        self.base = Image.new("RGB", (W,H), BACKGROUND)
+        d = ImageDraw.Draw(self.base)
+        put(d,(34,44),"Maskless",38,FG,"bold")
+        put(d,(1040,44),name+"   /   DAVIS 2017",27,MUTED,"mono","r")
+        rule(d,87)
+        for key,txt,offset,color in (("DIS","DIS optical flow",0,MUTED),
+                                     ("Vote","Patch votes  /  No optical flow",598,ACCENT)):
+            rating = self.ratings["per_video"][key][name]
+            put(d,(34,134+offset),txt,39,color,"bold",limit=736)
+            put(d,(1040,134+offset),f"{rating:.1f} J&F",34,color,"monoBold","r")
+        put(d,(34,1313),"ONE LABELED FRAME",25,FG,"mono")
+        put(d,(1040,1313),f"{args.bytes:,} B   /   NUMPY + OPENCV",25,MUTED,"mono","r")
+
+    def image(self, ix, reveal=1):
+        out = self.base.copy()
+        d = ImageDraw.Draw(out)
+        w = 892
+        for clip, top in ((self.other,177),(self,775)):
+            frame, overlay, _ = clip.assets(ix)
+            if reveal < 1:
+                x = round(reveal*clip.w)
+                overlay = overlay.copy()
+                overlay[:,x:] = frame[:,x:]
+                overlay[:,x:x+3] = COLORS[1]
+            scaled = cv2.resize(overlay,(w,502), interpolation=cv2.INTER_AREA)
+            out.paste(Image.fromarray(scaled),((W-w)//2,top))
+            x0=(W-w)//2
+            d.rectangle((x0,top+502,x0+w,top+505),fill=LINE)
+            d.rectangle((x0,top+502,x0+round((ix+1)/self.length*w),top+505),fill=ACCENT)
+        return out
+
+
 def result(args, pictures):
     im = Image.new("RGB", (W, H), BACKGROUND)
     banner(im, args.bytes)
@@ -252,7 +297,11 @@ def result(args, pictures):
         put(d, (43, 1159), "DAVIS 2017   /   SELECTED PILOT CLIPS", 24, MUTED, "mono")
         return im
     refs = json.loads((ROOT / "cnn" / "summary.json").read_text())[args.subset]
-    vals = [("Maskless", args.score)] + [(name, refs[name]["JF"]) for name in args.compare]
+    is_vote = args.source and args.source.name == "vote.py"
+    if is_vote:
+        scope = "validation" if args.subset == "val30" else "excluding_pilot"
+        refs["DIS"] = json.loads((ROOT/"results/transport/summary.json").read_text())[scope]["metrics"]["DIS"]
+    vals = [("Vote" if is_vote else "Maskless", args.score)] + [(name, refs[name]["JF"]) for name in args.compare]
     if len(vals) > 5:
         raise ValueError("At most four references fit on the end card.")
     pos = 410 + height
@@ -266,7 +315,8 @@ def result(args, pictures):
         d.rectangle((275, y-11, 275+round(value*5.89), y+11), fill=col if not i else MUTED)
         put(d, (1038,y), f"{value:.2f}", 42, col, "monoBold", "r")
     put(d, (43,1132), "First-frame masks given. Predictions scored at 480p.", 30, FG, limit=990)
-    put(d, (43,1186), "Exploratory comparison. CNN scores from DAVIS.", 28, MUTED, limit=990)
+    note = "DIS is the earlier tracker. CNN scores from DAVIS." if is_vote else "Exploratory comparison. CNN scores from DAVIS."
+    put(d, (43,1186), note, 28, MUTED, limit=990)
     return im
 
 
@@ -292,9 +342,14 @@ def frame_index(i, n, length):
 
 
 def main():
+    global ENGINE, NOTE
     args = parse()
+    if args.source and args.source.name == "vote.py":
+        ENGINE = "49 patch votes   /   No optical flow"
+        NOTE = "No pretrained weights"
     cv2.setNumThreads(1)
-    clips = [Clip(args, name, i+1) for i, name in enumerate(args.clips)]
+    clip_type = Comparison if args.against else Clip
+    clips = [clip_type(args, name, i+1) for i, name in enumerate(args.clips)]
     total = round(args.duration * FPS)
     ending = round((3.9 if args.score is not None else 2.7) * FPS)
     # Each prediction is shown at least once. Allocate the remaining time
