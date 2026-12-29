@@ -1,0 +1,7 @@
+# Motion follow-up
+
+The 1,000-byte primary result stays fixed. After reviewing it, I tested motion as a class cue, spatial guidance, splatting, finer flow and a shorter implementation. All rule comparisons during this stage use the same 18 development sequences and score every fourth interior frame. I choose the highest development J&F among the final three compact versions with the same input interface and no more than 1,000 bytes. All three use one optical flow field per transition. Only one program runs per video.
+
+I will report the selected rule on all 30 validation sequences and on the 27 excluding the pilot. These are exploratory comparisons because the errors of the original tracker are already known. The 45 remaining DAVIS 2017 training videos in replication.txt have not been used to design either program. The independent check compares the selected rule with the original on those 45 videos, with every interior frame scored, and treats objects equally. The baseline run can proceed in parallel with rule selection. Do not inspect its scores before locking motion.py. The historical CNN tables contain no scores for those videos.
+
+The paired intervals are percentile intervals from 20,000 resamples of whole videos with replacement. Within each resample, sum the matched differences for all objects and divide by the number of objects. Recompute cluster sizes on every draw. These intervals describe uncertainty across sequences. They do not correct for development-set model selection.
