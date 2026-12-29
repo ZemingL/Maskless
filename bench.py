@@ -1,13 +1,21 @@
 """DAVIS 2017 semi-supervised evaluation. No video names or future annotations enter the model."""
 import argparse,os,sys,hashlib,json,time
-import cv2 as cv, numpy as np
+import numpy as np
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from PIL import Image
 from metrics import frame_scores
 ROOT=Path(__file__).resolve().parent
 DATA=ROOT/'.work'
-cv.setNumThreads(1)
+
+
+def read_frame(path):
+    """Match the tracker's H x W x 3 uint8 BGR convention."""
+    with Image.open(path) as image:
+        rgb = image.convert("RGB")
+        return np.frombuffer(rgb.tobytes("raw", "BGR"), dtype=np.uint8).reshape(rgb.height, rgb.width, 3)
+
+
 def split(name):return (ROOT/(name+'.txt')).read_text().split()
 def segment(args):
     name,src,params,skip,save=args
@@ -15,20 +23,22 @@ def segment(args):
     images=sorted((folder/'JPEGImages').glob('*.jpg'))
     anns=sorted((folder/'Annotations').glob('*.png'))
     assert len(images)>2 and [x.stem for x in images]==[x.stem for x in anns]
-    truth=lambda i:np.array(Image.open(anns[i]))
+    def truth(i):
+        with Image.open(anns[i]) as image:
+            return np.array(image)
     a=truth(0);a[a==255]=0
     ids=[int(i) for i in np.unique(a) if i]
     env={}
     exec(compile(src,'<estimator>','exec'),env)
     t=time.monotonic()
-    stream=env['track']((cv.imread(str(f)) for f in images),a.copy(),**params)
+    stream=env['track']((read_frame(f) for f in images),a.copy(),**params)
     scores=[]
     if save:
         path=DATA/save/name
         path.mkdir(exist_ok=True,parents=True)
     for i,m in enumerate(stream,1):
         assert m.shape==a.shape and m.dtype==np.uint8 and m.max()<=max(ids)
-        if save: cv.imwrite(str(path/anns[i].name),m)
+        if save: Image.fromarray(m).save(path/anns[i].name, compress_level=1)
         if i==len(anns)-1 or (i-1)%skip: continue
         y=truth(i)
         scores.append([frame_scores(y,m,l) for l in ids])

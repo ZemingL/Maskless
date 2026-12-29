@@ -5,27 +5,42 @@ The semi-supervised evaluator strips 255 from truth and passes no void mask.
 To reproduce the lower-level metrics with an explicit void mask instead, pass
 ignore_void=True. Average frames 1 through N-2 per object, then average objects.
 """
-from functools import lru_cache
-from math import ceil, hypot
+from math import ceil, hypot, isqrt
 
-import cv2
 import numpy as np
 
 
-@lru_cache(maxsize=16)
-def _disk(radius):
-    y, x = np.ogrid[-radius:radius + 1, -radius:radius + 1]
-    return (x * x + y * y <= radius * radius).astype(np.uint8)
-
-
-_SQUARE = np.ones((2, 2), np.uint8)
-
-
 def _boundary(mask):
-    # A DAVIS contour pixel is the upper-left of a nonuniform 2x2 block.
-    # Replicating the last row and column implements the one-sided edge rule.
-    return cv2.morphologyEx(mask, cv2.MORPH_GRADIENT, _SQUARE,
-                            anchor=(0, 0), borderType=cv2.BORDER_REPLICATE)
+    # Upper-left position of a nonuniform 2x2 block. At the bottom and
+    # right edges only the neighbors inside the image participate.
+    edge = np.zeros(mask.shape, dtype=bool)
+    edge[:, :-1] = mask[:, :-1] != mask[:, 1:]
+    edge[:-1, :] |= mask[:-1, :] != mask[1:, :]
+    edge[:-1, :-1] |= mask[:-1, :-1] != mask[1:, 1:]
+    return edge
+
+
+def _pack(mask, stride):
+    # Each scanline is followed by a guard band. Horizontal shifts of at
+    # most the tolerance cannot reach a real pixel in an adjacent row.
+    rows = np.packbits(mask, axis=1, bitorder="little")
+    padded = np.zeros((mask.shape[0], stride // 8), np.uint8)
+    padded[:, :rows.shape[1]] = rows
+    return int.from_bytes(padded, "little")
+
+
+def _dilate(bits, stride, radius):
+    # Draw the exact integer disk as horizontal chords, working from its
+    # outer rows to the center so every step can reuse the narrower chord.
+    result = width = 0
+    for dy in range(radius, -1, -1):
+        half = isqrt(radius * radius - dy * dy)
+        while width < half:
+            bits |= (bits << 1) | (bits >> 1)
+            width += 1
+        offset = stride * dy
+        result |= (bits << offset) | (bits >> offset)
+    return result
 
 
 def frame_scores(truth, pred, label, *, ignore_void=False):
@@ -35,30 +50,33 @@ def frame_scores(truth, pred, label, *, ignore_void=False):
     if not 1 <= label < 255:
         raise ValueError("Object labels must be in [1, 254]")
 
-    target = (truth == label).view(np.uint8)
-    guess = (pred == label).view(np.uint8)
+    target = truth == label
+    guess = pred == label
     if ignore_void:
         guess[truth == 255] = 0
 
     union = target | guess
-    area = cv2.countNonZero(union)
+    area = np.count_nonzero(union)
     if not area:
         return 1., 1.
-    j = cv2.countNonZero(target & guess) / area
+    j = np.count_nonzero(target & guess) / area
     if j == 1.:
         return 1., 1.
 
     # Skip background. Keep one pixel on all sides so contour positions are
     # unchanged, and compute the tolerance from the original frame dimensions.
-    x, y, w, h = cv2.boundingRect(union)
-    crop = np.s_[max(0, y - 1):y + h + 1, max(0, x - 1):x + w + 1]
-    a, b = _boundary(target[crop]), _boundary(guess[crop])
-    n, m = cv2.countNonZero(a), cv2.countNonZero(b)
+    rows = np.flatnonzero(union.any(axis=1))
+    cols = np.flatnonzero(union.any(axis=0))
+    crop = np.s_[max(0, rows[0]-1):rows[-1]+2, max(0, cols[0]-1):cols[-1]+2]
+    radius = ceil(.008 * hypot(*truth.shape))
+    left, right = _boundary(target[crop]), _boundary(guess[crop])
+    stride = ((left.shape[1] + radius + 7) // 8) * 8
+    a, b = _pack(left, stride), _pack(right, stride)
+    n, m = a.bit_count(), b.bit_count()
     if not n or not m:
         return j, float(n == m)
 
-    kernel = _disk(ceil(.008 * hypot(*truth.shape)))
-    recall = cv2.countNonZero(a & cv2.dilate(b, kernel)) / n
-    precision = cv2.countNonZero(b & cv2.dilate(a, kernel)) / m
+    recall = (a & _dilate(b, stride, radius)).bit_count() / n
+    precision = (b & _dilate(a, stride, radius)).bit_count() / m
     total = precision + recall
     return j, 2 * precision * recall / total if total else 0.

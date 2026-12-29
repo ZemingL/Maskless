@@ -1,0 +1,9 @@
+# OpenCV-free evaluation plan
+
+Freeze the direct voting rule in kernel.py before predicting any SegTrack v2 masks. One program, one indexed first-frame mask, and one forward pass per video. No pretrained features, training, dense optical flow, future labels, per-video settings or test-time optimization. Appearance statistics update during the stream. No scene names enter the estimator.
+
+Selection used 18 DAVIS development sequences (rules.txt) with every fourth interior frame scored and every frame processed. Of the completed development runs, the chosen 121-offset implementation achieved 61.3269 J&F before source compaction. Larger 169-offset trials were stopped before final selection. The DAVIS 2017 validation set and the other 45 training videos have already been inspected in earlier experiments. They measure progress on familiar benchmarks.
+
+Compare on the official 30-video, 61-object DAVIS 2017 validation set using object-mean J&F and the published per-object scores of OSMN, OSVOS, OnAVOS, RGMP and STM. Report paired video-cluster bootstrap intervals for this exploratory comparison. Preserve all failures. Recheck on the other 45 DAVIS sequences separately.
+
+The transfer check uses the SegTrack v2 authors' image lists from an independent distribution. Use all 14 sequences and all 24 objects, the same exclusive-label conversion and the same frame and object weighting as the DAVIS experiment. Keep empty masks and skip only the two endpoints. The transfer metric is project-specific. Report sequence scores and overlapping attribute groups, including occlusion, appearance change and interaction. Compare against the earlier NumPy reference without training on either test set. In a second pass, expose the same tracker only to frames 0, 2, 4, ... and compare to the full-rate predictions scored on those exact even interior frames. No tuning on this collection after unsealing.
