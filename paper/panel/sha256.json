@@ -1,0 +1,21 @@
+{
+  "global_2017.js": "2ca0c0cb7aabe4c2f27984513e3dc36d358fccac135e1e5d600bb79abf2b6153",
+  "global_eval_val_2017.js": "740a10abd45eff77d9d577147cb01bcd112b513bdacd53c9dd13e9afd003f145",
+  "raw_eval/2017/osvos_davis.json": "e9ff669cf099facb1c502a0defa4e7fa42006b420a32e7b88fd52275c17a46b4",
+  "raw_eval/2017/onavos_davis.json": "c083ad6564938151fc2f80753bf03c910f2ec0f56bd3039ca83baea88e678638",
+  "raw_eval/2017/cinm_davis.json": "5464bdd3bf915b3c227d866b7114c366322c23d131a5724fef20f0ee3f337453",
+  "raw_eval/2017/favos_davis.json": "27a9852d659c2daf0f378b6879717ce01756753af1835f8f03e2b92c844c600f",
+  "raw_eval/2017/osmn_davis.json": "0c37182469f8b6dcdf103db4b9aa2a42f04af2bd6f44e5012b6c656b191a91fd",
+  "raw_eval/2017/osvoss_davis.json": "9602acf11caeaaa8ed4f57c0e0ef7c15f7cae5b41e5f3d4c8cdf4a90c0695ff7",
+  "raw_eval/2017/premvos_davis.json": "6102791b3c2f9e85110c8591207af40b918345d14b96a0df615f31f14326bc37",
+  "raw_eval/2017/rgmp_davis.json": "55ceac472b0aa966c49a1bd45dc466b072316cee0e1cfe60292dbfeadd813c99",
+  "raw_eval/2017/voswl_davis.json": "08f3257bba6b800d18ddfccba4b8ad40c8f681a6aaf99b785ae51f72ba0ed1a4",
+  "raw_eval/2017/agame_davis.json": "a17f3b2366be80c9fa2d94554f41c4d54515a312c4a0dfdaadcbb01c43094566",
+  "raw_eval/2017/feelvos_davis.json": "1b6563411158a5d3fc5dfa0d51008a76e14f4df3a2a21e7143cb3f40db3be1a3",
+  "raw_eval/2017/mhpvos_davis.json": "de064e96ac8a439415dcaef79776e73fab6655c2177125209689502d0f66bf70",
+  "raw_eval/2017/ranet_davis.json": "bfd7167c454a15485aedea99952da3de77cf174a5af44fd1cbbdc5d40c72ca8f",
+  "raw_eval/2017/rvos_davis.json": "0e74be84aa3d630359dca0485431acb9006205a85f7864fc71616d740d947277",
+  "raw_eval/2017/stm_davis.json": "eb1254b15d9016b7059d8e84826d4aa53299bec2bd0b463ff68280f7985c5e3e",
+  "raw_eval/2017/mugs_davis.json": "26ff688102175aa13c583e8d29fba60042eb9afe40d2dd174249ce1220cb1546",
+  "per_object.csv": "7a605c21c9d2127d93b33383d5ae210991b7913ee579dea53ea7df46fe98264f"
+}

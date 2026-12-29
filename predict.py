@@ -59,11 +59,13 @@ def main(argv=None):
     parser.add_argument('initial_mask', type=Path)
     parser.add_argument('output', type=Path)
     parser.add_argument('--void255', action='store_true', help='ignore 255 as in DAVIS')
-    parser.add_argument('--tracker', choices=('kernel', 'vote', 'dis'), default='kernel',
-                        help='kernel (default), or one of the historical OpenCV versions')
+    parser.add_argument('--tracker', choices=('kernel', 'refine', 'vote', 'dis'), default='kernel',
+                        help='kernel (default), refine (preprint), or a historical OpenCV version')
     args = parser.parse_args(argv)
     if args.tracker == 'kernel':
         from kernel import track
+    elif args.tracker == 'refine':
+        from refine import track
     else:
         try:
             if args.tracker == 'vote':

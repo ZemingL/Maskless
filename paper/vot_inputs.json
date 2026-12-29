@@ -1,0 +1,152 @@
+{
+  "manifest": "https://data.votchallenge.net/vot2021/shortterm/description.json",
+  "manifest_snapshot_sha256": "f5015edca343e19518773d2473ca5011fd1082247d262a03187d54947682dc20",
+  "max_length": 120,
+  "exclude_for_possible_overlap": [
+    "agility",
+    "monkey",
+    "surfing"
+  ],
+  "sequences": [
+    {
+      "name": "animal",
+      "length": 100,
+      "width": 1280,
+      "height": 720,
+      "rgb": "../../sequences/429ac622b0822158a154aa681cbb48770feca7d3d80973003c20c2c37156caa455c5d9de8dc12b614ee2fd0d40575bf02d698c798f3e8f8e1865450b164505bc.zip",
+      "gt": "animal.zip",
+      "jpeg_series_sha256": "f8ac43437694800b4f7d50e5abb024b33b971af67695b308ff96ce336098014c",
+      "groundtruth_sha256": "a5ea0e31bc01b6e4b686283f9d4936d66577e2f4285c08e30f5c59aac637a183"
+    },
+    {
+      "name": "ball2",
+      "length": 41,
+      "width": 1280,
+      "height": 720,
+      "rgb": "../../sequences/38fa36dfcfcb99f09b620e05278612ef94ed11c2abb76301d79d5a5ceb4b5f11d965519e57a921735cdf8b5d1723e4fac10206cb5d0f27c65ba4bb034a85f700.zip",
+      "gt": "ball2.zip",
+      "jpeg_series_sha256": "16db12b65adbf4c124fe5119d785a9a2270073d9a22c5644038713fc8622bebd",
+      "groundtruth_sha256": "fa4d9d0c526ddbc79113a0192d7a6d03e2c0062b595037bc368197b1638bb9a1"
+    },
+    {
+      "name": "birds2",
+      "length": 80,
+      "width": 1920,
+      "height": 1080,
+      "rgb": "../../sequences/3574eb39b8aa9ff76ef3ae25fb0d57494087dd35062021c02148bc303d6a356f779b2851401c89f0dc0acba0b1d5ca36fcc71584d29a5b6b87c18a68258595fc.zip",
+      "gt": "birds2.zip",
+      "jpeg_series_sha256": "aa90ad9306c68922e90667f433ef97dedc8fe18a36ac15cdeb9a2c4bbc3dd6d7",
+      "groundtruth_sha256": "98ea1aaf63631a3444bead98023c90eddeb18d55e25330d03d2c554d829f7afb"
+    },
+    {
+      "name": "gymnastics3",
+      "length": 118,
+      "width": 1280,
+      "height": 720,
+      "rgb": "../../sequences/cf0415da98cbbeadd738d9b4c276662db3c9b94fc99706cd2899542859eb6dd55110a12aa83d1ae7a649047303724d07265263ab67519df457843ed7c9e4b20e.zip",
+      "gt": "gymnastics3.zip",
+      "jpeg_series_sha256": "cbf99024a56302e664412f4a3b9f1105a4f305f7febbcef024a62b98c2439c51",
+      "groundtruth_sha256": "9dbeb342c31a84244896cc9dee2cb95123f09eac40a9d4cb97208bcb8157c61f"
+    },
+    {
+      "name": "kangaroo",
+      "length": 87,
+      "width": 1280,
+      "height": 720,
+      "rgb": "../../sequences/9c13c5f52b1527113bd1248056d84a86dfefea23652153541ae6ad8c7e7899b499fd2f4c6e3839638e19dc4ce70cce6f4ecd62050e651107736382099a8da13f.zip",
+      "gt": "kangaroo.zip",
+      "jpeg_series_sha256": "a428fdbdd076051d345534b812530bf945d40b65fc17da36e6cfdd32ff504b3b",
+      "groundtruth_sha256": "bd4ca2fa856845ed0b4d3a466ec944b49ccec4bb3b351bc779b0c948f05f616c"
+    },
+    {
+      "name": "lamb",
+      "length": 100,
+      "width": 960,
+      "height": 540,
+      "rgb": "../../sequences/659d429eed4f572a161523153710e02f593dddd0cc5cc29a63bd042dc214fd785b09a743c85db1be616435d1af14a9c43f0252a3e160fc19b8cc1e5011b8108d.zip",
+      "gt": "lamb.zip",
+      "jpeg_series_sha256": "42fe3317100fd0db141582b26dc39d4c86bb38f9d0ef3249064f5e06263ac13c",
+      "groundtruth_sha256": "3971ba6831fda7c4d5ebc683d73f3484c5a56e292e1f9ada8062019285ccff17"
+    },
+    {
+      "name": "leaves",
+      "length": 63,
+      "width": 1280,
+      "height": 720,
+      "rgb": "../../sequences/129ce085e7bce0ece5fc6443b1fb94eeddb68b47af09ad84ecbbafef57209d9790069f5a8f4ef28c4424d7355c7c412831c2b9c4877c474e0ff0234e7197591e.zip",
+      "gt": "leaves.zip",
+      "jpeg_series_sha256": "e72961980e8fc8c2e1ec5334fb962e1675ee695f82ff2f016a816be6c76e3cb1",
+      "groundtruth_sha256": "63bffa9e3b0238eac32f4f15fe9c926476287232bddef67c578fab2b47bd3c2c"
+    },
+    {
+      "name": "marathon",
+      "length": 101,
+      "width": 960,
+      "height": 540,
+      "rgb": "../../sequences/6e2075d49342dfa0fb981affe8116188a1422511cf0ae4364130159d036bbf10a374d6c60ebda43608cfca5f7c5a4bdf4d34c8099dff35b8f656373496338cf2.zip",
+      "gt": "marathon.zip",
+      "jpeg_series_sha256": "822c9abadceab6527d0bdb755c70244149d28ea511cdfec52de7f97df6c4bc4a",
+      "groundtruth_sha256": "25fe76a585748a1b30edfd146e7528c3ba38fac2e1ba9b2b5a93a5aa370f719f"
+    },
+    {
+      "name": "matrix",
+      "length": 100,
+      "width": 800,
+      "height": 336,
+      "rgb": "../../sequences/28a158118357685d8a4486e033f3e56a70322cf8ce6a081da983d94aefee9385ce24056090751f08bc04b5f702465be92d901e86a7ce44d31ad395dfce44ced1.zip",
+      "gt": "matrix.zip",
+      "jpeg_series_sha256": "e5f327e1468f3de33cd8dbfebfe137f23c73a693788d9e6149fe1cfcdc00d329",
+      "groundtruth_sha256": "a40461e4fd876c05c8afaa4af3d245a299bf3e40fd6fd9606e3f3c2da202c2b4"
+    },
+    {
+      "name": "polo",
+      "length": 111,
+      "width": 960,
+      "height": 540,
+      "rgb": "../../sequences/acc3aeade6fb699adb7ca1c28866dd00f06d8fcd02c4cff17539a3c9d718d38976f637f4499a8763ae65f93d71fcd37494747bec7bbb8955a469b9f3fd9783aa.zip",
+      "gt": "polo.zip",
+      "jpeg_series_sha256": "35f80572e177d45ef6aa312ec6e48ffb0335b49453c60791919d40fe36c567b8",
+      "groundtruth_sha256": "b142b8fbecf203ae3b96da2da833df1c329f2337955cb3594e04fa713653d2bf"
+    },
+    {
+      "name": "rabbit2",
+      "length": 100,
+      "width": 960,
+      "height": 540,
+      "rgb": "../../sequences/2b019273c96b7ce512ebad03c060bf92834d2630da93053a598c3685b70f43c1e4b5f6dc54a7346bdd107be1c63749e56c56baccf7037f9c2a8b0e2ed4976d66.zip",
+      "gt": "rabbit2.zip",
+      "jpeg_series_sha256": "3c64f3feac8cf2c5fddd740cfb322c16a04c7cf38e050e57461b89ad28a519d4",
+      "groundtruth_sha256": "95dd25cd71962949a6dc7e0dd5ddec59b53b9916349dd53228051b1e3b16164d"
+    },
+    {
+      "name": "rowing",
+      "length": 101,
+      "width": 960,
+      "height": 540,
+      "rgb": "../../sequences/7c18dfd6263b74aa1546f2b8b9ee641458a7d42adb299cce2ec3a5ad00b760ecff41601a7c632b3c4b01e503039cf6a5655c90b3462ec8293a57a694b932fa29.zip",
+      "gt": "rowing.zip",
+      "jpeg_series_sha256": "7f55eca1ce3f0be4dad8f1042efb22555d42574d3ff3cc7e7ea496430580ad61",
+      "groundtruth_sha256": "0cb2086a68edb9c2f5f0dba49128a0578725f101d7164ff3efb626aa3a446b74"
+    },
+    {
+      "name": "snake",
+      "length": 101,
+      "width": 1920,
+      "height": 1080,
+      "rgb": "../../sequences/d0192e0afdb4529d1a183ff616aabe907940c33513ca60156b4174329d857109d3484449d98d5559c2a7cf169d84734fb61d883ce5fffe7ea73d1b06d4618f8a.zip",
+      "gt": "snake.zip",
+      "jpeg_series_sha256": "387d5f598b8b7bccae9b8fad59f685bf8aa836d86ed964e1fb40abf3c831d654",
+      "groundtruth_sha256": "ebf28985a3b2ea14e88a1cc9484ce9da6e8a8096c572bd2a2d1b5a156fed8664"
+    },
+    {
+      "name": "wheel",
+      "length": 101,
+      "width": 960,
+      "height": 540,
+      "rgb": "../../sequences/951c809ad03eea8fd41839666b84cb6ba7f7f74c77863ce61aca56e912fe806560bce21f3ac11f0f8592caa02044ff97e064fafb3c51fd0b75f8eefc02aeadb2.zip",
+      "gt": "wheel.zip",
+      "jpeg_series_sha256": "55eed4a7039fb894e0457f150b67f5705bd3cb34a42e3f5f71681d6c1700d20a",
+      "groundtruth_sha256": "2a27a7e290e4322d63f714fafa39f723056ce5c79dcc2bbfa6a26b6e49445167"
+    }
+  ]
+}

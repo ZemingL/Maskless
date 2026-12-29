@@ -1,0 +1,4907 @@
+{
+  "edge": {
+    "sha256": "630e0b465251ecc50d6dca1ffa672c4fce2113cb6bc61f73e2c96f770bde1f1a",
+    "bytes": 1684,
+    "parameters": {},
+    "every": 4,
+    "J": 57.4539,
+    "F": 68.2311,
+    "JF": 62.8425,
+    "rows": [
+      {
+        "sequence": "blackswan",
+        "object": 1,
+        "J": 0.7885082367243615,
+        "F": 0.7609544761367482,
+        "JF": 0.7747313564305549,
+        "frames": 50,
+        "scored": 12
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 1,
+        "J": 0.25624337187876134,
+        "F": 0.5764347687831602,
+        "JF": 0.4163390703309608,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 2,
+        "J": 0.4672942743978187,
+        "F": 0.6377968897321105,
+        "JF": 0.5525455820649645,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "libby",
+        "object": 1,
+        "J": 0.7118138317933494,
+        "F": 0.837106882463121,
+        "JF": 0.7744603571282352,
+        "frames": 49,
+        "scored": 12
+      },
+      {
+        "sequence": "dog-agility",
+        "object": 1,
+        "J": 0.7765091921999656,
+        "F": 0.6885818596155889,
+        "JF": 0.7325455259077773,
+        "frames": 25,
+        "scored": 6
+      },
+      {
+        "sequence": "drift-turn",
+        "object": 1,
+        "J": 0.8368493100315733,
+        "F": 0.677109299413753,
+        "JF": 0.7569793047226632,
+        "frames": 64,
+        "scored": 16
+      },
+      {
+        "sequence": "breakdance-flare",
+        "object": 1,
+        "J": 0.6825819478645518,
+        "F": 0.7895023593692316,
+        "JF": 0.7360421536168917,
+        "frames": 71,
+        "scored": 18
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 1,
+        "J": 0.6931169926199131,
+        "F": 0.7615697867079269,
+        "JF": 0.72734338966392,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 2,
+        "J": 0.6801321064601301,
+        "F": 0.8855193092063504,
+        "JF": 0.7828257078332402,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 1,
+        "J": 0.36971280183100225,
+        "F": 0.6134128334783294,
+        "JF": 0.4915628176546658,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 2,
+        "J": 0.32155919391061727,
+        "F": 0.42968825866169075,
+        "JF": 0.37562372628615404,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "swing",
+        "object": 1,
+        "J": 0.7736509932499488,
+        "F": 0.7931670726395496,
+        "JF": 0.7834090329447492,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 2,
+        "J": 0.2161278018770128,
+        "F": 0.30037287995087236,
+        "JF": 0.2582503409139426,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 3,
+        "J": 0.33597216692912785,
+        "F": 0.7028582086765479,
+        "JF": 0.5194151878028379,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "tennis",
+        "object": 1,
+        "J": 0.7394181608533268,
+        "F": 0.8312467974702022,
+        "JF": 0.7853324791617645,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "tennis",
+        "object": 2,
+        "J": 0.07881096733756032,
+        "F": 0.14500498759776478,
+        "JF": 0.11190797746766255,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "bear",
+        "object": 1,
+        "J": 0.9404699227457025,
+        "F": 0.9396381307237892,
+        "JF": 0.9400540267347459,
+        "frames": 82,
+        "scored": 20
+      },
+      {
+        "sequence": "car-turn",
+        "object": 1,
+        "J": 0.8388772826221658,
+        "F": 0.7589886440396153,
+        "JF": 0.7989329633308906,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 1,
+        "J": 0.8095408304933979,
+        "F": 0.9212695743337401,
+        "JF": 0.865405202413569,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 2,
+        "J": 0.60254175859036,
+        "F": 0.8369741640567767,
+        "JF": 0.7197579613235683,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 3,
+        "J": 0.6820176736936703,
+        "F": 0.9223020587325406,
+        "JF": 0.8021598662131054,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 4,
+        "J": 0.5586994448964662,
+        "F": 0.8081065907643887,
+        "JF": 0.6834030178304275,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 5,
+        "J": 0.33879925027365776,
+        "F": 0.5917384821424209,
+        "JF": 0.4652688662080393,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "koala",
+        "object": 1,
+        "J": 0.6018987503356845,
+        "F": 0.6111970010157437,
+        "JF": 0.6065478756757141,
+        "frames": 100,
+        "scored": 25
+      },
+      {
+        "sequence": "dance-jump",
+        "object": 1,
+        "J": 0.7357782021479682,
+        "F": 0.6446773446404761,
+        "JF": 0.6902277733942221,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "longboard",
+        "object": 1,
+        "J": 0.8041117749485398,
+        "F": 0.7412752308682086,
+        "JF": 0.7726935029083741,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 2,
+        "J": 0.33959922092347095,
+        "F": 0.5489670115893485,
+        "JF": 0.4442831162564097,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 3,
+        "J": 0.5186479148261456,
+        "F": 0.6921805860782058,
+        "JF": 0.6054142504521757,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 4,
+        "J": 0.8734544028635095,
+        "F": 0.887349624159846,
+        "JF": 0.8804020135116777,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 5,
+        "J": 0.4859445679393462,
+        "F": 0.6545308813647348,
+        "JF": 0.5702377246520405,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "surf",
+        "object": 1,
+        "J": 0.17878980060448577,
+        "F": 0.27754045633036734,
+        "JF": 0.22816512846742654,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 2,
+        "J": 0.5378977231704417,
+        "F": 0.8445816460204084,
+        "JF": 0.6912396845954251,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 3,
+        "J": 0.8740289896131219,
+        "F": 0.8796212859657778,
+        "JF": 0.8768251377894498,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 1,
+        "J": 0.47122695228350353,
+        "F": 0.5588137949111577,
+        "JF": 0.5150203735973307,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 2,
+        "J": 0.18825554686693236,
+        "F": 0.3307987238808276,
+        "JF": 0.25952713537387995,
+        "frames": 60,
+        "scored": 15
+      }
+    ],
+    "program": "from numpy import*\nfrom scipy.ndimage import uniform_filter as f\nfrom PIL import Image as I\ndef track(F,a):\n z=480,270;w=160,90\n R=lambda x,d,k=2:asarray(I.fromarray(x).resize(d,k))\n U=lambda x,d:array([R(v,d)for v in x])\n m=r=float32(R(a,z,0)==arange(a.max()+1)[:,None,None])\n s=lambda x:x.sum((1,2),keepdims=True)\n n=lambda x:x/(x.sum(0)+1e-10)\n b=lambda x,d:f(x,d,axes=(-2,-1))\n h=lambda k:(float32([bincount(k.flat,v.flat,4096)for v in m])+.03)/(s(m)[:,0]+100)**.8\n p=lambda x,k:n(x)[:,k]+.01\n t=s(m)\n for i,x in enumerate(F):\n  X=float32(I.fromarray(x[:,:,::-1]).convert(\"L\"))\n  x=R(x,z)\n  y=float32(I.fromarray(x[:,:,::-1]).convert('L'))\n  k=x//16@[1,16,256]\n  j=moveaxis(int32(b(float32(moveaxis(x,2,0)),5)),0,2)//32@[1,8,64]+512*int32(minimum(b(abs(y-b(y,5)),5)//4,7))\n  Y=R(y,w)\n  if i:\n   S=.85*s(m)+.15*t;M=U(m,w)\n   V=pad(M,((0,0),(8,8),(8,8)),'edge')\n   B=[];C=[];D=0,4,5,6,7,8,9,10,11,12,16\n   for d in D:\n    for e in D:\n     B+=[b(abs(Y-O[d:d+90,e:e+160]),5)*.8+((d-8)**2+(e-8)**2)/28]\n     C+=[V[:,d:d+90,e:e+160]]\n   B=array(B);B=n(exp(B.min(0)-B));B=n(B*(b(B,7)+.005)**.6)\n   Z=moveaxis(array(C),0,1)*B\n   G=n(Z.sum((2,3))/(s(M)[:,0]+5)**.8)\n   L=U(einsum('dhw,kd->khw',B,G),z)+.01\n   m=.85*U(Z.sum(1),z)+.15*m\n   u=maximum(b((maximum(1.25*b(m,23),.2*b(r,39))+m)*p(A+H,k)*sqrt(p(T+E,j))*L**.75,3),0)**1.5\n   u=n(u*clip(S/(s(n(u))+.1),.2,6))\n   m=.85*n(u*(.4+b(u,5))**.5)+.15*m\n   r=maximum(m,.82*r);H=.8*H+.2*h(k);E=.8*E+.2*h(j)\n   Q=float32(U(m,a.shape[::-1]).argmax(0)==arange(len(m))[:,None,None])\n   g=lambda x:b(x,len(a)//64*2+1)\n   P=g(X)\n   yield (Q+5*(X-P)*(g(X*Q)-P*g(Q))/(g(X*X)-P*P+36)).argmax(0).astype('B')\n  else:A=H=h(k);T=E=h(j)\n  O=pad(Y,8,'edge')\n"
+  },
+  "conf": {
+    "sha256": "f6e2eff061474139b5d50736b1df7f626784c3b713696ea9089a8c96c653f576",
+    "bytes": 1690,
+    "parameters": {},
+    "every": 4,
+    "J": 57.9543,
+    "F": 68.7036,
+    "JF": 63.3289,
+    "rows": [
+      {
+        "sequence": "blackswan",
+        "object": 1,
+        "J": 0.8010132364358945,
+        "F": 0.7787664065335448,
+        "JF": 0.7898898214847196,
+        "frames": 50,
+        "scored": 12
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 1,
+        "J": 0.26145199212678927,
+        "F": 0.5962851552404571,
+        "JF": 0.4288685736836232,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 2,
+        "J": 0.4886542836542869,
+        "F": 0.6598420670326857,
+        "JF": 0.5742481753434863,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "libby",
+        "object": 1,
+        "J": 0.7086032621013555,
+        "F": 0.835233131264117,
+        "JF": 0.7719181966827362,
+        "frames": 49,
+        "scored": 12
+      },
+      {
+        "sequence": "dog-agility",
+        "object": 1,
+        "J": 0.7789729024894158,
+        "F": 0.6925115916986598,
+        "JF": 0.7357422470940378,
+        "frames": 25,
+        "scored": 6
+      },
+      {
+        "sequence": "drift-turn",
+        "object": 1,
+        "J": 0.8363487317843693,
+        "F": 0.674991665871798,
+        "JF": 0.7556701988280836,
+        "frames": 64,
+        "scored": 16
+      },
+      {
+        "sequence": "breakdance-flare",
+        "object": 1,
+        "J": 0.6806048120902641,
+        "F": 0.7841604717604653,
+        "JF": 0.7323826419253647,
+        "frames": 71,
+        "scored": 18
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 1,
+        "J": 0.6986147660292403,
+        "F": 0.7697167383650637,
+        "JF": 0.7341657521971521,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 2,
+        "J": 0.6870519713077993,
+        "F": 0.8963601496124292,
+        "JF": 0.7917060604601143,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 1,
+        "J": 0.38293595738059133,
+        "F": 0.6185083982275285,
+        "JF": 0.5007221778040599,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 2,
+        "J": 0.34040945469893047,
+        "F": 0.4427063102039239,
+        "JF": 0.3915578824514272,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "swing",
+        "object": 1,
+        "J": 0.7781655542401779,
+        "F": 0.7958472864844727,
+        "JF": 0.7870064203623253,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 2,
+        "J": 0.21722236741720377,
+        "F": 0.29897864980351496,
+        "JF": 0.2581005086103594,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 3,
+        "J": 0.38642949976936836,
+        "F": 0.7863989800173385,
+        "JF": 0.5864142398933534,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "tennis",
+        "object": 1,
+        "J": 0.7368983488583251,
+        "F": 0.8294939746177437,
+        "JF": 0.7831961617380343,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "tennis",
+        "object": 2,
+        "J": 0.13887620551042285,
+        "F": 0.20667059234538224,
+        "JF": 0.17277339892790256,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "bear",
+        "object": 1,
+        "J": 0.941312934229221,
+        "F": 0.9403675247320333,
+        "JF": 0.9408402294806272,
+        "frames": 82,
+        "scored": 20
+      },
+      {
+        "sequence": "car-turn",
+        "object": 1,
+        "J": 0.8369302519973777,
+        "F": 0.7558261605394068,
+        "JF": 0.7963782062683922,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 1,
+        "J": 0.8037988209692034,
+        "F": 0.9165355306340633,
+        "JF": 0.8601671758016334,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 2,
+        "J": 0.5932880091674251,
+        "F": 0.8315828465716025,
+        "JF": 0.7124354278695137,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 3,
+        "J": 0.6753505477430015,
+        "F": 0.9174526691009917,
+        "JF": 0.7964016084219966,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 4,
+        "J": 0.5406408695446581,
+        "F": 0.7551387862111714,
+        "JF": 0.6478898278779147,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 5,
+        "J": 0.2664202996330817,
+        "F": 0.5089072272994541,
+        "JF": 0.38766376346626796,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "koala",
+        "object": 1,
+        "J": 0.6026164648418559,
+        "F": 0.6064888180109526,
+        "JF": 0.6045526414264042,
+        "frames": 100,
+        "scored": 25
+      },
+      {
+        "sequence": "dance-jump",
+        "object": 1,
+        "J": 0.7381973015759105,
+        "F": 0.6455977471143163,
+        "JF": 0.6918975243451133,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "longboard",
+        "object": 1,
+        "J": 0.8071429478576172,
+        "F": 0.7437257505306588,
+        "JF": 0.775434349194138,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 2,
+        "J": 0.3315276602266935,
+        "F": 0.5501360674174192,
+        "JF": 0.4408318638220563,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 3,
+        "J": 0.522243897841665,
+        "F": 0.6959906711884067,
+        "JF": 0.6091172845150359,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 4,
+        "J": 0.8757631001238162,
+        "F": 0.8895993654822996,
+        "JF": 0.8826812328030579,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 5,
+        "J": 0.4871909107472866,
+        "F": 0.6578720295130996,
+        "JF": 0.5725314701301931,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "surf",
+        "object": 1,
+        "J": 0.17531902204974711,
+        "F": 0.27669989711344906,
+        "JF": 0.22600945958159807,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 2,
+        "J": 0.6452888486999814,
+        "F": 0.9386353387183551,
+        "JF": 0.7919620937091683,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 3,
+        "J": 0.8787805238822956,
+        "F": 0.8860658855138025,
+        "JF": 0.882423204698049,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 1,
+        "J": 0.4682364187426224,
+        "F": 0.5599787458832169,
+        "JF": 0.5141075823129196,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 2,
+        "J": 0.1716912006385705,
+        "F": 0.30319633601893003,
+        "JF": 0.23744376832875025,
+        "frames": 60,
+        "scored": 15
+      }
+    ],
+    "program": "from numpy import*\nfrom scipy.ndimage import uniform_filter as f\nfrom PIL import Image as I\ndef track(F,a):\n z=480,270;w=160,90\n R=lambda x,d,k=2:asarray(I.fromarray(x).resize(d,k))\n U=lambda x,d:array([R(v,d)for v in x])\n m=r=float32(R(a,z,0)==arange(a.max()+1)[:,None,None])\n s=lambda x:x.sum((1,2),keepdims=True)\n n=lambda x:x/(x.sum(0)+1e-10)\n b=lambda x,d:f(x,d,axes=(-2,-1))\n h=lambda k:(float32([bincount(k.flat,(v*v).flat,4096)for v in m])+.03)/(s(m*m)[:,0]+100)**.8\n p=lambda x,k:n(x)[:,k]+.01\n t=s(m)\n for i,x in enumerate(F):\n  X=float32(I.fromarray(x[:,:,::-1]).convert(\"L\"))\n  x=R(x,z)\n  y=float32(I.fromarray(x[:,:,::-1]).convert('L'))\n  k=x//16@[1,16,256]\n  j=moveaxis(int32(b(float32(moveaxis(x,2,0)),5)),0,2)//32@[1,8,64]+512*int32(minimum(b(abs(y-b(y,5)),5)//4,7))\n  Y=R(y,w)\n  if i:\n   S=.85*s(m)+.15*t;M=U(m,w)\n   V=pad(M,((0,0),(8,8),(8,8)),'edge')\n   B=[];C=[];D=0,4,5,6,7,8,9,10,11,12,16\n   for d in D:\n    for e in D:\n     B+=[b(abs(Y-O[d:d+90,e:e+160]),5)*.8+((d-8)**2+(e-8)**2)/28]\n     C+=[V[:,d:d+90,e:e+160]]\n   B=array(B);B=n(exp(B.min(0)-B));B=n(B*(b(B,7)+.005)**.6)\n   Z=moveaxis(array(C),0,1)*B\n   G=n(Z.sum((2,3))/(s(M)[:,0]+5)**.8)\n   L=U(einsum('dhw,kd->khw',B,G),z)+.01\n   m=.85*U(Z.sum(1),z)+.15*m\n   u=maximum(b((maximum(1.25*b(m,23),.2*b(r,39))+m)*p(A+H,k)*sqrt(p(T+E,j))*L**.75,3),0)**1.5\n   u=n(u*clip(S/(s(n(u))+.1),.2,6))\n   m=.85*n(u*(.4+b(u,5))**.5)+.15*m\n   r=maximum(m,.82*r);H=.8*H+.2*h(k);E=.8*E+.2*h(j)\n   Q=float32(U(m,a.shape[::-1]).argmax(0)==arange(len(m))[:,None,None])\n   g=lambda x:b(x,len(a)//64*2+1)\n   P=g(X)\n   yield (Q+5*(X-P)*(g(X*Q)-P*g(Q))/(g(X*X)-P*P+36)).argmax(0).astype('B')\n  else:A=H=h(k);T=E=h(j)\n  O=pad(Y,8,'edge')\n"
+  },
+  "mass": {
+    "sha256": "b4bab476f622a4a34c77219efc55938f03c10b369c802bd30f4d70b2583b3dc8",
+    "bytes": 1689,
+    "parameters": {},
+    "every": 4,
+    "J": 57.3695,
+    "F": 68.7207,
+    "JF": 63.0451,
+    "rows": [
+      {
+        "sequence": "blackswan",
+        "object": 1,
+        "J": 0.7979022201122672,
+        "F": 0.7735112878546535,
+        "JF": 0.7857067539834603,
+        "frames": 50,
+        "scored": 12
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 1,
+        "J": 0.25189828152934063,
+        "F": 0.5658645916416275,
+        "JF": 0.40888143658548404,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 2,
+        "J": 0.4077643709090477,
+        "F": 0.57721106443986,
+        "JF": 0.4924877176744539,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "libby",
+        "object": 1,
+        "J": 0.7327345547518097,
+        "F": 0.8534078285470055,
+        "JF": 0.7930711916494075,
+        "frames": 49,
+        "scored": 12
+      },
+      {
+        "sequence": "dog-agility",
+        "object": 1,
+        "J": 0.7731751965733107,
+        "F": 0.6865029790931202,
+        "JF": 0.7298390878332155,
+        "frames": 25,
+        "scored": 6
+      },
+      {
+        "sequence": "drift-turn",
+        "object": 1,
+        "J": 0.8245895947248083,
+        "F": 0.6529537236639291,
+        "JF": 0.7387716591943687,
+        "frames": 64,
+        "scored": 16
+      },
+      {
+        "sequence": "breakdance-flare",
+        "object": 1,
+        "J": 0.6638631209962499,
+        "F": 0.7599601974182343,
+        "JF": 0.7119116592072421,
+        "frames": 71,
+        "scored": 18
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 1,
+        "J": 0.693651280659388,
+        "F": 0.7600402741262049,
+        "JF": 0.7268457773927964,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 2,
+        "J": 0.6854155934126376,
+        "F": 0.8910844757919839,
+        "JF": 0.7882500346023107,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 1,
+        "J": 0.36378870536982366,
+        "F": 0.6188017315291412,
+        "JF": 0.49129521844948243,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 2,
+        "J": 0.3279121586811848,
+        "F": 0.4236673491507376,
+        "JF": 0.3757897539159612,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "swing",
+        "object": 1,
+        "J": 0.7704695440271194,
+        "F": 0.7928174449604345,
+        "JF": 0.7816434944937769,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 2,
+        "J": 0.21965746930972513,
+        "F": 0.30782544186793825,
+        "JF": 0.26374145558883166,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 3,
+        "J": 0.3684414398779097,
+        "F": 0.7753353551482662,
+        "JF": 0.571888397513088,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "tennis",
+        "object": 1,
+        "J": 0.7319045813197329,
+        "F": 0.8278067039917646,
+        "JF": 0.7798556426557488,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "tennis",
+        "object": 2,
+        "J": 0.07840631712553338,
+        "F": 0.14934747256834685,
+        "JF": 0.11387689484694011,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "bear",
+        "object": 1,
+        "J": 0.9396725199443896,
+        "F": 0.9371487485217926,
+        "JF": 0.9384106342330911,
+        "frames": 82,
+        "scored": 20
+      },
+      {
+        "sequence": "car-turn",
+        "object": 1,
+        "J": 0.8314436987205825,
+        "F": 0.7459778468782535,
+        "JF": 0.788710772799418,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 1,
+        "J": 0.8124775294616723,
+        "F": 0.9220485518454078,
+        "JF": 0.86726304065354,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 2,
+        "J": 0.6196963491281434,
+        "F": 0.8459235934575835,
+        "JF": 0.7328099712928635,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 3,
+        "J": 0.6872121585235027,
+        "F": 0.9252386801656949,
+        "JF": 0.8062254193445988,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 4,
+        "J": 0.547178969239956,
+        "F": 0.8039398450968437,
+        "JF": 0.6755594071683999,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 5,
+        "J": 0.41205215964907926,
+        "F": 0.6716985041529298,
+        "JF": 0.5418753319010046,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "koala",
+        "object": 1,
+        "J": 0.5988306473880658,
+        "F": 0.6017741493504171,
+        "JF": 0.6003023983692415,
+        "frames": 100,
+        "scored": 25
+      },
+      {
+        "sequence": "dance-jump",
+        "object": 1,
+        "J": 0.7327979986930824,
+        "F": 0.644210225171619,
+        "JF": 0.6885041119323507,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "longboard",
+        "object": 1,
+        "J": 0.8073424399833424,
+        "F": 0.7434567580470817,
+        "JF": 0.775399599015212,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 2,
+        "J": 0.3453392778541409,
+        "F": 0.5585607235846642,
+        "JF": 0.4519500007194026,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 3,
+        "J": 0.3660178827767061,
+        "F": 0.5409912109343329,
+        "JF": 0.4535045468555195,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 4,
+        "J": 0.8760901653123976,
+        "F": 0.8894626137031642,
+        "JF": 0.8827763895077809,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 5,
+        "J": 0.4890618490165319,
+        "F": 0.6572222921632244,
+        "JF": 0.5731420705898781,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "surf",
+        "object": 1,
+        "J": 0.23778763255061344,
+        "F": 0.5525212488661567,
+        "JF": 0.39515444070838507,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 2,
+        "J": 0.5216444655297214,
+        "F": 0.8053586453611661,
+        "JF": 0.6635015554454438,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 3,
+        "J": 0.8744623876767619,
+        "F": 0.881416398503566,
+        "JF": 0.877939393090164,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 1,
+        "J": 0.4819520189787811,
+        "F": 0.5590260344450406,
+        "JF": 0.5204890267119109,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 2,
+        "J": 0.20670432591350849,
+        "F": 0.350137704838997,
+        "JF": 0.27842101537625275,
+        "frames": 60,
+        "scored": 15
+      }
+    ],
+    "program": "from numpy import*\nfrom scipy.ndimage import uniform_filter as f\nfrom PIL import Image as I\ndef track(F,a):\n z=480,270;w=160,90\n R=lambda x,d,k=2:asarray(I.fromarray(x).resize(d,k))\n U=lambda x,d:array([R(v,d)for v in x])\n m=r=float32(R(a,z,0)==arange(a.max()+1)[:,None,None])\n s=lambda x:x.sum((1,2),keepdims=True)\n n=lambda x:x/(x.sum(0)+1e-10)\n b=lambda x,d:f(x,d,axes=(-2,-1))\n h=lambda k:(float32([bincount(k.flat,v.flat,4096)for v in m])+.03)/(s(m)[:,0]+100)**.8\n p=lambda x,k:n(x)[:,k]+.01\n t=s(m)\n for i,x in enumerate(F):\n  X=float32(I.fromarray(x[:,:,::-1]).convert(\"L\"))\n  x=R(x,z)\n  y=float32(I.fromarray(x[:,:,::-1]).convert('L'))\n  k=x//16@[1,16,256]\n  j=moveaxis(int32(b(float32(moveaxis(x,2,0)),5)),0,2)//32@[1,8,64]+512*int32(minimum(b(abs(y-b(y,5)),5)//4,7))\n  Y=R(y,w)\n  if i:\n   S=.65*s(m)+.35*t;M=U(m,w)\n   V=pad(M,((0,0),(8,8),(8,8)),'edge')\n   B=[];C=[];D=0,4,5,6,7,8,9,10,11,12,16\n   for d in D:\n    for e in D:\n     B+=[b(abs(Y-O[d:d+90,e:e+160]),5)*.8+((d-8)**2+(e-8)**2)/28]\n     C+=[V[:,d:d+90,e:e+160]]\n   B=array(B);B=n(exp(B.min(0)-B));B=n(B*(b(B,7)+.005)**.6)\n   Z=moveaxis(array(C),0,1)*B\n   G=n(Z.sum((2,3))/(s(M)[:,0]+5)**.8)\n   L=U(einsum('dhw,kd->khw',B,G),z)+.01\n   m=.85*U(Z.sum(1),z)+.15*m\n   u=maximum(b((maximum(1.25*b(m,23),.2*b(r,39))+m)*p(A+H,k)*sqrt(p(T+E,j))*L**.75,3),0)**1.5\n   u=n(u*clip(S/(s(n(u))+.1),.2,6)**1.3)\n   m=.85*n(u*(.4+b(u,5))**.5)+.15*m\n   r=maximum(m,.82*r);H=.8*H+.2*h(k);E=.8*E+.2*h(j)\n   Q=float32(U(m,a.shape[::-1]).argmax(0)==arange(len(m))[:,None,None])\n   g=lambda x:b(x,len(a)//64*2+1)\n   P=g(X)\n   yield (Q+5*(X-P)*(g(X*Q)-P*g(Q))/(g(X*X)-P*P+36)).argmax(0).astype('B')\n  else:A=H=h(k);T=E=h(j)\n  O=pad(Y,8,'edge')\n"
+  },
+  "feedback": {
+    "sha256": "59a00024e8c4938dd3829f2e64b43d76bbffcb211eb455e66b4b7d5fc712ef35",
+    "bytes": 1760,
+    "parameters": {},
+    "every": 4,
+    "J": 57.7887,
+    "F": 69.2234,
+    "JF": 63.5061,
+    "rows": [
+      {
+        "sequence": "blackswan",
+        "object": 1,
+        "J": 0.7899673321394007,
+        "F": 0.766923492399273,
+        "JF": 0.778445412269337,
+        "frames": 50,
+        "scored": 12
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 1,
+        "J": 0.2536914706473531,
+        "F": 0.5744136644781104,
+        "JF": 0.41405256756273173,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 2,
+        "J": 0.468164108763545,
+        "F": 0.6431980177146198,
+        "JF": 0.5556810632390824,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "libby",
+        "object": 1,
+        "J": 0.7211089016463123,
+        "F": 0.8452995674730129,
+        "JF": 0.7832042345596626,
+        "frames": 49,
+        "scored": 12
+      },
+      {
+        "sequence": "dog-agility",
+        "object": 1,
+        "J": 0.7714114195075624,
+        "F": 0.6841336437688991,
+        "JF": 0.7277725316382307,
+        "frames": 25,
+        "scored": 6
+      },
+      {
+        "sequence": "drift-turn",
+        "object": 1,
+        "J": 0.835833034364976,
+        "F": 0.6768847187000684,
+        "JF": 0.7563588765325222,
+        "frames": 64,
+        "scored": 16
+      },
+      {
+        "sequence": "breakdance-flare",
+        "object": 1,
+        "J": 0.6757500986623122,
+        "F": 0.7749037571782975,
+        "JF": 0.7253269279203048,
+        "frames": 71,
+        "scored": 18
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 1,
+        "J": 0.6908548994421673,
+        "F": 0.7646371736059315,
+        "JF": 0.7277460365240493,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 2,
+        "J": 0.6688843560751594,
+        "F": 0.8718452206216735,
+        "JF": 0.7703647883484164,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 1,
+        "J": 0.38391984393266027,
+        "F": 0.6180448291045096,
+        "JF": 0.5009823365185849,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 2,
+        "J": 0.3283502890883981,
+        "F": 0.4341746899139327,
+        "JF": 0.38126248950116537,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "swing",
+        "object": 1,
+        "J": 0.7725174012682132,
+        "F": 0.7947762619717873,
+        "JF": 0.7836468316200003,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 2,
+        "J": 0.21641710863381244,
+        "F": 0.3030987320864121,
+        "JF": 0.25975792036011225,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 3,
+        "J": 0.36901733409234017,
+        "F": 0.747537462003313,
+        "JF": 0.5582773980478266,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "tennis",
+        "object": 1,
+        "J": 0.7438076896861849,
+        "F": 0.8354614994304509,
+        "JF": 0.7896345945583179,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "tennis",
+        "object": 2,
+        "J": 0.1565396346190882,
+        "F": 0.29842576890791783,
+        "JF": 0.22748270176350302,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "bear",
+        "object": 1,
+        "J": 0.9368518349770903,
+        "F": 0.9315575753664722,
+        "JF": 0.9342047051717812,
+        "frames": 82,
+        "scored": 20
+      },
+      {
+        "sequence": "car-turn",
+        "object": 1,
+        "J": 0.8382418760542476,
+        "F": 0.7621349403836724,
+        "JF": 0.80018840821896,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 1,
+        "J": 0.8184871622645802,
+        "F": 0.9257851767549354,
+        "JF": 0.8721361695097578,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 2,
+        "J": 0.6108589351329196,
+        "F": 0.8555963418974522,
+        "JF": 0.7332276385151859,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 3,
+        "J": 0.6820491768787458,
+        "F": 0.9270411009293854,
+        "JF": 0.8045451389040656,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 4,
+        "J": 0.5627678908321253,
+        "F": 0.8136997207017748,
+        "JF": 0.68823380576695,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 5,
+        "J": 0.35248054691353015,
+        "F": 0.6073433635034479,
+        "JF": 0.479911955208489,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "koala",
+        "object": 1,
+        "J": 0.6021755005514762,
+        "F": 0.600122136622038,
+        "JF": 0.6011488185867571,
+        "frames": 100,
+        "scored": 25
+      },
+      {
+        "sequence": "dance-jump",
+        "object": 1,
+        "J": 0.7282260685428021,
+        "F": 0.6461482938127995,
+        "JF": 0.6871871811778008,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "longboard",
+        "object": 1,
+        "J": 0.8055905293759326,
+        "F": 0.7587192418297218,
+        "JF": 0.7821548856028272,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 2,
+        "J": 0.3232293546541139,
+        "F": 0.5503991580686033,
+        "JF": 0.4368142563613586,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 3,
+        "J": 0.51947411308114,
+        "F": 0.6929314471273263,
+        "JF": 0.6062027801042331,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 4,
+        "J": 0.8749817275624598,
+        "F": 0.8938848031886786,
+        "JF": 0.8844332653755692,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 5,
+        "J": 0.48221628449514525,
+        "F": 0.6529537819795005,
+        "JF": 0.5675850332373229,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "surf",
+        "object": 1,
+        "J": 0.18514087689192085,
+        "F": 0.3656177348782807,
+        "JF": 0.2753793058851008,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 2,
+        "J": 0.5331402837482316,
+        "F": 0.8169288221577159,
+        "JF": 0.6750345529529738,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 3,
+        "J": 0.8777131035554409,
+        "F": 0.8829913350250912,
+        "JF": 0.880352219290266,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 1,
+        "J": 0.4646304040671634,
+        "F": 0.5636994076146642,
+        "JF": 0.5141649058409138,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 2,
+        "J": 0.18154998242227657,
+        "F": 0.3468843678466081,
+        "JF": 0.2642171751344423,
+        "frames": 60,
+        "scored": 15
+      }
+    ],
+    "program": "from numpy import*\nfrom scipy.ndimage import uniform_filter as f\nfrom PIL import Image as I\ndef track(F,a):\n z=480,270;w=160,90\n R=lambda x,d,k=2:asarray(I.fromarray(x).resize(d,k))\n U=lambda x,d:array([R(v,d)for v in x])\n m=r=float32(R(a,z,0)==arange(a.max()+1)[:,None,None])\n s=lambda x:x.sum((1,2),keepdims=True)\n n=lambda x:x/(x.sum(0)+1e-10)\n b=lambda x,d:f(x,d,axes=(-2,-1))\n h=lambda k:(float32([bincount(k.flat,v.flat,4096)for v in m])+.03)/(s(m)[:,0]+100)**.8\n p=lambda x,k:n(x)[:,k]+.01\n t=s(m)\n for i,x in enumerate(F):\n  X=float32(I.fromarray(x[:,:,::-1]).convert(\"L\"))\n  x=R(x,z)\n  y=float32(I.fromarray(x[:,:,::-1]).convert('L'))\n  k=x//16@[1,16,256]\n  j=moveaxis(int32(b(float32(moveaxis(x,2,0)),5)),0,2)//32@[1,8,64]+512*int32(minimum(b(abs(y-b(y,5)),5)//4,7))\n  Y=R(y,w)\n  if i:\n   S=.85*s(m)+.15*t;M=U(m,w)\n   V=pad(M,((0,0),(8,8),(8,8)),'edge')\n   B=[];C=[];D=0,4,5,6,7,8,9,10,11,12,16\n   for d in D:\n    for e in D:\n     B+=[b(abs(Y-O[d:d+90,e:e+160]),5)*.8+((d-8)**2+(e-8)**2)/28]\n     C+=[V[:,d:d+90,e:e+160]]\n   B=array(B);B=n(exp(B.min(0)-B));B=n(B*(b(B,7)+.005)**.6)\n   Z=moveaxis(array(C),0,1)*B\n   G=n(Z.sum((2,3))/(s(M)[:,0]+5)**.8)\n   L=U(einsum('dhw,kd->khw',B,G),z)+.01\n   m=.85*U(Z.sum(1),z)+.15*m\n   u=maximum(b((maximum(1.25*b(m,23),.2*b(r,39))+m)*p(A+H,k)*sqrt(p(T+E,j))*L**.75,3),0)**1.5\n   u=n(u*clip(S/(s(n(u))+.1),.2,6))\n   m=.85*n(u*(.4+b(u,5))**.5)+.15*m\n   q=b(y,9);m=n(clip(m+.6*(y-q)*(b(y*m,9)-q*b(m,9))/(b(y*y,9)-q*q+36),0,1))\n   r=maximum(m,.75*r);H=.8*H+.2*h(k);E=.8*E+.2*h(j)\n   Q=float32(U(m,a.shape[::-1]).argmax(0)==arange(len(m))[:,None,None])\n   g=lambda x:b(x,len(a)//64*2+1)\n   P=g(X)\n   yield (Q+5*(X-P)*(g(X*Q)-P*g(Q))/(g(X*X)-P*P+36)).argmax(0).astype('B')\n  else:A=H=h(k);T=E=h(j)\n  O=pad(Y,8,'edge')\n"
+  },
+  "joint": {
+    "sha256": "33d92c1a1a07fc9ed80b404a1dad6db21f8c6fe9cd15a553cbf8fdffd9308582",
+    "bytes": 1766,
+    "parameters": {},
+    "every": 4,
+    "J": 58.2964,
+    "F": 69.593,
+    "JF": 63.9447,
+    "rows": [
+      {
+        "sequence": "blackswan",
+        "object": 1,
+        "J": 0.802077528731309,
+        "F": 0.7832479361094546,
+        "JF": 0.7926627324203819,
+        "frames": 50,
+        "scored": 12
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 1,
+        "J": 0.26347028739814876,
+        "F": 0.609426235471627,
+        "JF": 0.4364482614348879,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 2,
+        "J": 0.5003997478212197,
+        "F": 0.6871600791832788,
+        "JF": 0.5937799135022492,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "libby",
+        "object": 1,
+        "J": 0.7200824330388736,
+        "F": 0.8447896794145353,
+        "JF": 0.7824360562267045,
+        "frames": 49,
+        "scored": 12
+      },
+      {
+        "sequence": "dog-agility",
+        "object": 1,
+        "J": 0.7749827584391595,
+        "F": 0.6870133984653721,
+        "JF": 0.7309980784522658,
+        "frames": 25,
+        "scored": 6
+      },
+      {
+        "sequence": "drift-turn",
+        "object": 1,
+        "J": 0.8342959515958137,
+        "F": 0.672989481080808,
+        "JF": 0.7536427163383108,
+        "frames": 64,
+        "scored": 16
+      },
+      {
+        "sequence": "breakdance-flare",
+        "object": 1,
+        "J": 0.6759191330462491,
+        "F": 0.7772171245515752,
+        "JF": 0.7265681287989121,
+        "frames": 71,
+        "scored": 18
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 1,
+        "J": 0.6987997940041594,
+        "F": 0.7737202451597219,
+        "JF": 0.7362600195819407,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 2,
+        "J": 0.6767910123701006,
+        "F": 0.8873438696647005,
+        "JF": 0.7820674410174006,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 1,
+        "J": 0.3924115174778475,
+        "F": 0.6150927676966145,
+        "JF": 0.503752142587231,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 2,
+        "J": 0.3429427882068034,
+        "F": 0.4459039349071048,
+        "JF": 0.3944233615569541,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "swing",
+        "object": 1,
+        "J": 0.7785299694481514,
+        "F": 0.7997130941428805,
+        "JF": 0.789121531795516,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 2,
+        "J": 0.22127788606804816,
+        "F": 0.30435411467582907,
+        "JF": 0.26281600037193864,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 3,
+        "J": 0.40352734160090536,
+        "F": 0.812206014055681,
+        "JF": 0.6078666778282932,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "tennis",
+        "object": 1,
+        "J": 0.7395612963751617,
+        "F": 0.8320053740819923,
+        "JF": 0.785783335228577,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "tennis",
+        "object": 2,
+        "J": 0.1565975942620447,
+        "F": 0.3043419978222206,
+        "JF": 0.23046979604213264,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "bear",
+        "object": 1,
+        "J": 0.9380286378366385,
+        "F": 0.9355084011026819,
+        "JF": 0.9367685194696602,
+        "frames": 82,
+        "scored": 20
+      },
+      {
+        "sequence": "car-turn",
+        "object": 1,
+        "J": 0.8350061225453482,
+        "F": 0.7554787197030308,
+        "JF": 0.7952424211241895,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 1,
+        "J": 0.8161225490489014,
+        "F": 0.9219109583896299,
+        "JF": 0.8690167537192657,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 2,
+        "J": 0.6064178104394435,
+        "F": 0.8519910093621167,
+        "JF": 0.7292044099007802,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 3,
+        "J": 0.6767962137019482,
+        "F": 0.9206646604517907,
+        "JF": 0.7987304370768695,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 4,
+        "J": 0.5506153496024992,
+        "F": 0.7652264260605286,
+        "JF": 0.6579208878315139,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 5,
+        "J": 0.30564783316929733,
+        "F": 0.5624309645154391,
+        "JF": 0.4340393988423682,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "koala",
+        "object": 1,
+        "J": 0.6025691937958323,
+        "F": 0.5933386938336203,
+        "JF": 0.5979539438147263,
+        "frames": 100,
+        "scored": 25
+      },
+      {
+        "sequence": "dance-jump",
+        "object": 1,
+        "J": 0.7322104607810676,
+        "F": 0.6456222540260494,
+        "JF": 0.6889163574035585,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "longboard",
+        "object": 1,
+        "J": 0.8041801330153037,
+        "F": 0.7494764281260766,
+        "JF": 0.7768282805706901,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 2,
+        "J": 0.3180955272721598,
+        "F": 0.5523166229962722,
+        "JF": 0.43520607513421594,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 3,
+        "J": 0.5210659498878414,
+        "F": 0.6973959835889865,
+        "JF": 0.6092309667384139,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 4,
+        "J": 0.8768666937971538,
+        "F": 0.8934832933762007,
+        "JF": 0.8851749935866773,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 5,
+        "J": 0.48233170942331355,
+        "F": 0.6578656221556385,
+        "JF": 0.570098665789476,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "surf",
+        "object": 1,
+        "J": 0.18132916495857845,
+        "F": 0.28607522080697934,
+        "JF": 0.23370219288277888,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 2,
+        "J": 0.6477326412332347,
+        "F": 0.9393706997025733,
+        "JF": 0.793551670467904,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 3,
+        "J": 0.8812678530114982,
+        "F": 0.887748399281253,
+        "JF": 0.8845081261463756,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 1,
+        "J": 0.4674502328087897,
+        "F": 0.5701974393056839,
+        "JF": 0.5188238360572368,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 2,
+        "J": 0.17835245550493614,
+        "F": 0.33491694835783886,
+        "JF": 0.2566347019313875,
+        "frames": 60,
+        "scored": 15
+      }
+    ],
+    "program": "from numpy import*\nfrom scipy.ndimage import uniform_filter as f\nfrom PIL import Image as I\ndef track(F,a):\n z=480,270;w=160,90\n R=lambda x,d,k=2:asarray(I.fromarray(x).resize(d,k))\n U=lambda x,d:array([R(v,d)for v in x])\n m=r=float32(R(a,z,0)==arange(a.max()+1)[:,None,None])\n s=lambda x:x.sum((1,2),keepdims=True)\n n=lambda x:x/(x.sum(0)+1e-10)\n b=lambda x,d:f(x,d,axes=(-2,-1))\n h=lambda k:(float32([bincount(k.flat,(v*v).flat,4096)for v in m])+.03)/(s(m*m)[:,0]+100)**.8\n p=lambda x,k:n(x)[:,k]+.01\n t=s(m)\n for i,x in enumerate(F):\n  X=float32(I.fromarray(x[:,:,::-1]).convert(\"L\"))\n  x=R(x,z)\n  y=float32(I.fromarray(x[:,:,::-1]).convert('L'))\n  k=x//16@[1,16,256]\n  j=moveaxis(int32(b(float32(moveaxis(x,2,0)),5)),0,2)//32@[1,8,64]+512*int32(minimum(b(abs(y-b(y,5)),5)//4,7))\n  Y=R(y,w)\n  if i:\n   S=.85*s(m)+.15*t;M=U(m,w)\n   V=pad(M,((0,0),(8,8),(8,8)),'edge')\n   B=[];C=[];D=0,4,5,6,7,8,9,10,11,12,16\n   for d in D:\n    for e in D:\n     B+=[b(abs(Y-O[d:d+90,e:e+160]),5)*.8+((d-8)**2+(e-8)**2)/28]\n     C+=[V[:,d:d+90,e:e+160]]\n   B=array(B);B=n(exp(B.min(0)-B));B=n(B*(b(B,7)+.005)**.6)\n   Z=moveaxis(array(C),0,1)*B\n   G=n(Z.sum((2,3))/(s(M)[:,0]+5)**.8)\n   L=U(einsum('dhw,kd->khw',B,G),z)+.01\n   m=.85*U(Z.sum(1),z)+.15*m\n   u=maximum(b((maximum(1.25*b(m,23),.2*b(r,39))+m)*p(A+H,k)*sqrt(p(T+E,j))*L**.75,3),0)**1.5\n   u=n(u*clip(S/(s(n(u))+.1),.2,6))\n   m=.85*n(u*(.4+b(u,5))**.5)+.15*m\n   q=b(y,9);m=n(clip(m+.6*(y-q)*(b(y*m,9)-q*b(m,9))/(b(y*y,9)-q*q+36),0,1))\n   r=maximum(m,.82*r);H=.8*H+.2*h(k);E=.8*E+.2*h(j)\n   Q=float32(U(m,a.shape[::-1]).argmax(0)==arange(len(m))[:,None,None])\n   g=lambda x:b(x,len(a)//64*2+1)\n   P=g(X)\n   yield (Q+5*(X-P)*(g(X*Q)-P*g(Q))/(g(X*X)-P*P+36)).argmax(0).astype('B')\n  else:A=H=h(k);T=E=h(j)\n  O=pad(Y,8,'edge')\n"
+  },
+  "strong": {
+    "sha256": "7df6ee3f6a89587b4c7fa30ccb2ac3c4e7e4614368d1b05c04a5313162f1e08b",
+    "bytes": 1772,
+    "parameters": {},
+    "every": 4,
+    "J": 58.2235,
+    "F": 71.0454,
+    "JF": 64.6344,
+    "rows": [
+      {
+        "sequence": "blackswan",
+        "object": 1,
+        "J": 0.8042433779412151,
+        "F": 0.785639278161279,
+        "JF": 0.7949413280512471,
+        "frames": 50,
+        "scored": 12
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 1,
+        "J": 0.24994204066777206,
+        "F": 0.5883474581041042,
+        "JF": 0.4191447493859381,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 2,
+        "J": 0.49938936435528214,
+        "F": 0.7246672572127963,
+        "JF": 0.6120283107840392,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "libby",
+        "object": 1,
+        "J": 0.7337910611894083,
+        "F": 0.8555318752856739,
+        "JF": 0.794661468237541,
+        "frames": 49,
+        "scored": 12
+      },
+      {
+        "sequence": "dog-agility",
+        "object": 1,
+        "J": 0.7728519310765739,
+        "F": 0.6825460528626356,
+        "JF": 0.7276989919696047,
+        "frames": 25,
+        "scored": 6
+      },
+      {
+        "sequence": "drift-turn",
+        "object": 1,
+        "J": 0.8300874745696607,
+        "F": 0.6700601018895592,
+        "JF": 0.75007378822961,
+        "frames": 64,
+        "scored": 16
+      },
+      {
+        "sequence": "breakdance-flare",
+        "object": 1,
+        "J": 0.6604566736600085,
+        "F": 0.7492202092589998,
+        "JF": 0.7048384414595041,
+        "frames": 71,
+        "scored": 18
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 1,
+        "J": 0.7023479417748217,
+        "F": 0.7792785355676212,
+        "JF": 0.7408132386712214,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 2,
+        "J": 0.6012058321296513,
+        "F": 0.8141204092316324,
+        "JF": 0.7076631206806419,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 1,
+        "J": 0.4421583951883512,
+        "F": 0.6622583443888181,
+        "JF": 0.5522083697885847,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 2,
+        "J": 0.3436211606866849,
+        "F": 0.4508317816762027,
+        "JF": 0.39722647118144383,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "swing",
+        "object": 1,
+        "J": 0.7713016993409875,
+        "F": 0.7991559502321299,
+        "JF": 0.7852288247865586,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 2,
+        "J": 0.2137534101295461,
+        "F": 0.3063553166772497,
+        "JF": 0.2600543634033979,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 3,
+        "J": 0.4093687352386578,
+        "F": 0.8205570807656601,
+        "JF": 0.614962908002159,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "tennis",
+        "object": 1,
+        "J": 0.7333091002270189,
+        "F": 0.8338311816674577,
+        "JF": 0.7835701409472383,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "tennis",
+        "object": 2,
+        "J": 0.15958313635429774,
+        "F": 0.3041701688396055,
+        "JF": 0.23187665259695162,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "bear",
+        "object": 1,
+        "J": 0.932955018761275,
+        "F": 0.9265464189826107,
+        "JF": 0.9297507188719428,
+        "frames": 82,
+        "scored": 20
+      },
+      {
+        "sequence": "car-turn",
+        "object": 1,
+        "J": 0.8322232300807583,
+        "F": 0.7607901304262109,
+        "JF": 0.7965066802534846,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 1,
+        "J": 0.8271010236385837,
+        "F": 0.9293088088934024,
+        "JF": 0.8782049162659931,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 2,
+        "J": 0.6007696707920412,
+        "F": 0.8470433661672627,
+        "JF": 0.723906518479652,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 3,
+        "J": 0.6405224226301627,
+        "F": 0.9204002072244509,
+        "JF": 0.7804613149273067,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 4,
+        "J": 0.5454947408420816,
+        "F": 0.8154697273894913,
+        "JF": 0.6804822341157865,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 5,
+        "J": 0.3494813511570915,
+        "F": 0.615032827289796,
+        "JF": 0.4822570892234438,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "koala",
+        "object": 1,
+        "J": 0.602259959848598,
+        "F": 0.5793249349522557,
+        "JF": 0.5907924474004269,
+        "frames": 100,
+        "scored": 25
+      },
+      {
+        "sequence": "dance-jump",
+        "object": 1,
+        "J": 0.7038252994672471,
+        "F": 0.627616059109379,
+        "JF": 0.665720679288313,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "longboard",
+        "object": 1,
+        "J": 0.7793065131945922,
+        "F": 0.746630635517037,
+        "JF": 0.7629685743558146,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 2,
+        "J": 0.3068518324100219,
+        "F": 0.5767161380259535,
+        "JF": 0.4417839852179877,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 3,
+        "J": 0.5149307674455527,
+        "F": 0.6970717680562859,
+        "JF": 0.6060012677509192,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 4,
+        "J": 0.8578834309236973,
+        "F": 0.8845592084139307,
+        "JF": 0.871221319668814,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 5,
+        "J": 0.4757241972257009,
+        "F": 0.6684881494774698,
+        "JF": 0.5721061733515853,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "surf",
+        "object": 1,
+        "J": 0.30373682370916405,
+        "F": 0.6615676703960843,
+        "JF": 0.4826522470526242,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 2,
+        "J": 0.6333080642807334,
+        "F": 0.9107293851058154,
+        "JF": 0.7720187246932744,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 3,
+        "J": 0.8762342462928986,
+        "F": 0.8807803676499592,
+        "JF": 0.8785073069714289,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 1,
+        "J": 0.4659609572166892,
+        "F": 0.5887443138519419,
+        "JF": 0.5273526355343156,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 2,
+        "J": 0.20223388241719584,
+        "F": 0.40249721924064746,
+        "JF": 0.30236555082892164,
+        "frames": 60,
+        "scored": 15
+      }
+    ],
+    "program": "from numpy import*\nfrom scipy.ndimage import uniform_filter as f\nfrom PIL import Image as I\ndef track(F,a):\n z=480,270;w=160,90\n R=lambda x,d,k=2:asarray(I.fromarray(x).resize(d,k))\n U=lambda x,d:array([R(v,d)for v in x])\n m=r=float32(R(a,z,0)==arange(a.max()+1)[:,None,None])\n s=lambda x:x.sum((1,2),keepdims=True)\n n=lambda x:x/(x.sum(0)+1e-10)\n b=lambda x,d:f(x,d,axes=(-2,-1))\n h=lambda k:(float32([bincount(k.flat,(v*v).flat,4096)for v in m])+.03)/(s(m*m)[:,0]+100)**.8\n p=lambda x,k:n(x)[:,k]+.01\n t=s(m)\n for i,x in enumerate(F):\n  X=float32(I.fromarray(x[:,:,::-1]).convert(\"L\"))\n  x=R(x,z)\n  y=float32(I.fromarray(x[:,:,::-1]).convert('L'))\n  k=x//16@[1,16,256]\n  j=moveaxis(int32(b(float32(moveaxis(x,2,0)),5)),0,2)//32@[1,8,64]+512*int32(minimum(b(abs(y-b(y,5)),5)//4,7))\n  Y=R(y,w)\n  if i:\n   S=.85*s(m)+.15*t;M=U(m,w)\n   V=pad(M,((0,0),(8,8),(8,8)),'edge')\n   B=[];C=[];D=0,4,5,6,7,8,9,10,11,12,16\n   for d in D:\n    for e in D:\n     B+=[b(abs(Y-O[d:d+90,e:e+160]),5)*.8+((d-8)**2+(e-8)**2)/28]\n     C+=[V[:,d:d+90,e:e+160]]\n   B=array(B);B=n(exp(B.min(0)-B));B=n(B*(b(B,7)+.005)**.6)\n   Z=moveaxis(array(C),0,1)*B\n   G=n(Z.sum((2,3))/(s(M)[:,0]+5)**.8)\n   L=U(einsum('dhw,kd->khw',B,G),z)+.01\n   m=.85*U(Z.sum(1),z)+.15*m\n   u=maximum(b((maximum(1.25*b(m,23),.2*b(r,39))+m)*p(A+H,k)*sqrt(p(T+E,j))*L**.75,3),0)**1.5\n   u=n(u*clip(S/(s(n(u))+.1),.2,6))\n   m=.85*n(u*(.4+b(u,5))**.5)+.15*m\n   q=b(y,13);m=n(clip(m+1.25*(y-q)*(b(y*m,13)-q*b(m,13))/(b(y*y,13)-q*q+36),0,1))\n   r=maximum(m,.82*r);H=.8*H+.2*h(k);E=.8*E+.2*h(j)\n   Q=float32(U(m,a.shape[::-1]).argmax(0)==arange(len(m))[:,None,None])\n   g=lambda x:b(x,len(a)//64*2+1)\n   P=g(X)\n   yield (Q+5*(X-P)*(g(X*Q)-P*g(Q))/(g(X*X)-P*P+36)).argmax(0).astype('B')\n  else:A=H=h(k);T=E=h(j)\n  O=pad(Y,8,'edge')\n"
+  },
+  "prior": {
+    "sha256": "bb0ce54e2eec7d69a0479c812a8b613672f59741f5c2cc3d0ac479f013e448dc",
+    "bytes": 1828,
+    "parameters": {},
+    "every": 4,
+    "J": 58.5506,
+    "F": 69.9073,
+    "JF": 64.2289,
+    "rows": [
+      {
+        "sequence": "blackswan",
+        "object": 1,
+        "J": 0.7989980616862679,
+        "F": 0.7786765614568788,
+        "JF": 0.7888373115715733,
+        "frames": 50,
+        "scored": 12
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 1,
+        "J": 0.2595958407905802,
+        "F": 0.5890400116017366,
+        "JF": 0.4243179261961584,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 2,
+        "J": 0.492150990632562,
+        "F": 0.6730929901533044,
+        "JF": 0.5826219903929332,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "libby",
+        "object": 1,
+        "J": 0.7235414912965981,
+        "F": 0.8478381517310761,
+        "JF": 0.785689821513837,
+        "frames": 49,
+        "scored": 12
+      },
+      {
+        "sequence": "dog-agility",
+        "object": 1,
+        "J": 0.8077872854435485,
+        "F": 0.7218338703594376,
+        "JF": 0.7648105779014931,
+        "frames": 25,
+        "scored": 6
+      },
+      {
+        "sequence": "drift-turn",
+        "object": 1,
+        "J": 0.8321702483861961,
+        "F": 0.6606757113966729,
+        "JF": 0.7464229798914346,
+        "frames": 64,
+        "scored": 16
+      },
+      {
+        "sequence": "breakdance-flare",
+        "object": 1,
+        "J": 0.6747816401883863,
+        "F": 0.7712771147472098,
+        "JF": 0.723029377467798,
+        "frames": 71,
+        "scored": 18
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 1,
+        "J": 0.6976857899126255,
+        "F": 0.776320375528795,
+        "JF": 0.7370030827207102,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 2,
+        "J": 0.6731847147484099,
+        "F": 0.884422581873154,
+        "JF": 0.778803648310782,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 1,
+        "J": 0.4437358265691689,
+        "F": 0.6678654086224529,
+        "JF": 0.5558006175958109,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 2,
+        "J": 0.3434164922658789,
+        "F": 0.4501629468304614,
+        "JF": 0.3967897195481701,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "swing",
+        "object": 1,
+        "J": 0.7779848314706357,
+        "F": 0.7974208426620013,
+        "JF": 0.7877028370663185,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 2,
+        "J": 0.220851515620912,
+        "F": 0.3037518032847712,
+        "JF": 0.26230165945284156,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 3,
+        "J": 0.4112100859293257,
+        "F": 0.8281597625036722,
+        "JF": 0.6196849242164989,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "tennis",
+        "object": 1,
+        "J": 0.7371799747610468,
+        "F": 0.8296532540873617,
+        "JF": 0.7834166144242043,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "tennis",
+        "object": 2,
+        "J": 0.16176463643553027,
+        "F": 0.3062859218713391,
+        "JF": 0.23402527915343468,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "bear",
+        "object": 1,
+        "J": 0.938869821174246,
+        "F": 0.9378839239177028,
+        "JF": 0.9383768725459745,
+        "frames": 82,
+        "scored": 20
+      },
+      {
+        "sequence": "car-turn",
+        "object": 1,
+        "J": 0.8353048699954917,
+        "F": 0.7552643727485683,
+        "JF": 0.7952846213720299,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 1,
+        "J": 0.8168978073710313,
+        "F": 0.9227992819003334,
+        "JF": 0.8698485446356824,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 2,
+        "J": 0.61432825177709,
+        "F": 0.8567539526645611,
+        "JF": 0.7355411022208256,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 3,
+        "J": 0.6782310439345549,
+        "F": 0.9178281615333772,
+        "JF": 0.7980296027339661,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 4,
+        "J": 0.552732432200318,
+        "F": 0.8116050136068925,
+        "JF": 0.6821687229036053,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 5,
+        "J": 0.30694476389055186,
+        "F": 0.5649877931775823,
+        "JF": 0.4359662785340671,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "koala",
+        "object": 1,
+        "J": 0.6021518364224943,
+        "F": 0.5925008799272586,
+        "JF": 0.5973263581748764,
+        "frames": 100,
+        "scored": 25
+      },
+      {
+        "sequence": "dance-jump",
+        "object": 1,
+        "J": 0.7311245713309823,
+        "F": 0.6415563474472109,
+        "JF": 0.6863404593890966,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "longboard",
+        "object": 1,
+        "J": 0.8002671027271736,
+        "F": 0.744322608244533,
+        "JF": 0.7722948554858533,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 2,
+        "J": 0.3181917348580523,
+        "F": 0.5540459512309563,
+        "JF": 0.4361188430445043,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 3,
+        "J": 0.5206986351343974,
+        "F": 0.6919036982911556,
+        "JF": 0.6063011667127765,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 4,
+        "J": 0.8721281973701012,
+        "F": 0.8896806429277724,
+        "JF": 0.8809044201489368,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 5,
+        "J": 0.48278448312100414,
+        "F": 0.6566132313168894,
+        "JF": 0.5696988572189468,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "surf",
+        "object": 1,
+        "J": 0.1815699082059449,
+        "F": 0.2874315532785901,
+        "JF": 0.23450073074226752,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 2,
+        "J": 0.6502329687533968,
+        "F": 0.9391695962030857,
+        "JF": 0.7947012824782412,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 3,
+        "J": 0.8805657398570157,
+        "F": 0.8851136504573122,
+        "JF": 0.882839695157164,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 1,
+        "J": 0.47212713331660316,
+        "F": 0.5822870596958128,
+        "JF": 0.527207096506208,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 2,
+        "J": 0.18151093231647306,
+        "F": 0.3493268719500581,
+        "JF": 0.2654189021332656,
+        "frames": 60,
+        "scored": 15
+      }
+    ],
+    "program": "from numpy import*\nfrom scipy.ndimage import uniform_filter as f\nfrom PIL import Image as I\ndef track(F,a):\n z=480,270;w=160,90\n R=lambda x,d,k=2:asarray(I.fromarray(x).resize(d,k))\n U=lambda x,d:array([R(v,d)for v in x])\n m=r=float32(R(a,z,0)==arange(a.max()+1)[:,None,None])\n s=lambda x:x.sum((1,2),keepdims=True)\n n=lambda x:x/(x.sum(0)+1e-10)\n b=lambda x,d:f(x,d,axes=(-2,-1))\n h=lambda k:(float32([bincount(k.flat,(v*v).flat,4096)for v in m])+.03)/(s(m*m)[:,0]+100)**.8\n p=lambda x,k:n(x)[:,k]+.01\n t=s(m)\n for i,x in enumerate(F):\n  X=float32(I.fromarray(x[:,:,::-1]).convert(\"L\"))\n  x=R(x,z)\n  y=float32(I.fromarray(x[:,:,::-1]).convert('L'))\n  k=x//16@[1,16,256]\n  j=moveaxis(int32(b(float32(moveaxis(x,2,0)),5)),0,2)//32@[1,8,64]+512*int32(minimum(b(abs(y-b(y,5)),5)//4,7))\n  Y=R(y,w)\n  if i:\n   S=.85*s(m)+.15*t;M=U(m,w)\n   V=pad(M,((0,0),(8,8),(8,8)),'edge')\n   B=[];C=[];D=0,4,5,6,7,8,9,10,11,12,16\n   for d in D:\n    for e in D:\n     B+=[b(abs(Y-O[d:d+90,e:e+160]),5)*.8+((d-8)**2+(e-8)**2)/28]\n     C+=[V[:,d:d+90,e:e+160]]\n   B=array(B);B=n(exp(B.min(0)-B));B=n(B*(b(B,7)+.005)**.6)\n   C=moveaxis(array(C),0,1);Z=C*B\n   G=n(Z.sum((2,3))/(s(M)[:,0]+5)**.8)\n   L=U(einsum('dhw,kd->khw',B,G),z)+.01\n   K=Z.sum((2,3))\n   m=.7*U(Z.sum(1),z)+.2*U(einsum('kdhw,kd->khw',C,n(K.T).T),z)+.1*m\n   u=maximum(b((maximum(1.25*b(m,23),.2*b(r,39))+m)*p(A+H,k)*sqrt(p(T+E,j))*L**.75,3),0)**1.5\n   u=n(u*clip(S/(s(n(u))+.1),.2,6))\n   m=.85*n(u*(.4+b(u,5))**.5)+.15*m\n   q=b(y,9);m=n(clip(m+.6*(y-q)*(b(y*m,9)-q*b(m,9))/(b(y*y,9)-q*q+36),0,1))\n   r=maximum(m,.82*r);H=.8*H+.2*h(k);E=.8*E+.2*h(j)\n   Q=float32(U(m,a.shape[::-1]).argmax(0)==arange(len(m))[:,None,None])\n   g=lambda x:b(x,len(a)//64*2+1)\n   P=g(X)\n   yield (Q+5*(X-P)*(g(X*Q)-P*g(Q))/(g(X*X)-P*P+36)).argmax(0).astype('B')\n  else:A=H=h(k);T=E=h(j)\n  O=pad(Y,8,'edge')\n"
+  },
+  "unit": {
+    "sha256": "7656f276351f128fe2256dd5450d0bae1a0f12be15a6a3425fc534efb883717a",
+    "bytes": 1767,
+    "parameters": {},
+    "every": 4,
+    "J": 58.2301,
+    "F": 70.2277,
+    "JF": 64.2289,
+    "rows": [
+      {
+        "sequence": "blackswan",
+        "object": 1,
+        "J": 0.8029700642875842,
+        "F": 0.7848854268695655,
+        "JF": 0.7939277455785749,
+        "frames": 50,
+        "scored": 12
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 1,
+        "J": 0.2557682303340435,
+        "F": 0.5954717166602556,
+        "JF": 0.42561997349714953,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 2,
+        "J": 0.5215986113398443,
+        "F": 0.7392861691732955,
+        "JF": 0.6304423902565699,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "libby",
+        "object": 1,
+        "J": 0.7278515154474242,
+        "F": 0.8525486497643544,
+        "JF": 0.7902000826058893,
+        "frames": 49,
+        "scored": 12
+      },
+      {
+        "sequence": "dog-agility",
+        "object": 1,
+        "J": 0.7732733760946239,
+        "F": 0.684438323555313,
+        "JF": 0.7288558498249684,
+        "frames": 25,
+        "scored": 6
+      },
+      {
+        "sequence": "drift-turn",
+        "object": 1,
+        "J": 0.8320933983280422,
+        "F": 0.6718204409066381,
+        "JF": 0.7519569196173401,
+        "frames": 64,
+        "scored": 16
+      },
+      {
+        "sequence": "breakdance-flare",
+        "object": 1,
+        "J": 0.6722686881502667,
+        "F": 0.7685596463673497,
+        "JF": 0.7204141672588082,
+        "frames": 71,
+        "scored": 18
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 1,
+        "J": 0.7051217609955128,
+        "F": 0.7781617732727315,
+        "JF": 0.7416417671341222,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 2,
+        "J": 0.6159537876072839,
+        "F": 0.8315307506977024,
+        "JF": 0.7237422691524932,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 1,
+        "J": 0.44164798264529975,
+        "F": 0.6607160289035502,
+        "JF": 0.551182005774425,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 2,
+        "J": 0.34413250780320354,
+        "F": 0.44872703776695144,
+        "JF": 0.3964297727850775,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "swing",
+        "object": 1,
+        "J": 0.7761469775745155,
+        "F": 0.801183163026726,
+        "JF": 0.7886650703006207,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 2,
+        "J": 0.21880266101443968,
+        "F": 0.30623461055134255,
+        "JF": 0.26251863578289114,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 3,
+        "J": 0.4153156357317233,
+        "F": 0.8318505271485883,
+        "JF": 0.6235830814401558,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "tennis",
+        "object": 1,
+        "J": 0.7361169937879471,
+        "F": 0.833103974034602,
+        "JF": 0.7846104839112746,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "tennis",
+        "object": 2,
+        "J": 0.1600388135516078,
+        "F": 0.3080243023150899,
+        "JF": 0.23403155793334884,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "bear",
+        "object": 1,
+        "J": 0.9351147285156033,
+        "F": 0.9305880762944361,
+        "JF": 0.9328514024050196,
+        "frames": 82,
+        "scored": 20
+      },
+      {
+        "sequence": "car-turn",
+        "object": 1,
+        "J": 0.8328673390696629,
+        "F": 0.7579218439438122,
+        "JF": 0.7953945915067375,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 1,
+        "J": 0.82213715275364,
+        "F": 0.9254714021182876,
+        "JF": 0.8738042774359638,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 2,
+        "J": 0.612670550723861,
+        "F": 0.858305666325719,
+        "JF": 0.73548810852479,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 3,
+        "J": 0.6690010053063647,
+        "F": 0.9230056769706817,
+        "JF": 0.7960033411385232,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 4,
+        "J": 0.5516255294607484,
+        "F": 0.7740923543055123,
+        "JF": 0.6628589418831303,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 5,
+        "J": 0.3244660610852198,
+        "F": 0.5865090432497753,
+        "JF": 0.45548755216749753,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "koala",
+        "object": 1,
+        "J": 0.6024972702820082,
+        "F": 0.5865169328818465,
+        "JF": 0.5945071015819273,
+        "frames": 100,
+        "scored": 25
+      },
+      {
+        "sequence": "dance-jump",
+        "object": 1,
+        "J": 0.7184695971430695,
+        "F": 0.6409263288071202,
+        "JF": 0.6796979629750948,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "longboard",
+        "object": 1,
+        "J": 0.7841117160878273,
+        "F": 0.7372971988372067,
+        "JF": 0.760704457462517,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 2,
+        "J": 0.31228635035799385,
+        "F": 0.5636765759087179,
+        "JF": 0.43798146313335584,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 3,
+        "J": 0.517179247702583,
+        "F": 0.692963459805656,
+        "JF": 0.6050713537541195,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 4,
+        "J": 0.861794766129359,
+        "F": 0.8826152892200603,
+        "JF": 0.8722050276747096,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 5,
+        "J": 0.4783634302217132,
+        "F": 0.662290270677822,
+        "JF": 0.5703268504497676,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "surf",
+        "object": 1,
+        "J": 0.19292193982299052,
+        "F": 0.4057491948915172,
+        "JF": 0.29933556735725386,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 2,
+        "J": 0.634585006553764,
+        "F": 0.9085055177122882,
+        "JF": 0.7715452621330261,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 3,
+        "J": 0.8760344220458328,
+        "F": 0.875684979963492,
+        "JF": 0.8758597010046625,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 1,
+        "J": 0.465053299690432,
+        "F": 0.5905272225302884,
+        "JF": 0.5277902611103602,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 2,
+        "J": 0.19024095662252316,
+        "F": 0.38051790799426505,
+        "JF": 0.28537943230839413,
+        "frames": 60,
+        "scored": 15
+      }
+    ],
+    "program": "from numpy import*\nfrom scipy.ndimage import uniform_filter as f\nfrom PIL import Image as I\ndef track(F,a):\n z=480,270;w=160,90\n R=lambda x,d,k=2:asarray(I.fromarray(x).resize(d,k))\n U=lambda x,d:array([R(v,d)for v in x])\n m=r=float32(R(a,z,0)==arange(a.max()+1)[:,None,None])\n s=lambda x:x.sum((1,2),keepdims=True)\n n=lambda x:x/(x.sum(0)+1e-10)\n b=lambda x,d:f(x,d,axes=(-2,-1))\n h=lambda k:(float32([bincount(k.flat,(v*v).flat,4096)for v in m])+.03)/(s(m*m)[:,0]+100)**.8\n p=lambda x,k:n(x)[:,k]+.01\n t=s(m)\n for i,x in enumerate(F):\n  X=float32(I.fromarray(x[:,:,::-1]).convert(\"L\"))\n  x=R(x,z)\n  y=float32(I.fromarray(x[:,:,::-1]).convert('L'))\n  k=x//16@[1,16,256]\n  j=moveaxis(int32(b(float32(moveaxis(x,2,0)),5)),0,2)//32@[1,8,64]+512*int32(minimum(b(abs(y-b(y,5)),5)//4,7))\n  Y=R(y,w)\n  if i:\n   S=.85*s(m)+.15*t;M=U(m,w)\n   V=pad(M,((0,0),(8,8),(8,8)),'edge')\n   B=[];C=[];D=0,4,5,6,7,8,9,10,11,12,16\n   for d in D:\n    for e in D:\n     B+=[b(abs(Y-O[d:d+90,e:e+160]),5)*.8+((d-8)**2+(e-8)**2)/28]\n     C+=[V[:,d:d+90,e:e+160]]\n   B=array(B);B=n(exp(B.min(0)-B));B=n(B*(b(B,7)+.005)**.6)\n   Z=moveaxis(array(C),0,1)*B\n   G=n(Z.sum((2,3))/(s(M)[:,0]+5)**.8)\n   L=U(einsum('dhw,kd->khw',B,G),z)+.01\n   m=.85*U(Z.sum(1),z)+.15*m\n   u=maximum(b((maximum(1.25*b(m,23),.2*b(r,39))+m)*p(A+H,k)*sqrt(p(T+E,j))*L**.75,3),0)**1.5\n   u=n(u*clip(S/(s(n(u))+.1),.2,6))\n   m=.85*n(u*(.4+b(u,5))**.5)+.15*m\n   q=b(y,11);m=n(clip(m+(y-q)*(b(y*m,11)-q*b(m,11))/(b(y*y,11)-q*q+36),0,1))\n   r=maximum(m,.82*r);H=.8*H+.2*h(k);E=.8*E+.2*h(j)\n   Q=float32(U(m,a.shape[::-1]).argmax(0)==arange(len(m))[:,None,None])\n   g=lambda x:b(x,len(a)//64*2+1)\n   P=g(X)\n   yield (Q+5*(X-P)*(g(X*Q)-P*g(Q))/(g(X*X)-P*P+36)).argmax(0).astype('B')\n  else:A=H=h(k);T=E=h(j)\n  O=pad(Y,8,'edge')\n"
+  },
+  "bound": {
+    "sha256": "0f4989c316b543bbd8f873a68b683ef1f4b12564e2bd422de59c90fed9c1b3fc",
+    "bytes": 1787,
+    "parameters": {},
+    "every": 4,
+    "J": 58.2955,
+    "F": 70.9394,
+    "JF": 64.6174,
+    "rows": [
+      {
+        "sequence": "blackswan",
+        "object": 1,
+        "J": 0.8043920685326283,
+        "F": 0.7848269816996544,
+        "JF": 0.7946095251161414,
+        "frames": 50,
+        "scored": 12
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 1,
+        "J": 0.2503151087081278,
+        "F": 0.5868709430823195,
+        "JF": 0.4185930258952236,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 2,
+        "J": 0.5005334198515908,
+        "F": 0.7219007791745418,
+        "JF": 0.6112170995130664,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "libby",
+        "object": 1,
+        "J": 0.7323469625212944,
+        "F": 0.8535575855803806,
+        "JF": 0.7929522740508375,
+        "frames": 49,
+        "scored": 12
+      },
+      {
+        "sequence": "dog-agility",
+        "object": 1,
+        "J": 0.773297831843249,
+        "F": 0.6832025959558593,
+        "JF": 0.7282502138995541,
+        "frames": 25,
+        "scored": 6
+      },
+      {
+        "sequence": "drift-turn",
+        "object": 1,
+        "J": 0.8306645080695976,
+        "F": 0.6700920808817321,
+        "JF": 0.7503782944756648,
+        "frames": 64,
+        "scored": 16
+      },
+      {
+        "sequence": "breakdance-flare",
+        "object": 1,
+        "J": 0.663494293716552,
+        "F": 0.7541456412900547,
+        "JF": 0.7088199675033033,
+        "frames": 71,
+        "scored": 18
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 1,
+        "J": 0.7038838651298437,
+        "F": 0.7789105550234797,
+        "JF": 0.7413972100766617,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 2,
+        "J": 0.6041538510688468,
+        "F": 0.8164826596166626,
+        "JF": 0.7103182553427547,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 1,
+        "J": 0.4417653652343175,
+        "F": 0.6626221130248643,
+        "JF": 0.5521937391295909,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 2,
+        "J": 0.343948190988199,
+        "F": 0.4504617294436681,
+        "JF": 0.39720496021593354,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "swing",
+        "object": 1,
+        "J": 0.7720670991369855,
+        "F": 0.7977864489957535,
+        "JF": 0.7849267740663695,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 2,
+        "J": 0.2158535236889536,
+        "F": 0.30632696856192726,
+        "JF": 0.2610902461254404,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 3,
+        "J": 0.4080770013901358,
+        "F": 0.8206621813082456,
+        "JF": 0.6143695913491907,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "tennis",
+        "object": 1,
+        "J": 0.7338457801231719,
+        "F": 0.832816241695452,
+        "JF": 0.7833310109093119,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "tennis",
+        "object": 2,
+        "J": 0.16065305236799113,
+        "F": 0.30821744105888466,
+        "JF": 0.2344352467134379,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "bear",
+        "object": 1,
+        "J": 0.933784581198972,
+        "F": 0.9277122174644166,
+        "JF": 0.9307483993316943,
+        "frames": 82,
+        "scored": 20
+      },
+      {
+        "sequence": "car-turn",
+        "object": 1,
+        "J": 0.8324167863405366,
+        "F": 0.7576367227233777,
+        "JF": 0.7950267545319571,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 1,
+        "J": 0.8256042555823656,
+        "F": 0.9279676851775888,
+        "JF": 0.8767859703799772,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 2,
+        "J": 0.60630621704226,
+        "F": 0.8482382782490164,
+        "JF": 0.7272722476456381,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 3,
+        "J": 0.6473117348085508,
+        "F": 0.9212014800842842,
+        "JF": 0.7842566074464175,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 4,
+        "J": 0.5464023090543219,
+        "F": 0.816219363706438,
+        "JF": 0.6813108363803799,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 5,
+        "J": 0.34429429577362247,
+        "F": 0.602564230456751,
+        "JF": 0.47342926311518674,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "koala",
+        "object": 1,
+        "J": 0.602208991532644,
+        "F": 0.581002479415284,
+        "JF": 0.591605735473964,
+        "frames": 100,
+        "scored": 25
+      },
+      {
+        "sequence": "dance-jump",
+        "object": 1,
+        "J": 0.7048290308224392,
+        "F": 0.6278173344093844,
+        "JF": 0.6663231826159117,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "longboard",
+        "object": 1,
+        "J": 0.7793943314489298,
+        "F": 0.7422814257763369,
+        "JF": 0.7608378786126333,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 2,
+        "J": 0.3070045015556074,
+        "F": 0.572745944162206,
+        "JF": 0.4398752228589067,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 3,
+        "J": 0.5161567917879368,
+        "F": 0.6962980320880073,
+        "JF": 0.606227411937972,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 4,
+        "J": 0.8582759220845415,
+        "F": 0.8846900423889524,
+        "JF": 0.8714829822367469,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 5,
+        "J": 0.4772506853502096,
+        "F": 0.6607471352819612,
+        "JF": 0.5689989103160854,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "surf",
+        "object": 1,
+        "J": 0.30349877023776856,
+        "F": 0.6558499039958312,
+        "JF": 0.47967433711679985,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 2,
+        "J": 0.634384272900048,
+        "F": 0.9099055406926716,
+        "JF": 0.7721449067963597,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 3,
+        "J": 0.8769996429462736,
+        "F": 0.880416562844738,
+        "JF": 0.8787081028955058,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 1,
+        "J": 0.46673602326407976,
+        "F": 0.5863038275896784,
+        "JF": 0.5265199254268791,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 2,
+        "J": 0.20127132786316662,
+        "F": 0.4002920988469266,
+        "JF": 0.3007817133550466,
+        "frames": 60,
+        "scored": 15
+      }
+    ],
+    "program": "from numpy import*\nfrom scipy.ndimage import uniform_filter as f\nfrom PIL import Image as I\ndef track(F,a):\n z=480,270;w=160,90\n R=lambda x,d,k=2:asarray(I.fromarray(x).resize(d,k))\n U=lambda x,d:array([R(v,d)for v in x])\n m=r=float32(R(a,z,0)==arange(a.max()+1)[:,None,None])\n s=lambda x:x.sum((1,2),keepdims=True)\n n=lambda x:x/(x.sum(0)+1e-10)\n b=lambda x,d:f(x,d,axes=(-2,-1))\n h=lambda k:(float32([bincount(k.flat,(v*v).flat,4096)for v in m])+.03)/(s(m*m)[:,0]+100)**.8\n p=lambda x,k:n(x)[:,k]+.01\n t=s(m)\n for i,x in enumerate(F):\n  X=float32(I.fromarray(x[:,:,::-1]).convert(\"L\"))\n  x=R(x,z)\n  y=float32(I.fromarray(x[:,:,::-1]).convert('L'))\n  k=x//16@[1,16,256]\n  j=moveaxis(int32(b(float32(moveaxis(x,2,0)),5)),0,2)//32@[1,8,64]+512*int32(minimum(b(abs(y-b(y,5)),5)//4,7))\n  Y=R(y,w)\n  if i:\n   S=.85*s(m)+.15*t;M=U(m,w)\n   V=pad(M,((0,0),(8,8),(8,8)),'edge')\n   B=[];C=[];D=0,4,5,6,7,8,9,10,11,12,16\n   for d in D:\n    for e in D:\n     B+=[b(abs(Y-O[d:d+90,e:e+160]),5)*.8+((d-8)**2+(e-8)**2)/28]\n     C+=[V[:,d:d+90,e:e+160]]\n   B=array(B);B=n(exp(B.min(0)-B));B=n(B*(b(B,7)+.005)**.6)\n   Z=moveaxis(array(C),0,1)*B\n   G=n(Z.sum((2,3))/(s(M)[:,0]+5)**.8)\n   L=U(einsum('dhw,kd->khw',B,G),z)+.01\n   m=.85*U(Z.sum(1),z)+.15*m\n   u=maximum(b((maximum(1.25*b(m,23),.2*b(r,39))+m)*p(A+H,k)*sqrt(p(T+E,j))*L**.75,3),0)**1.5\n   u=n(u*clip(S/(s(n(u))+.1),.2,6))\n   m=.85*n(u*(.4+b(u,5))**.5)+.15*m\n   q=b(y,13);m=n(clip(m+clip(1.25*(y-q)*(b(y*m,13)-q*b(m,13))/(b(y*y,13)-q*q+36),-.25,.25),0,1))\n   r=maximum(m,.82*r);H=.8*H+.2*h(k);E=.8*E+.2*h(j)\n   Q=float32(U(m,a.shape[::-1]).argmax(0)==arange(len(m))[:,None,None])\n   g=lambda x:b(x,len(a)//64*2+1)\n   P=g(X)\n   yield (Q+5*(X-P)*(g(X*Q)-P*g(Q))/(g(X*X)-P*P+36)).argmax(0).astype('B')\n  else:A=H=h(k);T=E=h(j)\n  O=pad(Y,8,'edge')\n"
+  },
+  "pool": {
+    "sha256": "aeef39640e934e554435b02da8cc549560f5fc08f7536559bacf3420307ded84",
+    "bytes": 1829,
+    "parameters": {},
+    "every": 4,
+    "J": 58.2969,
+    "F": 70.4537,
+    "JF": 64.3753,
+    "rows": [
+      {
+        "sequence": "blackswan",
+        "object": 1,
+        "J": 0.7999825024886444,
+        "F": 0.7811065788101897,
+        "JF": 0.7905445406494171,
+        "frames": 50,
+        "scored": 12
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 1,
+        "J": 0.25759743314193606,
+        "F": 0.587773876193746,
+        "JF": 0.422685654667841,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 2,
+        "J": 0.49753861585536985,
+        "F": 0.6968938763706707,
+        "JF": 0.5972162461130203,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "libby",
+        "object": 1,
+        "J": 0.7319065463924991,
+        "F": 0.8555095474113646,
+        "JF": 0.7937080469019319,
+        "frames": 49,
+        "scored": 12
+      },
+      {
+        "sequence": "dog-agility",
+        "object": 1,
+        "J": 0.8057030250319198,
+        "F": 0.722104799377392,
+        "JF": 0.7639039122046559,
+        "frames": 25,
+        "scored": 6
+      },
+      {
+        "sequence": "drift-turn",
+        "object": 1,
+        "J": 0.8301547903909081,
+        "F": 0.660755579304919,
+        "JF": 0.7454551848479136,
+        "frames": 64,
+        "scored": 16
+      },
+      {
+        "sequence": "breakdance-flare",
+        "object": 1,
+        "J": 0.6564082488604368,
+        "F": 0.7442255348553969,
+        "JF": 0.7003168918579168,
+        "frames": 71,
+        "scored": 18
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 1,
+        "J": 0.7059261210214178,
+        "F": 0.7806404948602023,
+        "JF": 0.7432833079408101,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 2,
+        "J": 0.6125388328560903,
+        "F": 0.8298205563353505,
+        "JF": 0.7211796945957204,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 1,
+        "J": 0.4461910115522272,
+        "F": 0.6695355190171788,
+        "JF": 0.557863265284703,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 2,
+        "J": 0.34407677486008303,
+        "F": 0.45114197280754237,
+        "JF": 0.3976093738338127,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "swing",
+        "object": 1,
+        "J": 0.775536378861311,
+        "F": 0.7998252833789514,
+        "JF": 0.7876808311201312,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 2,
+        "J": 0.21817534805042055,
+        "F": 0.30616688446250107,
+        "JF": 0.26217111625646083,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 3,
+        "J": 0.42335036230531436,
+        "F": 0.839775270285154,
+        "JF": 0.6315628162952341,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "tennis",
+        "object": 1,
+        "J": 0.7350021216222985,
+        "F": 0.8308456417174055,
+        "JF": 0.782923881669852,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "tennis",
+        "object": 2,
+        "J": 0.1618844315217408,
+        "F": 0.31212022951568164,
+        "JF": 0.23700233051871122,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "bear",
+        "object": 1,
+        "J": 0.935762547936483,
+        "F": 0.9316140225167393,
+        "JF": 0.9336882852266111,
+        "frames": 82,
+        "scored": 20
+      },
+      {
+        "sequence": "car-turn",
+        "object": 1,
+        "J": 0.8335044403645979,
+        "F": 0.7583391661530632,
+        "JF": 0.7959218032588306,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 1,
+        "J": 0.8230679299491788,
+        "F": 0.9268913533418639,
+        "JF": 0.8749796416455213,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 2,
+        "J": 0.6194009498641692,
+        "F": 0.8639947755510882,
+        "JF": 0.7416978627076287,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 3,
+        "J": 0.6706628268441756,
+        "F": 0.9205479741762542,
+        "JF": 0.7956054005102149,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 4,
+        "J": 0.5523682772457879,
+        "F": 0.8200760917992524,
+        "JF": 0.6862221845225202,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 5,
+        "J": 0.32675698939054343,
+        "F": 0.5954338077466816,
+        "JF": 0.46109539856861254,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "koala",
+        "object": 1,
+        "J": 0.6021694200905702,
+        "F": 0.5855367845402636,
+        "JF": 0.5938531023154169,
+        "frames": 100,
+        "scored": 25
+      },
+      {
+        "sequence": "dance-jump",
+        "object": 1,
+        "J": 0.7176360490196664,
+        "F": 0.6383819281423586,
+        "JF": 0.6780089885810126,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "longboard",
+        "object": 1,
+        "J": 0.7786141875424709,
+        "F": 0.7356044578077439,
+        "JF": 0.7571093226751073,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 2,
+        "J": 0.31078670224666205,
+        "F": 0.5637062780134212,
+        "JF": 0.43724649013004163,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 3,
+        "J": 0.5180626862448504,
+        "F": 0.6946869211517399,
+        "JF": 0.6063748036982952,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 4,
+        "J": 0.856701760522992,
+        "F": 0.8803250140275047,
+        "JF": 0.8685133872752484,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 5,
+        "J": 0.47955042487344196,
+        "F": 0.6618688642449398,
+        "JF": 0.5707096445591909,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "surf",
+        "object": 1,
+        "J": 0.1941974226825698,
+        "F": 0.4092048039837393,
+        "JF": 0.3017011133331545,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 2,
+        "J": 0.6353285084592362,
+        "F": 0.9090958137833569,
+        "JF": 0.7722121611212965,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 3,
+        "J": 0.8824519145853185,
+        "F": 0.8900849960195005,
+        "JF": 0.8862684553024095,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 1,
+        "J": 0.4696618138044376,
+        "F": 0.6009113655512192,
+        "JF": 0.5352865896778284,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 2,
+        "J": 0.1952627642982482,
+        "F": 0.40425411555282525,
+        "JF": 0.29975843992553675,
+        "frames": 60,
+        "scored": 15
+      }
+    ],
+    "program": "from numpy import*\nfrom scipy.ndimage import uniform_filter as f\nfrom PIL import Image as I\ndef track(F,a):\n z=480,270;w=160,90\n R=lambda x,d,k=2:asarray(I.fromarray(x).resize(d,k))\n U=lambda x,d:array([R(v,d)for v in x])\n m=r=float32(R(a,z,0)==arange(a.max()+1)[:,None,None])\n s=lambda x:x.sum((1,2),keepdims=True)\n n=lambda x:x/(x.sum(0)+1e-10)\n b=lambda x,d:f(x,d,axes=(-2,-1))\n h=lambda k:(float32([bincount(k.flat,(v*v).flat,4096)for v in m])+.03)/(s(m*m)[:,0]+100)**.8\n p=lambda x,k:n(x)[:,k]+.01\n t=s(m)\n for i,x in enumerate(F):\n  X=float32(I.fromarray(x[:,:,::-1]).convert(\"L\"))\n  x=R(x,z)\n  y=float32(I.fromarray(x[:,:,::-1]).convert('L'))\n  k=x//16@[1,16,256]\n  j=moveaxis(int32(b(float32(moveaxis(x,2,0)),5)),0,2)//32@[1,8,64]+512*int32(minimum(b(abs(y-b(y,5)),5)//4,7))\n  Y=R(y,w)\n  if i:\n   S=.85*s(m)+.15*t;M=U(m,w)\n   V=pad(M,((0,0),(8,8),(8,8)),'edge')\n   B=[];C=[];D=0,4,5,6,7,8,9,10,11,12,16\n   for d in D:\n    for e in D:\n     B+=[b(abs(Y-O[d:d+90,e:e+160]),5)*.8+((d-8)**2+(e-8)**2)/28]\n     C+=[V[:,d:d+90,e:e+160]]\n   B=array(B);B=n(exp(B.min(0)-B));B=n(B*(b(B,7)+.005)**.6)\n   C=moveaxis(array(C),0,1);Z=C*B\n   G=n(Z.sum((2,3))/(s(M)[:,0]+5)**.8)\n   L=U(einsum('dhw,kd->khw',B,G),z)+.01\n   K=Z.sum((2,3))\n   m=.7*U(Z.sum(1),z)+.2*U(einsum('kdhw,kd->khw',C,n(K.T).T),z)+.1*m\n   u=maximum(b((maximum(1.25*b(m,23),.2*b(r,39))+m)*p(A+H,k)*sqrt(p(T+E,j))*L**.75,3),0)**1.5\n   u=n(u*clip(S/(s(n(u))+.1),.2,6))\n   m=.85*n(u*(.4+b(u,5))**.5)+.15*m\n   q=b(y,11);m=n(clip(m+(y-q)*(b(y*m,11)-q*b(m,11))/(b(y*y,11)-q*q+36),0,1))\n   r=maximum(m,.82*r);H=.8*H+.2*h(k);E=.8*E+.2*h(j)\n   Q=float32(U(m,a.shape[::-1]).argmax(0)==arange(len(m))[:,None,None])\n   g=lambda x:b(x,len(a)//64*2+1)\n   P=g(X)\n   yield (Q+5*(X-P)*(g(X*Q)-P*g(Q))/(g(X*X)-P*P+36)).argmax(0).astype('B')\n  else:A=H=h(k);T=E=h(j)\n  O=pad(Y,8,'edge')\n"
+  },
+  "poolstrong": {
+    "sha256": "8560733bc75a6881e2dcdeaaac9579b1f415de1605d15e0505d97bdefc4522f0",
+    "bytes": 1834,
+    "parameters": {},
+    "every": 4,
+    "J": 58.2546,
+    "F": 71.0024,
+    "JF": 64.6285,
+    "rows": [
+      {
+        "sequence": "blackswan",
+        "object": 1,
+        "J": 0.8013566554088851,
+        "F": 0.7827894605338463,
+        "JF": 0.7920730579713657,
+        "frames": 50,
+        "scored": 12
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 1,
+        "J": 0.251953596021423,
+        "F": 0.5851448449537908,
+        "JF": 0.4185492204876069,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 2,
+        "J": 0.4728077623838146,
+        "F": 0.6755578647945701,
+        "JF": 0.5741828135891924,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "libby",
+        "object": 1,
+        "J": 0.7373214095705406,
+        "F": 0.8575266749071407,
+        "JF": 0.7974240422388407,
+        "frames": 49,
+        "scored": 12
+      },
+      {
+        "sequence": "dog-agility",
+        "object": 1,
+        "J": 0.8046869786328225,
+        "F": 0.7209905713408991,
+        "JF": 0.7628387749868608,
+        "frames": 25,
+        "scored": 6
+      },
+      {
+        "sequence": "drift-turn",
+        "object": 1,
+        "J": 0.8283744806619705,
+        "F": 0.6604939816381942,
+        "JF": 0.7444342311500823,
+        "frames": 64,
+        "scored": 16
+      },
+      {
+        "sequence": "breakdance-flare",
+        "object": 1,
+        "J": 0.6398545456049483,
+        "F": 0.720121313654415,
+        "JF": 0.6799879296296816,
+        "frames": 71,
+        "scored": 18
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 1,
+        "J": 0.7030289746901202,
+        "F": 0.7780131845905325,
+        "JF": 0.7405210796403263,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 2,
+        "J": 0.6023999415247112,
+        "F": 0.8168512126506732,
+        "JF": 0.7096255770876922,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 1,
+        "J": 0.44631176780898424,
+        "F": 0.6737457761162847,
+        "JF": 0.5600287719626345,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 2,
+        "J": 0.3439407487853366,
+        "F": 0.4510027621328059,
+        "JF": 0.3974717554590712,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "swing",
+        "object": 1,
+        "J": 0.7700423696141712,
+        "F": 0.7962697276199419,
+        "JF": 0.7831560486170566,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 2,
+        "J": 0.21216343004256244,
+        "F": 0.3041870583218505,
+        "JF": 0.2581752441822065,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 3,
+        "J": 0.4220934238693482,
+        "F": 0.8351880317667248,
+        "JF": 0.6286407278180366,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "tennis",
+        "object": 1,
+        "J": 0.732170973100526,
+        "F": 0.8313257085835518,
+        "JF": 0.7817483408420389,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "tennis",
+        "object": 2,
+        "J": 0.16552373575391105,
+        "F": 0.31748670748269303,
+        "JF": 0.24150522161830204,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "bear",
+        "object": 1,
+        "J": 0.9337215020782038,
+        "F": 0.9290930415636145,
+        "JF": 0.9314072718209092,
+        "frames": 82,
+        "scored": 20
+      },
+      {
+        "sequence": "car-turn",
+        "object": 1,
+        "J": 0.8322738407720636,
+        "F": 0.7588735418255033,
+        "JF": 0.7955736912987834,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 1,
+        "J": 0.82812151230671,
+        "F": 0.9302983895183976,
+        "JF": 0.8792099509125538,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 2,
+        "J": 0.6103404001138626,
+        "F": 0.852752618827836,
+        "JF": 0.7315465094708493,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 3,
+        "J": 0.6447206646578191,
+        "F": 0.9171215733230766,
+        "JF": 0.7809211189904479,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 4,
+        "J": 0.5470173145507327,
+        "F": 0.8158873832770561,
+        "JF": 0.6814523489138944,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 5,
+        "J": 0.3479294092160422,
+        "F": 0.6177106595679971,
+        "JF": 0.48282003439201965,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "koala",
+        "object": 1,
+        "J": 0.6019468895548225,
+        "F": 0.5784935322648402,
+        "JF": 0.5902202109098313,
+        "frames": 100,
+        "scored": 25
+      },
+      {
+        "sequence": "dance-jump",
+        "object": 1,
+        "J": 0.7040422989214318,
+        "F": 0.6256965240285458,
+        "JF": 0.6648694114749888,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "longboard",
+        "object": 1,
+        "J": 0.7751128050827755,
+        "F": 0.7448361184793146,
+        "JF": 0.7599744617810451,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 2,
+        "J": 0.30497242835794497,
+        "F": 0.57368807723801,
+        "JF": 0.43933025279797744,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 3,
+        "J": 0.5152891041781559,
+        "F": 0.692983610460221,
+        "JF": 0.6041363573191885,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 4,
+        "J": 0.8539146428257496,
+        "F": 0.8819410205061309,
+        "JF": 0.8679278316659402,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 5,
+        "J": 0.47629928712956277,
+        "F": 0.667121531369873,
+        "JF": 0.5717104092497178,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "surf",
+        "object": 1,
+        "J": 0.304389961311532,
+        "F": 0.6603333418889107,
+        "JF": 0.4823616516002214,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 2,
+        "J": 0.6336618226642988,
+        "F": 0.9102205650677713,
+        "JF": 0.771941193866035,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 3,
+        "J": 0.8771503417084876,
+        "F": 0.8839654483659366,
+        "JF": 0.8805578950372122,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 1,
+        "J": 0.46665487647603254,
+        "F": 0.5977724295395472,
+        "JF": 0.5322136530077899,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 2,
+        "J": 0.1975092390780781,
+        "F": 0.405339425682289,
+        "JF": 0.3014243323801835,
+        "frames": 60,
+        "scored": 15
+      }
+    ],
+    "program": "from numpy import*\nfrom scipy.ndimage import uniform_filter as f\nfrom PIL import Image as I\ndef track(F,a):\n z=480,270;w=160,90\n R=lambda x,d,k=2:asarray(I.fromarray(x).resize(d,k))\n U=lambda x,d:array([R(v,d)for v in x])\n m=r=float32(R(a,z,0)==arange(a.max()+1)[:,None,None])\n s=lambda x:x.sum((1,2),keepdims=True)\n n=lambda x:x/(x.sum(0)+1e-10)\n b=lambda x,d:f(x,d,axes=(-2,-1))\n h=lambda k:(float32([bincount(k.flat,(v*v).flat,4096)for v in m])+.03)/(s(m*m)[:,0]+100)**.8\n p=lambda x,k:n(x)[:,k]+.01\n t=s(m)\n for i,x in enumerate(F):\n  X=float32(I.fromarray(x[:,:,::-1]).convert(\"L\"))\n  x=R(x,z)\n  y=float32(I.fromarray(x[:,:,::-1]).convert('L'))\n  k=x//16@[1,16,256]\n  j=moveaxis(int32(b(float32(moveaxis(x,2,0)),5)),0,2)//32@[1,8,64]+512*int32(minimum(b(abs(y-b(y,5)),5)//4,7))\n  Y=R(y,w)\n  if i:\n   S=.85*s(m)+.15*t;M=U(m,w)\n   V=pad(M,((0,0),(8,8),(8,8)),'edge')\n   B=[];C=[];D=0,4,5,6,7,8,9,10,11,12,16\n   for d in D:\n    for e in D:\n     B+=[b(abs(Y-O[d:d+90,e:e+160]),5)*.8+((d-8)**2+(e-8)**2)/28]\n     C+=[V[:,d:d+90,e:e+160]]\n   B=array(B);B=n(exp(B.min(0)-B));B=n(B*(b(B,7)+.005)**.6)\n   C=moveaxis(array(C),0,1);Z=C*B\n   G=n(Z.sum((2,3))/(s(M)[:,0]+5)**.8)\n   L=U(einsum('dhw,kd->khw',B,G),z)+.01\n   K=Z.sum((2,3))\n   m=.7*U(Z.sum(1),z)+.2*U(einsum('kdhw,kd->khw',C,n(K.T).T),z)+.1*m\n   u=maximum(b((maximum(1.25*b(m,23),.2*b(r,39))+m)*p(A+H,k)*sqrt(p(T+E,j))*L**.75,3),0)**1.5\n   u=n(u*clip(S/(s(n(u))+.1),.2,6))\n   m=.85*n(u*(.4+b(u,5))**.5)+.15*m\n   q=b(y,13);m=n(clip(m+1.25*(y-q)*(b(y*m,13)-q*b(m,13))/(b(y*y,13)-q*q+36),0,1))\n   r=maximum(m,.82*r);H=.8*H+.2*h(k);E=.8*E+.2*h(j)\n   Q=float32(U(m,a.shape[::-1]).argmax(0)==arange(len(m))[:,None,None])\n   g=lambda x:b(x,len(a)//64*2+1)\n   P=g(X)\n   yield (Q+5*(X-P)*(g(X*Q)-P*g(Q))/(g(X*X)-P*P+36)).argmax(0).astype('B')\n  else:A=H=h(k);T=E=h(j)\n  O=pad(Y,8,'edge')\n"
+  },
+  "detail": {
+    "sha256": "3c7771bbdf4ceba7f0e2b3af0f48d20d832b79158a672cc766daedebe14945cb",
+    "bytes": 1698,
+    "parameters": {},
+    "every": 4,
+    "J": 57.6388,
+    "F": 68.6421,
+    "JF": 63.1404,
+    "rows": [
+      {
+        "sequence": "blackswan",
+        "object": 1,
+        "J": 0.7823403763137846,
+        "F": 0.7576534091784152,
+        "JF": 0.7699968927460998,
+        "frames": 50,
+        "scored": 12
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 1,
+        "J": 0.25371419993820743,
+        "F": 0.569840410383969,
+        "JF": 0.41177730516108824,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 2,
+        "J": 0.47119596189246726,
+        "F": 0.6403561418080218,
+        "JF": 0.5557760518502446,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "libby",
+        "object": 1,
+        "J": 0.7077333650904495,
+        "F": 0.8372642082198887,
+        "JF": 0.7724987866551691,
+        "frames": 49,
+        "scored": 12
+      },
+      {
+        "sequence": "dog-agility",
+        "object": 1,
+        "J": 0.7822780099588957,
+        "F": 0.6814633202345232,
+        "JF": 0.7318706650967095,
+        "frames": 25,
+        "scored": 6
+      },
+      {
+        "sequence": "drift-turn",
+        "object": 1,
+        "J": 0.8343291347814293,
+        "F": 0.6722120891666221,
+        "JF": 0.7532706119740258,
+        "frames": 64,
+        "scored": 16
+      },
+      {
+        "sequence": "breakdance-flare",
+        "object": 1,
+        "J": 0.6645023179527377,
+        "F": 0.7665703019641746,
+        "JF": 0.7155363099584562,
+        "frames": 71,
+        "scored": 18
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 1,
+        "J": 0.6911868824859415,
+        "F": 0.7617185603393605,
+        "JF": 0.726452721412651,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 2,
+        "J": 0.6332355072816268,
+        "F": 0.8484530439333197,
+        "JF": 0.7408442756074732,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 1,
+        "J": 0.3766505942191969,
+        "F": 0.6212207343755574,
+        "JF": 0.4989356642973771,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 2,
+        "J": 0.3370129722571465,
+        "F": 0.4407215396089835,
+        "JF": 0.38886725593306504,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "swing",
+        "object": 1,
+        "J": 0.774444329909962,
+        "F": 0.7944555806254682,
+        "JF": 0.7844499552677151,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 2,
+        "J": 0.219283480169799,
+        "F": 0.30056653572684827,
+        "JF": 0.2599250079483236,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 3,
+        "J": 0.33859726531942197,
+        "F": 0.7181459972828622,
+        "JF": 0.5283716313011421,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "tennis",
+        "object": 1,
+        "J": 0.7381464756233553,
+        "F": 0.8282210952707112,
+        "JF": 0.7831837854470333,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "tennis",
+        "object": 2,
+        "J": 0.1530164260147806,
+        "F": 0.30574598372853384,
+        "JF": 0.22938120487165722,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "bear",
+        "object": 1,
+        "J": 0.9410966239429271,
+        "F": 0.9416142973197669,
+        "JF": 0.941355460631347,
+        "frames": 82,
+        "scored": 20
+      },
+      {
+        "sequence": "car-turn",
+        "object": 1,
+        "J": 0.8390381179822184,
+        "F": 0.7584374660112181,
+        "JF": 0.7987377919967182,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 1,
+        "J": 0.8060861033535639,
+        "F": 0.9150487636781066,
+        "JF": 0.8605674335158353,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 2,
+        "J": 0.5488982417884816,
+        "F": 0.7933945891675647,
+        "JF": 0.6711464154780231,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 3,
+        "J": 0.6890105593529283,
+        "F": 0.9241457327811583,
+        "JF": 0.8065781460670434,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 4,
+        "J": 0.5540716793605319,
+        "F": 0.8076711173600166,
+        "JF": 0.6808713983602743,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 5,
+        "J": 0.33995369660633223,
+        "F": 0.5811263358052003,
+        "JF": 0.4605400162057663,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "koala",
+        "object": 1,
+        "J": 0.6007268754796251,
+        "F": 0.6089484825827246,
+        "JF": 0.6048376790311749,
+        "frames": 100,
+        "scored": 25
+      },
+      {
+        "sequence": "dance-jump",
+        "object": 1,
+        "J": 0.7348532594671044,
+        "F": 0.6438654172815937,
+        "JF": 0.689359338374349,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "longboard",
+        "object": 1,
+        "J": 0.8075429448178723,
+        "F": 0.7499973250123362,
+        "JF": 0.7787701349151042,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 2,
+        "J": 0.3578089012166087,
+        "F": 0.5642218301603034,
+        "JF": 0.461015365688456,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 3,
+        "J": 0.5585976805586274,
+        "F": 0.7146492397002805,
+        "JF": 0.6366234601294539,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 4,
+        "J": 0.8751175324318946,
+        "F": 0.8910715057276893,
+        "JF": 0.883094519079792,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 5,
+        "J": 0.4898655036283628,
+        "F": 0.6566065234555492,
+        "JF": 0.573236013541956,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "surf",
+        "object": 1,
+        "J": 0.18230768815862075,
+        "F": 0.28301225594395263,
+        "JF": 0.2326599720512867,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 2,
+        "J": 0.5456688190501036,
+        "F": 0.8451160009302547,
+        "JF": 0.6953924099901792,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 3,
+        "J": 0.8740333784769755,
+        "F": 0.8744799764201387,
+        "JF": 0.8742566774485572,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 1,
+        "J": 0.47022555296674506,
+        "F": 0.5591605963796723,
+        "JF": 0.5146930746732087,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 2,
+        "J": 0.20100418118674643,
+        "F": 0.36754758209409283,
+        "JF": 0.2842758816404196,
+        "frames": 60,
+        "scored": 15
+      }
+    ],
+    "program": "from numpy import*\nfrom scipy.ndimage import uniform_filter as f\nfrom PIL import Image as I\ndef track(F,a):\n z=480,270;w=160,90\n R=lambda x,d,k=2:asarray(I.fromarray(x).resize(d,k))\n U=lambda x,d:array([R(v,d)for v in x])\n m=r=float32(R(a,z,0)==arange(a.max()+1)[:,None,None])\n s=lambda x:x.sum((1,2),keepdims=True)\n n=lambda x:x/(x.sum(0)+1e-10)\n b=lambda x,d:f(x,d,axes=(-2,-1))\n h=lambda k:(float32([bincount(k.flat,v.flat,4096)for v in m])+.03)/(s(m)[:,0]+100)**.8\n p=lambda x,k:n(x)[:,k]+.01\n t=s(m)\n for i,x in enumerate(F):\n  X=float32(I.fromarray(x[:,:,::-1]).convert(\"L\"))\n  x=R(x,z)\n  y=float32(I.fromarray(x[:,:,::-1]).convert('L'))\n  k=x//16@[1,16,256]\n  j=moveaxis(int32(b(float32(moveaxis(x,2,0)),5)),0,2)//32@[1,8,64]+512*int32(minimum(b(abs(y-b(y,5)),5)//4,7))\n  Y=R(y,w);Y=Y-.6*b(Y,9)\n  if i:\n   S=.85*s(m)+.15*t;M=U(m,w)\n   V=pad(M,((0,0),(8,8),(8,8)),'edge')\n   B=[];C=[];D=0,4,5,6,7,8,9,10,11,12,16\n   for d in D:\n    for e in D:\n     B+=[b(abs(Y-O[d:d+90,e:e+160]),5)*.8+((d-8)**2+(e-8)**2)/28]\n     C+=[V[:,d:d+90,e:e+160]]\n   B=array(B);B=n(exp(B.min(0)-B));B=n(B*(b(B,7)+.005)**.6)\n   Z=moveaxis(array(C),0,1)*B\n   G=n(Z.sum((2,3))/(s(M)[:,0]+5)**.8)\n   L=U(einsum('dhw,kd->khw',B,G),z)+.01\n   m=.85*U(Z.sum(1),z)+.15*m\n   u=maximum(b((maximum(1.25*b(m,23),.2*b(r,39))+m)*p(A+H,k)*sqrt(p(T+E,j))*L**.75,3),0)**1.5\n   u=n(u*clip(S/(s(n(u))+.1),.2,6))\n   m=.85*n(u*(.4+b(u,5))**.5)+.15*m\n   r=maximum(m,.82*r);H=.8*H+.2*h(k);E=.8*E+.2*h(j)\n   Q=float32(U(m,a.shape[::-1]).argmax(0)==arange(len(m))[:,None,None])\n   g=lambda x:b(x,len(a)//64*2+1)\n   P=g(X)\n   yield (Q+5*(X-P)*(g(X*Q)-P*g(Q))/(g(X*X)-P*P+36)).argmax(0).astype('B')\n  else:A=H=h(k);T=E=h(j)\n  O=pad(Y,8,'edge')\n"
+  },
+  "reach": {
+    "sha256": "bfdd6dbd963dda1de818e51fd9dcc09b15d50c45a3de139bf82b9f05f2750af4",
+    "bytes": 1684,
+    "parameters": {},
+    "every": 4,
+    "J": 57.4894,
+    "F": 68.279,
+    "JF": 62.8842,
+    "rows": [
+      {
+        "sequence": "blackswan",
+        "object": 1,
+        "J": 0.7950102848138237,
+        "F": 0.7671006931961215,
+        "JF": 0.7810554890049726,
+        "frames": 50,
+        "scored": 12
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 1,
+        "J": 0.25547452717777835,
+        "F": 0.5731670280773371,
+        "JF": 0.4143207776275577,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 2,
+        "J": 0.4661764839980808,
+        "F": 0.6363045757988116,
+        "JF": 0.5512405298984462,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "libby",
+        "object": 1,
+        "J": 0.7182521568421888,
+        "F": 0.8447732350951703,
+        "JF": 0.7815126959686796,
+        "frames": 49,
+        "scored": 12
+      },
+      {
+        "sequence": "dog-agility",
+        "object": 1,
+        "J": 0.7878705059406238,
+        "F": 0.6996618947643566,
+        "JF": 0.7437662003524902,
+        "frames": 25,
+        "scored": 6
+      },
+      {
+        "sequence": "drift-turn",
+        "object": 1,
+        "J": 0.8375463135754712,
+        "F": 0.6688451877808067,
+        "JF": 0.7531957506781389,
+        "frames": 64,
+        "scored": 16
+      },
+      {
+        "sequence": "breakdance-flare",
+        "object": 1,
+        "J": 0.6824347298799879,
+        "F": 0.790633141823718,
+        "JF": 0.736533935851853,
+        "frames": 71,
+        "scored": 18
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 1,
+        "J": 0.692405761413195,
+        "F": 0.7630752659757015,
+        "JF": 0.7277405136944483,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 2,
+        "J": 0.6839010896415034,
+        "F": 0.886385485537106,
+        "JF": 0.7851432875893047,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 1,
+        "J": 0.3634187081867092,
+        "F": 0.6219517524833684,
+        "JF": 0.4926852303350388,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 2,
+        "J": 0.3313910127435489,
+        "F": 0.4381027581917559,
+        "JF": 0.3847468854676524,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "swing",
+        "object": 1,
+        "J": 0.7734713457071769,
+        "F": 0.7926527602806597,
+        "JF": 0.7830620529939183,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 2,
+        "J": 0.21424075307415463,
+        "F": 0.2988179063439514,
+        "JF": 0.256529329709053,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 3,
+        "J": 0.33158080061511624,
+        "F": 0.7019111873113473,
+        "JF": 0.5167459939632317,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "tennis",
+        "object": 1,
+        "J": 0.7395918166126297,
+        "F": 0.83184592657874,
+        "JF": 0.7857188715956849,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "tennis",
+        "object": 2,
+        "J": 0.15232203492284763,
+        "F": 0.2960816250411792,
+        "JF": 0.2242018299820134,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "bear",
+        "object": 1,
+        "J": 0.9406773832425366,
+        "F": 0.9399445684587349,
+        "JF": 0.9403109758506357,
+        "frames": 82,
+        "scored": 20
+      },
+      {
+        "sequence": "car-turn",
+        "object": 1,
+        "J": 0.8397117425136769,
+        "F": 0.7615954079060213,
+        "JF": 0.8006535752098491,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 1,
+        "J": 0.8097310071681263,
+        "F": 0.9214076520240778,
+        "JF": 0.865569329596102,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 2,
+        "J": 0.601917971157428,
+        "F": 0.8349684744515882,
+        "JF": 0.7184432228045081,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 3,
+        "J": 0.6768941185456205,
+        "F": 0.9150898815052755,
+        "JF": 0.795992000025448,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 4,
+        "J": 0.5354226645260357,
+        "F": 0.753984666322624,
+        "JF": 0.6447036654243299,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 5,
+        "J": 0.3285024812265496,
+        "F": 0.5744823104993182,
+        "JF": 0.4514923958629339,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "koala",
+        "object": 1,
+        "J": 0.6019504431365258,
+        "F": 0.6119667233794351,
+        "JF": 0.6069585832579805,
+        "frames": 100,
+        "scored": 25
+      },
+      {
+        "sequence": "dance-jump",
+        "object": 1,
+        "J": 0.7341132409779269,
+        "F": 0.6409928398754764,
+        "JF": 0.6875530404267016,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "longboard",
+        "object": 1,
+        "J": 0.7984025433843226,
+        "F": 0.7348237625950875,
+        "JF": 0.7666131529897051,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 2,
+        "J": 0.3257481029603616,
+        "F": 0.5427176049686364,
+        "JF": 0.434232853964499,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 3,
+        "J": 0.5122097276816241,
+        "F": 0.6829534536048432,
+        "JF": 0.5975815906432336,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 4,
+        "J": 0.8700219121716266,
+        "F": 0.8862302134854295,
+        "JF": 0.8781260628285281,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 5,
+        "J": 0.4861107426894977,
+        "F": 0.649970911465741,
+        "JF": 0.5680408270776194,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "surf",
+        "object": 1,
+        "J": 0.1787946472639989,
+        "F": 0.2773258920068148,
+        "JF": 0.22806026963540685,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 2,
+        "J": 0.5383863837528039,
+        "F": 0.8459030245600736,
+        "JF": 0.6921447041564388,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 3,
+        "J": 0.8762245219078,
+        "F": 0.8816692787540059,
+        "JF": 0.878946900330903,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 1,
+        "J": 0.46288699512121007,
+        "F": 0.5366694048861899,
+        "JF": 0.4997782000037,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 2,
+        "J": 0.17848780244646492,
+        "F": 0.2936354093661134,
+        "JF": 0.23606160590628916,
+        "frames": 60,
+        "scored": 15
+      }
+    ],
+    "program": "from numpy import*\nfrom scipy.ndimage import uniform_filter as f\nfrom PIL import Image as I\ndef track(F,a):\n z=480,270;w=160,90\n R=lambda x,d,k=2:asarray(I.fromarray(x).resize(d,k))\n U=lambda x,d:array([R(v,d)for v in x])\n m=r=float32(R(a,z,0)==arange(a.max()+1)[:,None,None])\n s=lambda x:x.sum((1,2),keepdims=True)\n n=lambda x:x/(x.sum(0)+1e-10)\n b=lambda x,d:f(x,d,axes=(-2,-1))\n h=lambda k:(float32([bincount(k.flat,v.flat,4096)for v in m])+.03)/(s(m)[:,0]+100)**.8\n p=lambda x,k:n(x)[:,k]+.01\n t=s(m)\n for i,x in enumerate(F):\n  X=float32(I.fromarray(x[:,:,::-1]).convert(\"L\"))\n  x=R(x,z)\n  y=float32(I.fromarray(x[:,:,::-1]).convert('L'))\n  k=x//16@[1,16,256]\n  j=moveaxis(int32(b(float32(moveaxis(x,2,0)),5)),0,2)//32@[1,8,64]+512*int32(minimum(b(abs(y-b(y,5)),5)//4,7))\n  Y=R(y,w)\n  if i:\n   S=.85*s(m)+.15*t;M=U(m,w)\n   V=pad(M,((0,0),(8,8),(8,8)),'edge')\n   B=[];C=[];D=0,3,5,6,7,8,9,10,11,13,16\n   for d in D:\n    for e in D:\n     B+=[b(abs(Y-O[d:d+90,e:e+160]),5)*.8+((d-8)**2+(e-8)**2)/48]\n     C+=[V[:,d:d+90,e:e+160]]\n   B=array(B);B=n(exp(B.min(0)-B));B=n(B*(b(B,7)+.005)**.6)\n   Z=moveaxis(array(C),0,1)*B\n   G=n(Z.sum((2,3))/(s(M)[:,0]+5)**.8)\n   L=U(einsum('dhw,kd->khw',B,G),z)+.01\n   m=.85*U(Z.sum(1),z)+.15*m\n   u=maximum(b((maximum(1.25*b(m,23),.2*b(r,39))+m)*p(A+H,k)*sqrt(p(T+E,j))*L**.75,3),0)**1.5\n   u=n(u*clip(S/(s(n(u))+.1),.2,6))\n   m=.85*n(u*(.4+b(u,5))**.5)+.15*m\n   r=maximum(m,.82*r);H=.8*H+.2*h(k);E=.8*E+.2*h(j)\n   Q=float32(U(m,a.shape[::-1]).argmax(0)==arange(len(m))[:,None,None])\n   g=lambda x:b(x,len(a)//64*2+1)\n   P=g(X)\n   yield (Q+5*(X-P)*(g(X*Q)-P*g(Q))/(g(X*X)-P*P+36)).argmax(0).astype('B')\n  else:A=H=h(k);T=E=h(j)\n  O=pad(Y,8,'edge')\n"
+  },
+  "pyramid": {
+    "sha256": "abaea2239b4708e896c8fe9270d020be0292d6345fbe4db6844dde10d1b2d462",
+    "bytes": 1830,
+    "parameters": {},
+    "every": 4,
+    "J": 56.5288,
+    "F": 66.6453,
+    "JF": 61.587,
+    "rows": [
+      {
+        "sequence": "blackswan",
+        "object": 1,
+        "J": 0.780040731645522,
+        "F": 0.7523828789735306,
+        "JF": 0.7662118053095264,
+        "frames": 50,
+        "scored": 12
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 1,
+        "J": 0.2458701958304202,
+        "F": 0.5510687795366737,
+        "JF": 0.39846948768354695,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 2,
+        "J": 0.4613844472664147,
+        "F": 0.6293926789113377,
+        "JF": 0.5453885630888762,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "libby",
+        "object": 1,
+        "J": 0.7005630570344002,
+        "F": 0.828557841410647,
+        "JF": 0.7645604492225236,
+        "frames": 49,
+        "scored": 12
+      },
+      {
+        "sequence": "dog-agility",
+        "object": 1,
+        "J": 0.7678874823642992,
+        "F": 0.6774692664354868,
+        "JF": 0.722678374399893,
+        "frames": 25,
+        "scored": 6
+      },
+      {
+        "sequence": "drift-turn",
+        "object": 1,
+        "J": 0.8359737921526751,
+        "F": 0.6752961220849133,
+        "JF": 0.7556349571187941,
+        "frames": 64,
+        "scored": 16
+      },
+      {
+        "sequence": "breakdance-flare",
+        "object": 1,
+        "J": 0.6796304797754239,
+        "F": 0.7842116030423179,
+        "JF": 0.7319210414088708,
+        "frames": 71,
+        "scored": 18
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 1,
+        "J": 0.6919627197387365,
+        "F": 0.7592051420050444,
+        "JF": 0.7255839308718904,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 2,
+        "J": 0.6864715543273082,
+        "F": 0.8926949006533619,
+        "JF": 0.789583227490335,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 1,
+        "J": 0.3342336780410972,
+        "F": 0.5812714164003053,
+        "JF": 0.45775254722070124,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 2,
+        "J": 0.3235132799939654,
+        "F": 0.4300693066377177,
+        "JF": 0.37679129331584155,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "swing",
+        "object": 1,
+        "J": 0.7739166659846362,
+        "F": 0.7909294335073643,
+        "JF": 0.7824230497460003,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 2,
+        "J": 0.21279295930343964,
+        "F": 0.2948131561980261,
+        "JF": 0.25380305775073286,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 3,
+        "J": 0.34747342462772196,
+        "F": 0.7209552985893855,
+        "JF": 0.5342143616085537,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "tennis",
+        "object": 1,
+        "J": 0.7356802883356517,
+        "F": 0.8228284427369176,
+        "JF": 0.7792543655362847,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "tennis",
+        "object": 2,
+        "J": 0.13537375290770792,
+        "F": 0.1991997397389829,
+        "JF": 0.1672867463233454,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "bear",
+        "object": 1,
+        "J": 0.941211417591596,
+        "F": 0.9410343504244268,
+        "JF": 0.9411228840080115,
+        "frames": 82,
+        "scored": 20
+      },
+      {
+        "sequence": "car-turn",
+        "object": 1,
+        "J": 0.8361585772908008,
+        "F": 0.7572415444612737,
+        "JF": 0.7967000608760373,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 1,
+        "J": 0.8056813396393707,
+        "F": 0.9166343812853429,
+        "JF": 0.8611578604623569,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 2,
+        "J": 0.5745290098438781,
+        "F": 0.8165048174638954,
+        "JF": 0.6955169136538868,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 3,
+        "J": 0.6786485442536812,
+        "F": 0.9093314785086868,
+        "JF": 0.793990011381184,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 4,
+        "J": 0.5288780462813977,
+        "F": 0.7390170294864357,
+        "JF": 0.6339475378839167,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 5,
+        "J": 0.1216937709044482,
+        "F": 0.2182020134734842,
+        "JF": 0.1699478921889662,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "koala",
+        "object": 1,
+        "J": 0.6028310149635979,
+        "F": 0.6132411660627448,
+        "JF": 0.6080360905131714,
+        "frames": 100,
+        "scored": 25
+      },
+      {
+        "sequence": "dance-jump",
+        "object": 1,
+        "J": 0.728337461025983,
+        "F": 0.6355416888885159,
+        "JF": 0.6819395749572494,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "longboard",
+        "object": 1,
+        "J": 0.8004908475994953,
+        "F": 0.7404735653913009,
+        "JF": 0.7704822064953981,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 2,
+        "J": 0.3303920714328474,
+        "F": 0.5465877465275086,
+        "JF": 0.43848990898017803,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 3,
+        "J": 0.5159593482135416,
+        "F": 0.6896162272600903,
+        "JF": 0.602787787736816,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 4,
+        "J": 0.8710925383591401,
+        "F": 0.8884543297481721,
+        "JF": 0.879773434053656,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 5,
+        "J": 0.485417464105801,
+        "F": 0.6526421728713336,
+        "JF": 0.5690298184885674,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "surf",
+        "object": 1,
+        "J": 0.17472221010992853,
+        "F": 0.2748545420332197,
+        "JF": 0.2247883760715741,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 2,
+        "J": 0.5448218581248147,
+        "F": 0.845108231501235,
+        "JF": 0.6949650448130249,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 3,
+        "J": 0.8739338624741219,
+        "F": 0.8734662922107707,
+        "JF": 0.8737000773424463,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 1,
+        "J": 0.46919782061104537,
+        "F": 0.5532224376839062,
+        "JF": 0.5112101291474758,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 2,
+        "J": 0.188321113872083,
+        "F": 0.32432794513283975,
+        "JF": 0.2563245295024614,
+        "frames": 60,
+        "scored": 15
+      }
+    ],
+    "program": "from numpy import*\nfrom scipy.ndimage import uniform_filter as f\nfrom PIL import Image as I\ndef track(F,a):\n z=480,270;w=160,90\n R=lambda x,d,k=2:asarray(I.fromarray(x).resize(d,k))\n U=lambda x,d:array([R(v,d)for v in x])\n m=r=float32(R(a,z,0)==arange(a.max()+1)[:,None,None])\n s=lambda x:x.sum((1,2),keepdims=True)\n n=lambda x:x/(x.sum(0)+1e-10)\n b=lambda x,d:f(x,d,axes=(-2,-1))\n h=lambda k:(float32([bincount(k.flat,v.flat,4096)for v in m])+.03)/(s(m)[:,0]+100)**.8\n p=lambda x,k:n(x)[:,k]+.01\n t=s(m)\n for i,x in enumerate(F):\n  X=float32(I.fromarray(x[:,:,::-1]).convert(\"L\"))\n  x=R(x,z)\n  y=float32(I.fromarray(x[:,:,::-1]).convert('L'))\n  k=x//16@[1,16,256]\n  j=moveaxis(int32(b(float32(moveaxis(x,2,0)),5)),0,2)//32@[1,8,64]+512*int32(minimum(b(abs(y-b(y,5)),5)//4,7))\n  if i:\n   S=.85*s(m)+.15*t\n   def vote(w):\n    Y=R(y,w);O=pad(R(o,w),8,'edge');M=U(m,w)\n    V=pad(M,((0,0),(8,8),(8,8)),'edge')\n    B=[];C=[];D=(0,4,5,6,7,8,9,10,11,12,16) if w[0]==160 else (0,4,6,7,8,9,10,12,16)\n    for d in D:\n     for e in D:\n      B+=[b(abs(Y-O[d:d+w[1],e:e+w[0]]),5)*.8+((d-8)**2+(e-8)**2)/28]\n      C+=[V[:,d:d+w[1],e:e+w[0]]]\n    B=array(B);B=n(exp(B.min(0)-B));B=n(B*(b(B,7)+.005)**.6)\n    Z=moveaxis(array(C),0,1)*B\n    G=n(Z.sum((2,3))/(s(M)[:,0]+5)**.8)\n    return U(Z.sum(1),z),U(einsum('dhw,kd->khw',B,G),z)\n   v,l=vote(w);c,d=vote((96,54))\n   L=.7*l+.3*d+.01\n   m=.6*v+.25*c+.15*m\n   u=maximum(b((maximum(1.25*b(m,23),.2*b(r,39))+m)*p(A+H,k)*sqrt(p(T+E,j))*L**.75,3),0)**1.5\n   u=n(u*clip(S/(s(n(u))+.1),.2,6))\n   m=.85*n(u*(.4+b(u,5))**.5)+.15*m\n   r=maximum(m,.82*r);H=.8*H+.2*h(k);E=.8*E+.2*h(j)\n   Q=float32(U(m,a.shape[::-1]).argmax(0)==arange(len(m))[:,None,None])\n   g=lambda x:b(x,len(a)//64*2+1)\n   P=g(X)\n   yield (Q+5*(X-P)*(g(X*Q)-P*g(Q))/(g(X*X)-P*P+36)).argmax(0).astype('B')\n  else:A=H=h(k);T=E=h(j)\n  o=y\n"
+  },
+  "injective": {
+    "sha256": "24a1a8d0236982d73af4e2d4c31f750d9ecbe84254651487665ac166346c76b8",
+    "bytes": 1858,
+    "parameters": {},
+    "every": 4,
+    "J": 57.5597,
+    "F": 68.2955,
+    "JF": 62.9276,
+    "rows": [
+      {
+        "sequence": "blackswan",
+        "object": 1,
+        "J": 0.7854018872478794,
+        "F": 0.7569078422269312,
+        "JF": 0.7711548647374054,
+        "frames": 50,
+        "scored": 12
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 1,
+        "J": 0.25878899103445585,
+        "F": 0.57525033066205,
+        "JF": 0.4170196608482529,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "bmx-trees",
+        "object": 2,
+        "J": 0.46505432978512823,
+        "F": 0.6334586950905631,
+        "JF": 0.5492565124378457,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "libby",
+        "object": 1,
+        "J": 0.7142246575623658,
+        "F": 0.8384856016304049,
+        "JF": 0.7763551295963853,
+        "frames": 49,
+        "scored": 12
+      },
+      {
+        "sequence": "dog-agility",
+        "object": 1,
+        "J": 0.780583680457524,
+        "F": 0.6968030838099059,
+        "JF": 0.7386933821337149,
+        "frames": 25,
+        "scored": 6
+      },
+      {
+        "sequence": "drift-turn",
+        "object": 1,
+        "J": 0.8367872077194065,
+        "F": 0.6773522764025792,
+        "JF": 0.7570697420609929,
+        "frames": 64,
+        "scored": 16
+      },
+      {
+        "sequence": "breakdance-flare",
+        "object": 1,
+        "J": 0.6845469483423661,
+        "F": 0.790949578518926,
+        "JF": 0.737748263430646,
+        "frames": 71,
+        "scored": 18
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 1,
+        "J": 0.6936485422517416,
+        "F": 0.7614525267690334,
+        "JF": 0.7275505345103874,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "horsejump-low",
+        "object": 2,
+        "J": 0.6811539504789547,
+        "F": 0.886076436699927,
+        "JF": 0.7836151935894409,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 1,
+        "J": 0.3718101911502444,
+        "F": 0.6166551194369072,
+        "JF": 0.4942326552935758,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "bmx-bumps",
+        "object": 2,
+        "J": 0.32214446815051,
+        "F": 0.4299044449894895,
+        "JF": 0.3760244565699997,
+        "frames": 90,
+        "scored": 22
+      },
+      {
+        "sequence": "swing",
+        "object": 1,
+        "J": 0.7745812542390685,
+        "F": 0.7943833750184239,
+        "JF": 0.7844823146287463,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 2,
+        "J": 0.21658120574712608,
+        "F": 0.3004330649175407,
+        "JF": 0.2585071353323334,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "swing",
+        "object": 3,
+        "J": 0.3386098593800909,
+        "F": 0.706145719905076,
+        "JF": 0.5223777896425834,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "tennis",
+        "object": 1,
+        "J": 0.7409188193957279,
+        "F": 0.8318189069780731,
+        "JF": 0.7863688631869006,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "tennis",
+        "object": 2,
+        "J": 0.0800940732421028,
+        "F": 0.14659062216981086,
+        "JF": 0.11334234770595683,
+        "frames": 70,
+        "scored": 17
+      },
+      {
+        "sequence": "bear",
+        "object": 1,
+        "J": 0.9405590448087956,
+        "F": 0.9393343286912165,
+        "JF": 0.939946686750006,
+        "frames": 82,
+        "scored": 20
+      },
+      {
+        "sequence": "car-turn",
+        "object": 1,
+        "J": 0.8391471513396175,
+        "F": 0.7597199993380401,
+        "JF": 0.7994335753388289,
+        "frames": 80,
+        "scored": 20
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 1,
+        "J": 0.8103841877601395,
+        "F": 0.9218125703324205,
+        "JF": 0.86609837904628,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 2,
+        "J": 0.6084905904361747,
+        "F": 0.8419282895849969,
+        "JF": 0.7252094400105857,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 3,
+        "J": 0.6849991128048702,
+        "F": 0.9232280080794333,
+        "JF": 0.8041135604421518,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 4,
+        "J": 0.5614214130241307,
+        "F": 0.8097185574030977,
+        "JF": 0.6855699852136142,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "dog-gooses",
+        "object": 5,
+        "J": 0.3387330628730642,
+        "F": 0.5891050885218941,
+        "JF": 0.46391907569747914,
+        "frames": 86,
+        "scored": 21
+      },
+      {
+        "sequence": "koala",
+        "object": 1,
+        "J": 0.6020662743205382,
+        "F": 0.6119688149093471,
+        "JF": 0.6070175446149426,
+        "frames": 100,
+        "scored": 25
+      },
+      {
+        "sequence": "dance-jump",
+        "object": 1,
+        "J": 0.7352709901306372,
+        "F": 0.644028061901886,
+        "JF": 0.6896495260162616,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "longboard",
+        "object": 1,
+        "J": 0.803785774925709,
+        "F": 0.7410180760277982,
+        "JF": 0.7724019254767536,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 2,
+        "J": 0.3434453632101171,
+        "F": 0.5495289641851225,
+        "JF": 0.4464871636976198,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 3,
+        "J": 0.5182111317454486,
+        "F": 0.6894729140863176,
+        "JF": 0.6038420229158832,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 4,
+        "J": 0.8732855468141033,
+        "F": 0.8871036365715012,
+        "JF": 0.8801945916928022,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "longboard",
+        "object": 5,
+        "J": 0.48785260577085166,
+        "F": 0.6543724143131142,
+        "JF": 0.5711125100419829,
+        "frames": 52,
+        "scored": 13
+      },
+      {
+        "sequence": "surf",
+        "object": 1,
+        "J": 0.17887626789818914,
+        "F": 0.27806010600683956,
+        "JF": 0.22846818695251436,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 2,
+        "J": 0.5385313391888834,
+        "F": 0.8438191765207241,
+        "JF": 0.6911752578548038,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "surf",
+        "object": 3,
+        "J": 0.8741312442484434,
+        "F": 0.879450537719549,
+        "JF": 0.8767908909839961,
+        "frames": 55,
+        "scored": 14
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 1,
+        "J": 0.4718271325065253,
+        "F": 0.5602235317742498,
+        "JF": 0.5160253321403876,
+        "frames": 60,
+        "scored": 15
+      },
+      {
+        "sequence": "motocross-bumps",
+        "object": 2,
+        "J": 0.18993760254838438,
+        "F": 0.336875116891771,
+        "JF": 0.2634063597200777,
+        "frames": 60,
+        "scored": 15
+      }
+    ],
+    "program": "from numpy import*\nfrom scipy.ndimage import uniform_filter as f\nfrom PIL import Image as I\ndef track(F,a):\n z=480,270;w=160,90\n R=lambda x,d,k=2:asarray(I.fromarray(x).resize(d,k))\n U=lambda x,d:array([R(v,d)for v in x])\n m=r=float32(R(a,z,0)==arange(a.max()+1)[:,None,None])\n s=lambda x:x.sum((1,2),keepdims=True)\n n=lambda x:x/(x.sum(0)+1e-10)\n b=lambda x,d:f(x,d,axes=(-2,-1))\n h=lambda k:(float32([bincount(k.flat,v.flat,4096)for v in m])+.03)/(s(m)[:,0]+100)**.8\n p=lambda x,k:n(x)[:,k]+.01\n t=s(m)\n for i,x in enumerate(F):\n  X=float32(I.fromarray(x[:,:,::-1]).convert(\"L\"))\n  x=R(x,z)\n  y=float32(I.fromarray(x[:,:,::-1]).convert('L'))\n  k=x//16@[1,16,256]\n  j=moveaxis(int32(b(float32(moveaxis(x,2,0)),5)),0,2)//32@[1,8,64]+512*int32(minimum(b(abs(y-b(y,5)),5)//4,7))\n  Y=R(y,w)\n  if i:\n   S=.85*s(m)+.15*t;M=U(m,w)\n   V=pad(M,((0,0),(8,8),(8,8)),'edge')\n   B=[];C=[];D=0,4,5,6,7,8,9,10,11,12,16\n   for d in D:\n    for e in D:\n     B+=[b(abs(Y-O[d:d+90,e:e+160]),5)*.8+((d-8)**2+(e-8)**2)/28]\n     C+=[V[:,d:d+90,e:e+160]]\n   B=array(B);B=n(exp(B.min(0)-B));B=n(B*(b(B,7)+.005)**.6)\n   J=zeros_like(V[0])\n   for a1,(d,e) in zip(B,((d,e)for d in D for e in D)):J[d:d+90,e:e+160]+=a1\n   J=(J+.3)**-.7\n   B=n(B*array([J[d:d+90,e:e+160]for d in D for e in D]))\n   Z=moveaxis(array(C),0,1)*B\n   G=n(Z.sum((2,3))/(s(M)[:,0]+5)**.8)\n   L=U(einsum('dhw,kd->khw',B,G),z)+.01\n   m=.85*U(Z.sum(1),z)+.15*m\n   u=maximum(b((maximum(1.25*b(m,23),.2*b(r,39))+m)*p(A+H,k)*sqrt(p(T+E,j))*L**.75,3),0)**1.5\n   u=n(u*clip(S/(s(n(u))+.1),.2,6))\n   m=.85*n(u*(.4+b(u,5))**.5)+.15*m\n   r=maximum(m,.82*r);H=.8*H+.2*h(k);E=.8*E+.2*h(j)\n   Q=float32(U(m,a.shape[::-1]).argmax(0)==arange(len(m))[:,None,None])\n   g=lambda x:b(x,len(a)//64*2+1)\n   P=g(X)\n   yield (Q+5*(X-P)*(g(X*Q)-P*g(Q))/(g(X*X)-P*P+36)).argmax(0).astype('B')\n  else:A=H=h(k);T=E=h(j)\n  O=pad(Y,8,'edge')\n"
+  }
+}
