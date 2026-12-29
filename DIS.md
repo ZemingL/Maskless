@@ -1,6 +1,6 @@
 # Archived DIS experiment
 
-Use the archived revision cd2d1f5 for its original setup or install opencv-python-headless==5.1.0.95 separately and select --tracker dis.
+Use the archived revision 82f9653 for its original setup or install opencv-python-headless==5.1.0.95 separately and select --tracker dis.
 
 **Five fish, one annotated frame and 990 bytes of Python.** The tracker follows labeled objects through a video using motion, color and texture. It reads the first frame's mask and then only the video. No training, pretrained weights, network requests or later masks. It updates appearance statistics as it goes.
 

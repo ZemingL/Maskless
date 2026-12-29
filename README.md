@@ -1,8 +1,38 @@
 # Maskless
 
-**One labeled frame, 1,492 bytes of Python.** Kernel propagates the masks of multiple objects through a video. It needs NumPy, Pillow and SciPy. It uses no OpenCV, optical flow, pretrained network, training step or external service. The only supervision is a mask on the first frame. Appearance histograms adapt within each video.
+**A video segmenter that fits in one QR code.** Label the objects in the first frame and Maskless follows them through the rest of the video. The tracking algorithm fits in **1,492 bytes of Python**. It uses no trained weights, optical flow or OpenCV.
 
-[Tracker](kernel.py) · [Readable implementation](kernel_readable.py) · [Source QR](film/kernel.png) · [Interactive results](Generalization.html) · [Frozen protocol](KERNEL_PROTOCOL.md) · [Measurements](results/kernel/summary.json)
+[![Original footage on the left and Maskless predictions on the right. Click to open the full video.](demo/preview.webp)](demo/Maskless.mp4)
+
+**[Watch the 26-second demo ↗](https://raw.githubusercontent.com/ZemingL/Maskless/main/demo/Maskless.mp4)** · [Read the algorithm](kernel_readable.py) · [See the 1,492 bytes](kernel.py) · [Scan the QR](film/kernel.png) · [Reproduce the scores](#verify-the-numbers)
+
+The left panel shows the input. On the right, only the first frame is labeled by a human. Each color follows one object. The full video includes a failure where the tracker mistakes grass for part of a dog.
+
+## Maskless vs. OSMN
+
+On **DAVIS 2017 validation**, Maskless scored **56.39 J&F**, 1.59 points above the published score for [OSMN (Yang et al., CVPR 2018)](https://openaccess.thecvf.com/content_cvpr_2018/papers/Yang_Efficient_Video_Object_CVPR_2018_paper.pdf). Both scores cover the same 61 objects in 30 videos.
+
+| Method | What was measured | Region J ↑ | Boundary F ↑ | Mean J&F ↑ |
+| :--- | :--- | ---: | ---: | ---: |
+| OSMN · CVPR 2018 | ≈660 MB of FP32 weights, estimated | 52.54 | 57.06 | 54.80 |
+| **Maskless** | **1,492 bytes of Python source**, zero trained weights | **55.54** | **57.23** | **56.39** |
+
+Most of the gain comes from region overlap (+3.00 J). Boundary quality is close (+0.17 F). J&F averages those two metrics and gives each object equal weight. OSMN scores come from the [official DAVIS per-object results](https://davischallenge.org/json_data/raw_eval/2017/osmn_davis.json). We did not rerun OSMN.
+
+**What the sizes mean.** The [OSMN parameter count](compare_osmn.py) comes from the [authors’ default VGG architecture](https://github.com/linjieyangsc/video_seg/blob/b956142691660f02bd72fad936879fc156ee5b47/model_func.py#L127-L167). At four bytes per trainable scalar, 164,922,113 parameters take 659,688,452 bytes. This estimates weight storage. The Maskless number counts the complete tracking function and imports in [kernel.py](kernel.py). The two measures exclude runtimes and dependencies. They cannot establish a speedup, memory savings or a ratio of installed sizes.
+
+**How robust is the lead?** Maskless wins 12 of 30 videos. The paired 95% bootstrap interval for the average difference spans −4.06 to +6.83 points across 20,000 video resamples. We used three validation videos during development. Excluding them gives **56.13 vs. 54.18** on 27 videos. The full validation pool was familiar from earlier experiments. The observed advantage does not establish a general win on new videos.
+
+## Verify the numbers
+
+After installing the [Python dependencies](requirements.txt), run the comparison offline. It checks the tracker hash and recomputes the table, both confidence intervals and the FP32 size estimate from the archived records. No model or video download is needed.
+
+```sh
+python -m pip install -r requirements.txt
+python compare_osmn.py
+```
+
+[Per-object Maskless scores](results/kernel.json) · [OSMN data and provenance](cnn/README.md) · [Frozen protocol](KERNEL_PROTOCOL.md) · [All measurements](results/kernel/summary.json)
 
 ## Try your own footage
 
@@ -15,27 +45,21 @@ python predict.py input.mp4 first-mask.png new-output
 
 A folder of JPEGs also works. FFmpeg is needed for video files and film exports. Use a grayscale or indexed PNG the same size as the first decoded frame, with background 0 and object IDs 1 through N. Binary 0/255 works too. Use `--void255` to ignore 255 for a DAVIS mask. The first output, 00001.png, is the prediction for the second frame.
 
+### The source QR
+
+[<img src="film/kernel.png" alt="QR code containing the full Maskless tracker" width="306">](film/kernel.png)
+
 A QR reader returns the entire program, including imports and internal resizing. The byte count excludes the interpreter, installed libraries, I/O, first-frame annotation, evaluation and rendering. The standalone source compresses to [891 bytes](film/kernel.deflate) using raw DEFLATE. The QR holds uncompressed text. Memory for intermediate arrays is substantially larger than the program. For example, a 121 × 90 × 160 × 7 float32 vote tensor takes about 47 MiB by itself.
 
-## What changed
+## How the tracker works
 
 The rule compares a 5 × 5 grayscale patch to 121 candidates in the previous frame on a 160 × 90 grid. It samples each axis at −8, −4, −3, −2, −1, 0, 1, 2, 3, 4 and 8. A softmax converts a brightness cost and a distance penalty into weights. A local 7 × 7 average then boosts each candidate when nearby patches agree. Labels are marginalized over all candidates. No per-pixel displacement vector is chosen.
 
 The same votes estimate which candidate offsets are typical of each object. This consistency signal, two color and texture histograms, a short-lived spatial trace and a clipped area correction refine the probabilities at 480 × 270. Predictions return to the source dimensions. Strong assumptions remain. Similar objects can swap IDs, motion beyond the search range can break correspondence, and very small labels can disappear when resized.
 
-## Results
+## Transfer to other videos
 
-All scores use per-object mean region overlap J and boundary F over the interior frames, then weight objects equally and report (J+F)/2 on a 100-point scale. Confidence intervals use 20,000 paired resamples of whole videos. Methods compared on a given row use the same objects. The scores of different collections are not interchangeable.
-
-| Evaluation | Kernel J | Kernel F | Kernel J&F | Matched comparisons, J&F |
-| --- | ---: | ---: | ---: | --- |
-| DAVIS 2017 validation, 30 videos / 61 objects | 55.54 | 57.23 | **56.39** | Earlier votes 54.33 · DIS 56.81 · OSMN 54.80 · OSVOS 60.27 |
-| Other DAVIS videos, 45 / 113 | 52.89 | 56.70 | **54.79** | Earlier votes 54.18 · DIS 56.39 |
-| SegTrack v2 transfer, 14 / 24 | 62.89 | 64.67 | **63.78** | Earlier NumPy tracker 52.18 |
-
-**CNN comparison.** We used [published DAVIS object scores](cnn/README.md) for historical trained models. The observed lead over OSMN was 1.59 points, with a 95% interval from −4.06 to +6.83 and wins on 12 of 30 videos. The gap to OSVOS was −3.89 points. These numbers support a point-score comparison only. The CNNs were not rerun. Both DAVIS pools were already familiar from earlier work. The 18-video development set, scored every fourth interior frame, yielded 61.33 for the final program. Three of those videos are in validation. Removing them gives 56.13 for Kernel and 54.18 for OSMN.
-
-**Transfer.** Commit c52e8ae locked the code and scoring plan before any SegTrack prediction. All 976 images from the [authors' lists](https://web.engr.oregonstate.edu/~lif/SegTrack2/dataset.html) were processed. The adapter uses threshold 128 on the original masks. Overlaps go to the strongest intensity, with the lowest ID breaking ties. We retained empty masks. This is a project evaluation with exclusive labels and the DAVIS-style metric. We have no equivalent CNN reference on this split. The gain over [the earlier NumPy implementation](numpy_only/fused.py) was 11.60 points, with a paired interval of +6.02 to +18.92. Kernel improved on 21 of 24 objects. The appearance-change group scored 74.00, the occlusion group 53.88 and interacting objects 53.43. Groups overlap and samples are small.
+Commit [0e74339](https://github.com/ZemingL/Maskless/commit/0e743399361582cdf72bd91c9270eb2f118e79e0) locked the code and scoring plan before any SegTrack prediction. Maskless scored **63.78 J&F** across 14 videos and 24 objects on SegTrack v2. All 976 images from the [authors' lists](https://web.engr.oregonstate.edu/~lif/SegTrack2/dataset.html) were processed. The adapter uses threshold 128 on the original masks. Overlaps go to the strongest intensity, with the lowest ID breaking ties. We retained empty masks. This is a project evaluation with exclusive labels and the DAVIS-style metric. We have no equivalent CNN reference on this split. The gain over [the earlier NumPy implementation](numpy_only/fused.py) was 11.60 points, with a paired interval of +6.02 to +18.92. Kernel improved on 21 of 24 objects. The appearance-change group scored 74.00, the occlusion group 53.88 and interacting objects 53.43. Groups overlap and samples are small.
 
 **Temporal stress.** On exactly the same 470 even-numbered interior frames, full-rate input scored 63.08 and alternate-frame input scored 63.84. The paired interval for the difference was −4.72 to +4.93. This test alone does not establish invariance to frame rate or real-world camera shifts.
 
@@ -59,10 +83,15 @@ python kernel_chart.py
 python pack.py
 python -m pip install -r film/requirements.txt
 python film/qr.py
-python film/transfer_demo.py
-python film/verify.py --transfer
+python film/demo.py
 ```
 
 Pillow decodes images and the NumPy evaluator uses bit-packed contours. The local tests matched 672 J/F pairs from the [upstream metrics](https://github.com/davisvideochallenge/davis2017-evaluation/blob/master/davis2017/metrics.py). Replaying the archived Vote predictions with the new scorer reproduced all 61 J and F object means. The optional upstream reference test and two historical OpenCV tests skip when their dependencies are missing.
 
-The [film notes](film/README.md) describe how to regenerate local renders. They show selected examples, including failures. Footage stays out of Git. Previous [DIS](DIS.md) and [49-offset Vote](TRANSPORT.md) experiments are preserved for comparison. Only those optional legacy implementations require OpenCV.
+See the [film notes](film/README.md) for rendering details and the [interactive report](Generalization.html) for additional experiments. The archived [DIS](DIS.md) and [49-offset Vote](TRANSPORT.md) trackers use OpenCV. The current tracker and its evaluator run without it.
+
+## Credits
+
+Inspired by [Jiayi Weng (@Trinkle23897)](https://x.com/Trinkle23897/status/2137579905693135005) and [Miles Cranmer’s 154-byte MNIST classifier (@MilesCranmer)](https://x.com/MilesCranmer/status/2137236204248764563).
+
+The demo and README preview adapt [DAVIS](https://davischallenge.org/davis2017/code.html) footage and first-frame annotations under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). See [footage and attribution](film/README.md#footage-and-attribution) for the original clips, citations and changes.
